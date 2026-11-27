@@ -1,5 +1,15 @@
 # Änderungen
 
+## Version 3 – 27.11.2026
+
+Fehlerbehebung für große Postfächer:
+- Die Sicherung großer Postfächer (mehrere zehntausend Mails) brach mit „Keine Verbindung“ ab. Sie läuft jetzt durch. Bereits Gesichertes bleibt erhalten, und die nächste Sicherung macht dort weiter.
+- Kontoeinrichtung: Lange Ordnerlisten in der Übersicht scrollen jetzt. Vorher waren bei vielen Ordnern die Knöpfe nicht mehr erreichbar.
+
+Weiterhin macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/3)
+
 ## Version 2 – 27.11.2026
 
 Inbox Vault sichert jetzt deine Mails:
