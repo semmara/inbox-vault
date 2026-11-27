@@ -1,5 +1,19 @@
 # Änderungen
 
+## Version 4 – 27.11.2026
+
+Gesicherte Mails werden jetzt geprüft:
+- Jede gesicherte Mail wird mit ihrer Prüfsumme (SHA-256) und Größe verglichen. Neue Mails werden automatisch nach jeder Sicherung geprüft. Das ganze Archiv lässt sich mit „Archiv prüfen“ prüfen (im Menü „Konto“ oder per Knopf). Die Prüfung lässt sich abbrechen und macht beim nächsten Mal dort weiter.
+- Die Sicherungsansicht zeigt „Geprüft: X von Y Mails“ und wann das ganze Archiv zuletzt geprüft wurde. Mails mit Problemen werden mit Erklärung aufgelistet.
+- Eine beschädigte Mail wird beiseitegelegt, nicht gelöscht. Die nächste Sicherung lädt sie neu vom Server, solange sie dort noch liegt. Fehlende Mails werden ebenso neu geladen.
+- Neuer Suchindex im Archiv, als Grundlage für Suche und Analyse. Er ist von Time Machine ausgenommen und lässt sich jederzeit neu aufbauen. Eine Suchfunktion in der App gibt es noch nicht.
+
+Wichtig beim Update: Beim ersten Start bietet die App an, das Archiv zu aktualisieren. Vorher legt sie eine Kopie der Verwaltungsdaten an, die Mails selbst bleiben unverändert. Danach können Version 2 und 3 dieses Archiv nicht mehr öffnen. Eine Time-Machine-Sicherung vor dem Update ist sinnvoll.
+
+Weiterhin macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/4)
+
 ## Version 3 – 27.11.2026
 
 Fehlerbehebung für große Postfächer:

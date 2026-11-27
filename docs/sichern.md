@@ -10,6 +10,10 @@ Inbox Vault kopiert die Mails eines Kontos als Standard-.eml-Dateien auf deinen 
 
 Die erste Sicherung ist vollständig und kann bei großen Postfächern lange dauern. Danach lädt Inbox Vault nur noch, was neu ist.
 
+## Prüfung nach der Sicherung
+
+Ab Version 4 prüft Inbox Vault die neu gesicherten Mails automatisch (Prüfsumme und Größe). Das ganze Archiv kannst du jederzeit mit **„Archiv prüfen“** prüfen. Mehr dazu: [Gesicherte Mails prüfen](pruefen.md).
+
 ## Unterbrechen und fortsetzen
 
 - Wenn du abbrichst oder die App beendest, geht nichts verloren. Die nächste Sicherung macht dort weiter, wo die letzte aufgehört hat.
@@ -25,7 +29,7 @@ Nichts. Inbox Vault liest nur. Es wird nichts verschoben oder gelöscht, und auc
 - Im Finder: Konto wählen und **„Im Finder zeigen“** (⇧⌘R).
 - Ablage: `~/Library/Application Support/Inbox Vault/Konten/<Adresse>/`
 - Je Mail eine `.eml`-Datei im Standardformat. Du kannst sie auch ohne Inbox Vault öffnen.
-- Time Machine sichert den Ordner mit.
+- Time Machine sichert den Ordner mit. Nur der Unterordner `index/` (Suchindex, jederzeit neu aufbaubar) ist ausgenommen.
 
 ## Konto entfernen
 
