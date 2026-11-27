@@ -43,7 +43,7 @@ Inbox Vault löscht dabei nie etwas.
 
 ## Suchindex
 
-Für die Prüfung legt Inbox Vault im Archiv den Ordner `index/` an. Er enthält nur Daten, die aus den Mails abgeleitet sind, und lässt sich jederzeit neu aufbauen. Time Machine nimmt ihn aus; deine Mails, ihre Begleitdateien und der Sicherungsstand werden weiterhin gesichert. Eine Suchoberfläche gibt es noch nicht, sie kommt mit dem Lesen der Mails in der App (geplant). Alles bleibt lokal, dafür wird kein Netzwerk benutzt.
+Für die Prüfung legt Inbox Vault im Archiv den Ordner `index/` an. Er enthält nur Daten, die aus den Mails abgeleitet sind, und lässt sich jederzeit neu aufbauen. Time Machine nimmt ihn aus; deine Mails, ihre Begleitdateien und der Sicherungsstand werden weiterhin gesichert. Ab Version 5 nutzt die Suche in der App diesen Index: [Mails lesen und suchen](lesen.md). Alles bleibt lokal, dafür wird kein Netzwerk benutzt.
 
 ## Siehe auch
 

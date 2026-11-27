@@ -1,0 +1,73 @@
+# Mails lesen und suchen
+
+Ab Version 5 kannst du die gesicherten Mails direkt in Inbox Vault lesen, auch ohne Internetverbindung. Die App liest nur und verändert weder dein Postfach noch die gesicherten Mail-Dateien.
+
+## Seitenleiste
+
+Für jedes Konto gibt es einen Abschnitt mit der Kontoadresse als Überschrift. Darunter stehen:
+
+- **„Sicherung“**: die [Sicherungsansicht](sichern.md),
+- **„Alle Mails“**: alle gesicherten Mails des Kontos,
+- die **Postfächer**: bei Gmail die Labels, bei iCloud die Ordner. Die Systemlabels von Gmail heißen „Posteingang“, „Markiert“, „Wichtig“, „Gesendet“ und „Entwürfe“.
+
+Die Zahl der ungelesenen Mails steht als Kennzeichen daneben.
+
+## Postfach und Mailliste
+
+Links steht die Liste, rechts die gewählte Mail. Die neuesten Mails stehen oben. Jede Zeile zeigt Absender, Betreff und Datum sowie:
+
+- einen **blauen Punkt**: ungelesen,
+- ein **Fähnchen**: markiert,
+- eine **Büroklammer**: die Mail hat Anhänge.
+
+**„Gelesen“ und „Markiert“ zeigen den Stand der letzten Sicherung.** Inbox Vault ändert am Postfach nichts. Wenn du eine Mail in Inbox Vault öffnest, wird sie also nicht im Postfach als gelesen markiert.
+
+### Nach Konversationen ordnen
+
+Standardmäßig sind die Mails nach Konversationen geordnet. Neben dem Absender steht dann die Zahl der Mails der Konversation. Wählst du eine Konversation, stehen ihre Mails oben, und die neueste ist ausgewählt. Mit dem Knopf **„Nach Konversationen ordnen“** in der Symbolleiste schaltest du die Ordnung ein und aus.
+
+## Mailansicht
+
+Die Mail zeigt Betreff, **Von**, **An**, **Kopie**, Datum, **„Abgelegt in“** (die Labels bzw. der Ordner), die Anhänge und den Inhalt. Zwei Knöpfe stehen zur Verfügung:
+
+- **„Original anzeigen“**: zeigt den Quelltext der Mail.
+- **„Mail-Datei im Finder zeigen“**: zeigt die .eml-Datei im Finder.
+
+## Sicherheit: abgeschirmte Anzeige
+
+HTML-Mails werden abgeschirmt angezeigt:
+
+- Es wird **kein JavaScript** ausgeführt.
+- **Nichts aus dem Internet wird geladen**: externe Bilder, Schriften und Zählpixel (Tracking) bleiben immer draußen. Absender erfahren so nicht, dass und wann du eine Mail liest.
+- Es wird **nichts gespeichert**.
+- Bilder, die in der Mail selbst eingebettet sind, erscheinen normal.
+- **Links** öffnen sich erst nach einem Klick im Standardbrowser.
+
+## Darstellung und Design
+
+HTML-Mails erscheinen standardmäßig im Original (hell). Wenn du in den dunklen Designs (Dunkel, Dunkel Pro) dunkle Mails möchtest, öffne **Einstellungen** (⌘,) und schalte **„Mails an Design anpassen“** ein. Dann werden HTML-Mails abgedunkelt, Bilder bleiben unverändert. Reine Text-Mails folgen immer dem Design.
+
+## Suchen
+
+Das Suchfeld oben erreichst du mit **⌘F** (Menü **„Bearbeiten“ → „Suchen“**). Gesucht wird in Betreff, Beteiligten (Absender und Empfänger), Text und den Namen der Anhänge.
+
+- Du kannst wählen zwischen **„Dieses Postfach“** und **„Alle Mails“**.
+- Wortanfänge genügen: „rech“ findet „Rechnung“.
+- Groß-/Kleinschreibung und Akzente spielen keine Rolle.
+- Angezeigt werden höchstens die **neuesten 2000 Treffer**. Wenn es mehr gibt, grenze die Suche ein.
+
+## Anhänge
+
+Ein Klick auf einen Anhang zeigt eine Vorschau (Quick Look). Das geht für PDF, Bilder, Text, Audio und Video. Andere Dateitypen, z. B. HTML-Dateien oder Programme, lassen sich nur über **„Sichern unter …“** speichern (Kontextmenü oder Klick).
+
+Anhänge werden nie direkt geöffnet oder ausgeführt. Vorschaudateien liegen nur vorübergehend im temporären Ordner deines Macs und werden beim Beenden der App entfernt.
+
+## Suchindex
+
+Die Suche nutzt den Suchindex im Archiv (Ordner `index/`). Beim ersten Start von Version 5 baut die App ihn automatisch neu auf, weil sich das Indexformat geändert hat. Das kann bei großen Archiven etwas dauern. Deine Mails bleiben dabei unverändert, und das Archivformat bleibt 3. Du musst das Archiv also nicht aktualisieren. Version 4 kann das Archiv weiterhin öffnen, meldet aber, dass der Suchindex von einer neueren Version stammt.
+
+## Siehe auch
+
+- [Sichern](sichern.md)
+- [Gesicherte Mails prüfen](pruefen.md)
+- [Datenschutz](datenschutz.md)

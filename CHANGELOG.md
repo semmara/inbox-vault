@@ -1,5 +1,21 @@
 # Änderungen
 
+## Version 5 – 27.11.2026
+
+Gesicherte Mails lesen und durchsuchen:
+- In der Seitenleiste stehen je Konto „Sicherung“, „Alle Mails“ und die Postfächer: bei Gmail die Labels, bei iCloud die Ordner. Daneben steht jeweils die Zahl der ungelesenen Mails.
+- Die Mailliste zeigt die neuesten Mails zuerst und ist nach Konversationen geordnet; das lässt sich abschalten. Ungelesene, markierte Mails und Anhänge sind gekennzeichnet.
+- Die Mailansicht zeigt Absender, Empfänger, Datum, Ablageort und Anhänge. Dazu gibt es „Original anzeigen“ und „Mail-Datei im Finder zeigen“.
+- HTML-Mails werden abgeschirmt angezeigt: kein JavaScript und keine Inhalte aus dem Internet, auch keine externen Bilder oder Zählpixel. Links öffnen sich erst nach einem Klick im Browser. Standardmäßig erscheinen HTML-Mails im Original (hell). Die Einstellung „Mails an Design anpassen“ dunkelt sie in den dunklen Designs ab.
+- Die Suche (⌘F) findet Mails nach Betreff, Beteiligten, Text und Namen von Anhängen, wahlweise im aktuellen Postfach oder in allen Mails.
+- Anhänge: Vorschau mit Quick Look für PDF, Bilder, Text, Audio und Video, außerdem „Sichern unter …“. Anhänge werden nie direkt geöffnet oder ausgeführt.
+
+Beim ersten Start wird der Suchindex einmal neu aufgebaut. Die gesicherten Mails bleiben dabei unverändert, und eine Aktualisierung des Archivs ist nicht nötig.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert, deshalb beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/5)
+
 ## Version 4 – 27.11.2026
 
 Gesicherte Mails werden jetzt geprüft:

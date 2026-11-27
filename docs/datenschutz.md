@@ -6,6 +6,7 @@ Kurz gesagt: Deine Mails bleiben auf deinem Mac. Es gibt keine Telemetrie und ke
 
 - **Archive:** Jedes Konto hat ein eigenes, unabhängiges Archiv unter `~/Library/Application Support/Inbox Vault/Konten/<Adresse>/`. Jede Mail liegt als Standard-.eml-Datei vor. Mails werden nur lokal gespeichert.
 - **Suchindex (ab Version 4):** Im Archiv liegt der Ordner `index/` mit Daten, die aus deinen Mails abgeleitet sind (z. B. Absender, Betreff, Text, Prüfergebnisse). Er bleibt auf deinem Mac, wird nirgends hin übertragen und ist von Time Machine ausgenommen. Er lässt sich jederzeit neu aufbauen.
+- **Mails lesen (ab Version 5):** HTML-Mails werden abgeschirmt angezeigt: ohne JavaScript und ohne Inhalte aus dem Internet. Externe Bilder, Schriften und Zählpixel werden nie geladen, nichts wird gespeichert. Vorschaudateien von Anhängen liegen nur vorübergehend im temporären Ordner deines Macs und werden beim Beenden der App entfernt. Details: [Mails lesen und suchen](lesen.md).
 - **Verschlüsselung (geplant):** Optional soll ein Archiv in einem verschlüsselten macOS-Disk-Image liegen können. Das ist noch nicht verfügbar.
 - **Passwörter:** Das App-Passwort (Gmail) bzw. app-spezifische Passwort (iCloud) wird im macOS-Schlüsselbund gespeichert, nicht im Archiv.
 
