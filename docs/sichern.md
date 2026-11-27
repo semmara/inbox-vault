@@ -22,7 +22,9 @@ Ab Version 4 prüft Inbox Vault die neu gesicherten Mails automatisch (Prüfsumm
 
 ## Was die App am Postfach ändert
 
-Nichts. Inbox Vault liest nur. Es wird nichts verschoben oder gelöscht, und auch der Gelesen-Status deiner Mails bleibt unverändert.
+Nichts. Für die Sicherung verbindet sich Inbox Vault nur lesend. Es wird nichts verschoben oder gelöscht, und auch der Gelesen-Status deiner Mails bleibt unverändert.
+
+Nur wenn du ab Version 7 selbst **aufräumst**, verschiebt die App die von dir ausgewählten Mails in den Papierkorb des Anbieters, über eine eigene Verbindung und erst nach einer Vorschau. Siehe [Aufräumen](aufraeumen.md).
 
 ## Wo liegen die Mails?
 

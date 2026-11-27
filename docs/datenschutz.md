@@ -7,12 +7,14 @@ Kurz gesagt: Deine Mails bleiben auf deinem Mac. Es gibt keine Telemetrie und ke
 - **Archive:** Jedes Konto hat ein eigenes, unabhängiges Archiv unter `~/Library/Application Support/Inbox Vault/Konten/<Adresse>/`. Jede Mail liegt als Standard-.eml-Datei vor. Mails werden nur lokal gespeichert.
 - **Suchindex (ab Version 4):** Im Archiv liegt der Ordner `index/` mit Daten, die aus deinen Mails abgeleitet sind (z. B. Absender, Betreff, Text, Prüfergebnisse). Er bleibt auf deinem Mac, wird nirgends hin übertragen und ist von Time Machine ausgenommen. Er lässt sich jederzeit neu aufbauen.
 - **Mails lesen (ab Version 5):** HTML-Mails werden abgeschirmt angezeigt: ohne JavaScript und ohne Inhalte aus dem Internet. Externe Bilder, Schriften und Zählpixel werden nie geladen, nichts wird gespeichert. Vorschaudateien von Anhängen liegen nur vorübergehend im temporären Ordner deines Macs und werden beim Beenden der App entfernt. Details: [Mails lesen und suchen](lesen.md).
+- **Löschprotokoll (ab Version 7):** Wenn du aufräumst, hält Inbox Vault jeden Lauf im Archiv fest (Datei `log/cleanup.jsonl`). Das Protokoll bleibt auf deinem Mac. Details: [Aufräumen](aufraeumen.md).
 - **Verschlüsselung (geplant):** Optional soll ein Archiv in einem verschlüsselten macOS-Disk-Image liegen können. Das ist noch nicht verfügbar.
 - **Passwörter:** Das App-Passwort (Gmail) bzw. app-spezifische Passwort (iCloud) wird im macOS-Schlüsselbund gespeichert, nicht im Archiv.
 
 ## Was wird übertragen?
 
 - **Mailserver des Anbieters:** Die App verbindet sich per IMAP nur mit `imap.gmail.com` (Gmail) bzw. `imap.mail.me.com` (iCloud). Die Verbindung ist immer per TLS verschlüsselt.
+- **Nur lesend, außer beim Aufräumen:** Für die Sicherung verbindet sich die App nur lesend und verändert nichts am Postfach. Nur beim [Aufräumen](aufraeumen.md) (ab Version 7) öffnet sie eine eigene Verbindung, die ausschließlich die von dir ausgewählten Mails in den Papierkorb des Anbieters verschieben kann. Endgültig löschen kann die App nichts.
 - **Update-Prüfung:** Die App fragt bei GitHub die öffentliche Release-Liste ab, um zu sehen, ob es eine neue Version gibt. Dabei sieht GitHub deine IP-Adresse.
 - Sonst nichts. Keine Telemetrie, keine Nutzungsstatistik, kein Server des Entwicklers.
 

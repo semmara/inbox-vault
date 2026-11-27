@@ -1,5 +1,24 @@
 # Änderungen
 
+## Version 7 – 27.11.2026
+
+Neu: Aufräumen – Mails auf dem Server in den Papierkorb legen, um Speicher freizugeben:
+- Auswahl in der Analyse (Knopf „In den Papierkorb legen …“), in jeder Mailliste (Papierkorb-Knopf oder ⌘⌫) oder mit einer Regel „Mails älter als N Jahre“ unter „Aufräumen“ in der Seitenleiste. Die Regel wird nie automatisch ausgeführt.
+- Vorher zeigt eine Vorschau Anzahl, Größe, betroffene Postfächer und was ausgenommen wird (z. B. noch nicht geprüft, schon aufgeräumt, mit Stern markiert). „Abbrechen“ ist der Standardknopf.
+- Sicherheit: Nur gesicherte und geprüfte Mails kommen in Frage. Unmittelbar vorher werden Mail-Datei (SHA-256, Größe) und Server (Größe, Eingangsdatum, Anfang der Mail, bei Gmail die Gmail-Kennung) verglichen. Was nicht passt, bleibt unangetastet und wird mit Grund genannt.
+- Mails kommen nur in den Papierkorb des Anbieters und werden nie endgültig gelöscht. Den Papierkorb leerst du selbst; erst dann wird Speicher frei. Das Archiv auf dem Mac bleibt vollständig, aufgeräumte Mails bleiben les- und durchsuchbar (Papierkorb-Symbol in der Liste).
+- Löschprotokoll: Jeder Lauf wird im Archiv festgehalten und auf der Seite „Aufräumen“ aufgelistet.
+- Analyse: Neuer Schalter „Nur Mails auf dem Server“ und neue Übersichtszahl „Aufgeräumt“.
+- Die Sicherung verbindet sich weiterhin nur lesend. Nur beim Aufräumen öffnet die App eine eigene Verbindung, die ausschließlich die ausgewählten Mails in den Papierkorb verschieben kann.
+
+Behoben: Gelegentlicher Fehler „database is locked“ beim Öffnen eines Kontos.
+
+Wichtig beim Update: Beim ersten Start fragt die App, ob das Archiv aktualisiert werden soll (Archivformat 4). Vorher legt sie eine Kopie der Verwaltungsdaten an, die Mails selbst bleiben unverändert. Danach wird der Suchindex einmal neu aufgebaut und alle Mails werden geprüft, das kann einige Minuten dauern. Danach können Version 6 und älter dieses Archiv nicht mehr öffnen. Eine Time-Machine-Sicherung vor dem Update ist sinnvoll.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/7)
+
 ## Version 6 – 27.11.2026
 
 Neu: Analyse – wo steckt der Speicher?

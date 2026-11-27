@@ -1,6 +1,6 @@
 # Mails lesen und suchen
 
-Ab Version 5 kannst du die gesicherten Mails direkt in Inbox Vault lesen, auch ohne Internetverbindung. Die App liest nur und verändert weder dein Postfach noch die gesicherten Mail-Dateien.
+Ab Version 5 kannst du die gesicherten Mails direkt in Inbox Vault lesen, auch ohne Internetverbindung. Beim Lesen verändert die App weder dein Postfach noch die gesicherten Mail-Dateien.
 
 ## Seitenleiste
 
@@ -9,7 +9,8 @@ Für jedes Konto gibt es einen Abschnitt mit der Kontoadresse als Überschrift. 
 - **„Sicherung“**: die [Sicherungsansicht](sichern.md),
 - **„Alle Mails“**: alle gesicherten Mails des Kontos,
 - die **Postfächer**: bei Gmail die Labels, bei iCloud die Ordner. Die Systemlabels von Gmail heißen „Posteingang“, „Markiert“, „Wichtig“, „Gesendet“ und „Entwürfe“,
-- ab Version 6 **„Analyse“**: zeigt, wo der Speicher steckt ([Anleitung](analyse.md)).
+- ab Version 6 **„Analyse“**: zeigt, wo der Speicher steckt ([Anleitung](analyse.md)),
+- ab Version 7 **„Aufräumen“**: Mails in den Papierkorb des Anbieters legen ([Anleitung](aufraeumen.md)).
 
 Die Zahl der ungelesenen Mails steht als Kennzeichen daneben.
 
@@ -19,9 +20,10 @@ Links steht die Liste, rechts die gewählte Mail. Die neuesten Mails stehen oben
 
 - einen **blauen Punkt**: ungelesen,
 - ein **Fähnchen**: markiert,
-- eine **Büroklammer**: die Mail hat Anhänge.
+- eine **Büroklammer**: die Mail hat Anhänge,
+- ein **Papierkorb-Symbol** (ab Version 7): die Mail wurde aufgeräumt, also auf dem Server in den Papierkorb verschoben. Hier bleibt sie les- und durchsuchbar.
 
-**„Gelesen“ und „Markiert“ zeigen den Stand der letzten Sicherung.** Inbox Vault ändert am Postfach nichts. Wenn du eine Mail in Inbox Vault öffnest, wird sie also nicht im Postfach als gelesen markiert.
+**„Gelesen“ und „Markiert“ zeigen den Stand der letzten Sicherung.** Beim Lesen ändert Inbox Vault am Postfach nichts. Wenn du eine Mail in Inbox Vault öffnest, wird sie also nicht im Postfach als gelesen markiert.
 
 ### Nach Konversationen ordnen
 

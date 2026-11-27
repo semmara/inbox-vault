@@ -1,6 +1,6 @@
 # Gesicherte Mails prüfen
 
-Ab Version 4 prüft Inbox Vault, ob jede gesicherte Mail noch unverändert und vollständig auf deinem Mac liegt. Nur geprüfte Mails gelten als gesichert. Diese Prüfung ist später die Grundlage für das Aufräumen (geplant): Es soll nur angeboten werden, was gesichert **und** geprüft ist.
+Ab Version 4 prüft Inbox Vault, ob jede gesicherte Mail noch unverändert und vollständig auf deinem Mac liegt. Nur geprüfte Mails gelten als gesichert. Diese Prüfung ist die Grundlage für das [Aufräumen](aufraeumen.md) (ab Version 7): Es kommt nur in Frage, was gesichert **und** geprüft ist.
 
 ## Was wird geprüft?
 
