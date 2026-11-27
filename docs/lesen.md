@@ -8,7 +8,8 @@ Für jedes Konto gibt es einen Abschnitt mit der Kontoadresse als Überschrift. 
 
 - **„Sicherung“**: die [Sicherungsansicht](sichern.md),
 - **„Alle Mails“**: alle gesicherten Mails des Kontos,
-- die **Postfächer**: bei Gmail die Labels, bei iCloud die Ordner. Die Systemlabels von Gmail heißen „Posteingang“, „Markiert“, „Wichtig“, „Gesendet“ und „Entwürfe“.
+- die **Postfächer**: bei Gmail die Labels, bei iCloud die Ordner. Die Systemlabels von Gmail heißen „Posteingang“, „Markiert“, „Wichtig“, „Gesendet“ und „Entwürfe“,
+- ab Version 6 **„Analyse“**: zeigt, wo der Speicher steckt ([Anleitung](analyse.md)).
 
 Die Zahl der ungelesenen Mails steht als Kennzeichen daneben.
 
@@ -70,4 +71,5 @@ Die Suche nutzt den Suchindex im Archiv (Ordner `index/`). Beim ersten Start von
 
 - [Sichern](sichern.md)
 - [Gesicherte Mails prüfen](pruefen.md)
+- [Analyse: Wo steckt der Speicher?](analyse.md)
 - [Datenschutz](datenschutz.md)

@@ -1,5 +1,24 @@
 # Änderungen
 
+## Version 6 – 27.11.2026
+
+Neu: Analyse – wo steckt der Speicher?
+- Unter jedem Konto gibt es in der Seitenleiste den Eintrag „Analyse“. Oben steht eine Übersicht mit Anzahl der Mails, Größe, Zeitraum und wie viele davon geprüft sind.
+- Sechs Bereiche, jeweils als sortierbare Tabelle mit Anzahl, Größe, Anteil am Speicher und dem neuesten Datum:
+  - Absender, auf Wunsch nach Domain zusammengefasst
+  - Postfächer
+  - Jahre, mit Balkendiagramm
+  - Newsletter
+  - Große Mails
+  - Anhänge
+- „Mails anzeigen“ (Knopf, Doppelklick oder Return) öffnet genau die Mails einer Zeile als Liste. Mit ⌘[ geht es zurück zur Analyse. Große Mails und Anhänge lassen sich direkt öffnen.
+- Newsletter werden an den Kopfzeilen „List-Id“ bzw. „List-Unsubscribe“ erkannt. Ein Symbol zeigt, ob der Absender eine Abmeldung anbietet; Inbox Vault meldet selbst nicht ab.
+- Alles läuft lokal und ohne Netzwerk, an den gesicherten Mails wird nichts verändert. Die Analyse ist die Grundlage für das kommende Aufräumen.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/6)
+
 ## Version 5 – 27.11.2026
 
 Gesicherte Mails lesen und durchsuchen:
