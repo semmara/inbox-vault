@@ -1,0 +1,32 @@
+# Sichern
+
+Inbox Vault kopiert die Mails eines Kontos als Standard-.eml-Dateien auf deinen Mac. Dafür muss das Konto [eingerichtet](konto-einrichten.md) sein.
+
+## Sicherung starten
+
+1. Wähle das Konto in der Seitenleiste.
+2. Klicke auf **„Jetzt sichern“** (⇧⌘B).
+3. Zum Abbrechen: **⌘.**
+
+Die erste Sicherung ist vollständig und kann bei großen Postfächern lange dauern. Danach lädt Inbox Vault nur noch, was neu ist.
+
+## Unterbrechen und fortsetzen
+
+- Wenn du abbrichst oder die App beendest, geht nichts verloren. Die nächste Sicherung macht dort weiter, wo die letzte aufgehört hat.
+- Während einer Sicherung verhindert die App den Ruhezustand deines Macs.
+- Bei Gmail kann das Tageslimit für den IMAP-Download die Sicherung vorzeitig beenden. Siehe [Konto einrichten](konto-einrichten.md).
+
+## Was die App am Postfach ändert
+
+Nichts. Inbox Vault liest nur. Es wird nichts verschoben oder gelöscht, und auch der Gelesen-Status deiner Mails bleibt unverändert.
+
+## Wo liegen die Mails?
+
+- Im Finder: Konto wählen und **„Im Finder zeigen“** (⇧⌘R).
+- Ablage: `~/Library/Application Support/Inbox Vault/Konten/<Adresse>/`
+- Je Mail eine `.eml`-Datei im Standardformat. Du kannst sie auch ohne Inbox Vault öffnen.
+- Time Machine sichert den Ordner mit.
+
+## Konto entfernen
+
+Siehe [Konto entfernen](konto-entfernen.md).

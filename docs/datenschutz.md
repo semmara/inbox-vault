@@ -4,13 +4,13 @@ Kurz gesagt: Deine Mails bleiben auf deinem Mac. Es gibt keine Telemetrie und ke
 
 ## Wo liegen deine Daten?
 
-- **Archive:** Jedes Konto hat ein eigenes, unabhängiges Archiv unter `~/Library/Application Support/Inbox Vault/`. Jede Mail liegt als Standard-.eml-Datei vor.
-- **Verschlüsselung:** Optional kann ein Archiv in einem verschlüsselten macOS-Disk-Image liegen. Standardmäßig ist das aus.
+- **Archive:** Jedes Konto hat ein eigenes, unabhängiges Archiv unter `~/Library/Application Support/Inbox Vault/Konten/<Adresse>/`. Jede Mail liegt als Standard-.eml-Datei vor. Mails werden nur lokal gespeichert.
+- **Verschlüsselung (geplant):** Optional soll ein Archiv in einem verschlüsselten macOS-Disk-Image liegen können. Das ist noch nicht verfügbar.
 - **Passwörter:** Das App-Passwort (Gmail) bzw. app-spezifische Passwort (iCloud) wird im macOS-Schlüsselbund gespeichert, nicht im Archiv.
 
 ## Was wird übertragen?
 
-- **Mailserver des Anbieters:** Die App verbindet sich per IMAP nur mit `imap.gmail.com` (Gmail) bzw. `imap.mail.me.com` (iCloud).
+- **Mailserver des Anbieters:** Die App verbindet sich per IMAP nur mit `imap.gmail.com` (Gmail) bzw. `imap.mail.me.com` (iCloud). Die Verbindung ist immer per TLS verschlüsselt.
 - **Update-Prüfung:** Die App fragt bei GitHub die öffentliche Release-Liste ab, um zu sehen, ob es eine neue Version gibt. Dabei sieht GitHub deine IP-Adresse.
 - Sonst nichts. Keine Telemetrie, keine Nutzungsstatistik, kein Server des Entwicklers.
 
@@ -21,7 +21,7 @@ Es erfolgt keine Weitergabe deiner Daten an den Entwickler oder an Dritte.
 ## Daten löschen
 
 1. Beende Inbox Vault.
-2. Lösche den Ordner `~/Library/Application Support/Inbox Vault/` (im Finder: Menü „Gehe zu“ → „Gehe zum Ordner…“ und den Pfad eingeben). Dadurch gehen die gesicherten Mails unwiderruflich verloren, sofern du keine eigene Kopie hast.
+2. Entfernte Konten liegen im Ordner „Entfernte Konten“ und werden nicht automatisch gelöscht. Lösche den Ordner `~/Library/Application Support/Inbox Vault/` (im Finder: Menü „Gehe zu“ → „Gehe zum Ordner…“ und den Pfad eingeben). Dadurch gehen die gesicherten Mails unwiderruflich verloren, sofern du keine eigene Kopie hast.
 3. Öffne die **Schlüsselbundverwaltung** und lösche die Einträge von Inbox Vault.
 4. Widerrufe bei Bedarf das App-Passwort bei [Google](https://myaccount.google.com/apppasswords) bzw. [Apple](https://account.apple.com).
 

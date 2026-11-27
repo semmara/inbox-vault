@@ -1,0 +1,39 @@
+# Konto einrichten (Gmail und iCloud)
+
+Inbox Vault meldet sich mit einem Passwort an, das nur für diese App gilt. Du brauchst es, bevor du ein Konto hinzufügst. Wie du es erstellst, steht in diesen Anleitungen:
+
+- [Gmail: App-Passwort erstellen](gmail-app-passwort.md)
+- [iCloud: App-spezifisches Passwort erstellen](icloud-app-passwort.md)
+
+Voraussetzung ab Version 2: Mac mit Apple Silicon und macOS 15 oder neuer.
+
+## Konto in der App hinzufügen
+
+1. Wähle im Menü **Ablage** den Eintrag **„Konto hinzufügen …“** (⌘N) oder klicke unten in der Seitenleiste auf **„+“**.
+2. Wähle den Anbieter: Gmail oder iCloud.
+3. Die App zeigt eine kurze Anleitung zum Passwort. Erstelle das Passwort wie oben verlinkt.
+4. Gib deine Adresse (z. B. `max.mustermann@example.com`) und das Passwort ein.
+5. Klicke auf **„Verbinden“**. Inbox Vault testet die Verbindung zum Mailserver.
+6. Prüfe die Übersicht und klicke auf **„Konto hinzufügen“**.
+
+Danach erscheint das Konto in der Seitenleiste. Wie du die erste Sicherung startest, steht unter [Sichern](sichern.md).
+
+## Das Passwort
+
+Das Passwort wird nur im macOS-Schlüsselbund dieses Macs gespeichert, nicht im Archiv und nicht in Dateien.
+
+Inbox Vault ist nicht von Apple notarisiert (ad-hoc signiert). Deshalb kann macOS nach einem Update der App einmal fragen, ob Inbox Vault auf den Schlüsselbund-Eintrag zugreifen darf. Wähle dann **„Immer erlauben“**.
+
+## Gmail: Besonderheiten
+
+- Die 2-Schritt-Bestätigung muss eingeschaltet sein. Bei Firmen-, Schul- und Organisationskonten, bei aktivem Erweitertem Schutz und wenn die 2-Schritt-Bestätigung nur mit Sicherheitsschlüsseln eingerichtet ist, bietet Google keine App-Passwörter an. Dann lässt sich das Konto mit Inbox Vault nicht nutzen. Wird dein Google-Passwort geändert, werden App-Passwörter widerrufen. Quelle: [Google: App-Passwörter verwenden](https://support.google.com/accounts/answer/185833?hl=de)
+- IMAP ist bei Gmail seit Januar 2025 immer eingeschaltet und muss nicht mehr aktiviert werden. Quelle: [Google: Gmail mit einem E-Mail-Programm über IMAP abrufen](https://support.google.com/mail/answer/7126229?hl=de)
+- Inbox Vault sichert den Ordner **„Alle Nachrichten“** samt Labels.
+- Hinweis: Meldet die App, dass „Alle Nachrichten“ nicht sichtbar ist, öffne Gmail im Browser und gehe zu **Einstellungen → Alle Einstellungen → Labels**. Schalte bei „Alle Nachrichten“ **„In IMAP anzeigen“** ein und versuche es erneut.
+- Tageslimit: Gmail begrenzt den IMAP-Download pro Tag. Google nennt 2500 MB. Quelle: [Google: Bandbreitenbegrenzungen](https://support.google.com/a/answer/1071518?hl=de). Inbox Vault stoppt eine Sicherung vorher geordnet und macht beim nächsten Mal an derselben Stelle weiter. Bei einem großen Postfach kann die erste Sicherung deshalb mehrere Tage dauern.
+
+## iCloud: Besonderheiten
+
+- Die Zwei-Faktor-Authentifizierung muss für deinen Apple Account eingeschaltet sein. Quelle: [Apple: App-spezifische Passwörter verwenden](https://support.apple.com/de-de/102654)
+- iCloud Mail braucht eine `@icloud.com`-Adresse. Quelle: [Apple: iCloud Mail einrichten](https://support.apple.com/de-de/guide/icloud/mmdd8d1c5c/icloud)
+- Gesichert werden alle Ordner außer Papierkorb und Spam.

@@ -11,7 +11,7 @@ Die **2-Schritt-Bestätigung** muss für dein Google-Konto eingeschaltet sein. O
 1. Öffne <https://myaccount.google.com/apppasswords> und melde dich bei Bedarf bei deinem Google-Konto an.
 2. Lege dort ein neues App-Passwort an. Vergib einen Namen, den du später wiedererkennst, z. B. „Inbox Vault“. (Die genauen Bezeichnungen der Eingabefelder und Schaltflächen auf dieser Seite konnten wir nicht offiziell nachprüfen und ändert Google gelegentlich.)
 3. Google zeigt dir einen **16-stelligen Code** an. Kopiere ihn sofort. Laut Google kann jedes App-Passwort **nur einmal** angesehen werden. Geht es verloren, erstellst du ein neues.
-4. Gib den Code in Inbox Vault ein, wenn du ein Gmail-Konto hinzufügst.
+4. Gib den Code in Inbox Vault ein, wenn du ein Gmail-Konto hinzufügst. Die Schritte in der App stehen unter [Konto einrichten](konto-einrichten.md).
 
 ## Gut zu wissen
 
