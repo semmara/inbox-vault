@@ -1,5 +1,13 @@
 # Änderungen
 
+## Version 8 – 28.11.2026
+
+Behoben: Bei der Einrichtung eines Kontos hat macOS die Adresse beim Tippen teilweise automatisch groß geschrieben, z. B. nach einem Punkt. Inbox Vault schreibt Adressen jetzt immer klein und entfernt versehentliche Leerzeichen. Bei schon eingerichteten Konten zeigt die App die Adresse ebenfalls klein an. Gmail und iCloud unterscheiden bei Adressen nicht zwischen Groß- und Kleinschreibung, an Anmeldung und Sicherung ändert sich daher nichts. Gesicherte Daten bleiben unverändert.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/8)
+
 ## Version 7 – 27.11.2026
 
 Neu: Aufräumen – Mails auf dem Server in den Papierkorb legen, um Speicher freizugeben:
