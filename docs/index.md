@@ -1,5 +1,5 @@
 ---
-title: Inbox Vault – E-Mails sicher auf dem Mac
+title: E-Mails sicher auf dem Mac
 description: Inbox Vault sichert E-Mails von Gmail, iCloud und anderen IMAP-Anbietern lokal auf deinem Mac – lesbar, durchsuchbar, geprüft. Danach räumst du dein Postfach auf, ohne eine Mail zu verlieren.
 wide: true
 ---

@@ -1,5 +1,5 @@
 ---
-title: Inbox Vault – your email, safe on your Mac
+title: Your email, safe on your Mac
 description: Inbox Vault backs up email from Gmail, iCloud and other IMAP providers locally on your Mac – verified, readable and searchable. Then clean up your mailbox without losing a single message.
 lang: en
 wide: true
