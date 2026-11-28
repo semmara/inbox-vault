@@ -1,10 +1,16 @@
 # Häufige Fragen
 
 ## Mein Gmail-Speicher ist voll. Wie hilft Inbox Vault?
-Es sichert und prüft zuerst alle Mails auf deinem Mac. Danach legst du gezielt große, alte oder unwichtige Mails in den Gmail-Papierkorb; nach dem Leeren ist der Speicher frei. Die Mails bleiben auf dem Mac lesbar und lassen sich jederzeit zurücklegen. Schritt für Schritt: [Gmail-Speicher freigeben](gmail-speicher-freigeben.md).
+Es sichert und prüft zuerst alle Mails auf deinem Mac. Danach löschst du gezielt große, alte oder unwichtige Mails aus Gmail („Aus Gmail löschen …“); im Standard ist der Speicher gleich frei. Die Mails bleiben auf dem Mac lesbar und lassen sich jederzeit zurücklegen. Schritt für Schritt: [Gmail-Speicher freigeben](gmail-speicher-freigeben.md).
 
 ## Kann dabei eine Mail verloren gehen?
-Inbox Vault räumt nur Mails auf, die gesichert und geprüft sind, vergleicht jede unmittelbar vorher noch einmal mit Datei und Server und legt sie nur in den Papierkorb – endgültig gelöscht wird erst, wenn du den Papierkorb leerst. Die gesicherten `.eml`-Dateien werden nie verändert. Sichere deinen Mac zusätzlich mit Time Machine, dann ist das Archiv selbst auch geschützt. Details: [Aufräumen](aufraeumen.md).
+Inbox Vault löscht nur Mails, die gesichert und geprüft sind, und vergleicht jede unmittelbar vorher noch einmal mit Datei und Server. Was nicht passt, bleibt auf dem Server. Im Standard werden die Mails zuerst in den Papierkorb verschoben und genau diese dann dort endgültig gelöscht; danach liegen sie nur noch im Archiv auf deinem Mac. Wer lieber den Papierkorb nutzt (30 Tage zurückholbar), stellt das unter Einstellungen → „Sicherung“ → „Gelöschte Mails“ um. Die gesicherten `.eml`-Dateien werden nie verändert. Sichere deinen Mac zusätzlich mit Time Machine, denn gelöschte Mails liegen danach nur noch im Archiv. Details: [Speicher freigeben](aufraeumen.md).
+
+## Werden Mails automatisch gelöscht, wenn sie älter als X sind?
+Nein. Die Regel „Mails älter als N Jahre“ (Seitenleiste → „Speicher freigeben“) läuft nie automatisch, sondern nur, wenn du „Regel anwenden …“ klickst und die Vorschau bestätigst.
+
+## Wie finde ich in Gmail gelöschte Mails im Archiv?
+In Inbox Vault sind sie weiter les- und durchsuchbar. In der Liste und in der Mailansicht steht **„Nur noch im Archiv“** (Archiv-Symbol) bei Mails, die endgültig vom Server gelöscht sind, und **„Im Papierkorb des Servers“** (Papierkorb-Symbol) bei Mails, die noch im Papierkorb liegen. In der Analyse zeigt der Schalter „Nur Mails auf dem Server“, was noch bei Gmail liegt. Siehe [Mails lesen](lesen.md).
 
 ## Welche Anbieter werden unterstützt?
 Gmail und iCloud, jeweils per IMAP mit einem App-Passwort. Ab Version 12 auch andere Anbieter mit IMAP, z. B. GMX, WEB.DE, Telekom, mailbox.org und STRATO. Siehe [Konto einrichten](konto-einrichten.md).
@@ -31,9 +37,9 @@ Auf deinem Mac unter `~/Library/Application Support/Inbox Vault/Konten/<Adresse>
 Ja. Jede Mail ist eine normale .eml-Datei. Außerdem kannst du als mbox exportieren (z. B. für Apple Mail oder Thunderbird): [Wiederherstellen und exportieren](wiederherstellen.md). Ein verschlüsseltes Archiv öffnest du per Doppelklick: [Verschlüsselung](verschluesselung.md).
 
 ## Löscht Inbox Vault Mails?
-Nie endgültig. Nur wenn du selbst aufräumst, legt die App ausgewählte Mails in den Papierkorb des Anbieters, und zwar nur gesicherte und geprüfte. Den Papierkorb leerst du selbst. Siehe [Aufräumen](aufraeumen.md).
+Nur, wenn du selbst Speicher freigibst („Aus Gmail löschen …“), und nur gesicherte und geprüfte Mails, nach einer Vorschau. Im Standard (ab Version 14) werden sie auf dem Server endgültig gelöscht und liegen nur noch im Archiv; auf Wunsch legt die App sie stattdessen nur in den Papierkorb. Andere Mails im Papierkorb fasst sie nie an. Siehe [Speicher freigeben](aufraeumen.md).
 
-## Kann ich Aufgeräumtes zurückholen?
+## Kann ich gelöschte Mails zurückholen?
 Ja, solange die Mail im Archiv liegt: Mit „Wiederherstellen“ legt die App sie ins Postfach zurück. Siehe [Wiederherstellen](wiederherstellen.md).
 
 ## Warum muss ich „Dennoch öffnen“ wählen?
@@ -55,7 +61,7 @@ Nein, dort wartet die Sicherung, bis eine normale Verbindung besteht. Mit „Tro
 Nein. Sie lässt sich nur bei der Einrichtung eines neuen Kontos wählen. Als Alternative verschlüsselt FileVault den ganzen Mac. Siehe [Verschlüsselung](verschluesselung.md).
 
 ## Ich habe das Archiv-Passwort vergessen.
-Es lässt sich nicht wiederherstellen. Ohne Passwort sind die gesicherten Mails nicht lesbar. Mails, die noch beim Anbieter liegen, kannst du neu sichern: das gesperrte Konto [entfernen](konto-entfernen.md) und neu einrichten. **Aufgeräumte Mails, die beim Anbieter nicht mehr liegen, sind dann verloren** – deshalb das Passwort unbedingt sicher notieren.
+Es lässt sich nicht wiederherstellen. Ohne Passwort sind die gesicherten Mails nicht lesbar. Mails, die noch beim Anbieter liegen, kannst du neu sichern: das gesperrte Konto [entfernen](konto-entfernen.md) und neu einrichten. **Mails, die nur noch im Archiv liegen, sind dann verloren** – deshalb das Passwort unbedingt sicher notieren.
 
 ## Sendet die App Daten?
 Nein. Es gibt keine Telemetrie. Die App verbindet sich nur mit dem Mailserver deines Anbieters und prüft bei GitHub auf neue Versionen (abschaltbar). Siehe [Datenschutz](datenschutz.md).

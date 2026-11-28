@@ -36,11 +36,11 @@ Die Angaben können sich ändern. Im Zweifel gilt die Seite des Anbieters.
 
 Alle Ordner **außer Papierkorb und Spam**, wie bei iCloud. Sonderordner (Papierkorb, Spam, Gesendet …) erkennt die App an den Angaben des Servers, sonst an üblichen Namen.
 
-## Aufräumen und Wiederherstellen
+## Speicher freigeben und Wiederherstellen
 
 Beides funktioniert wie bei iCloud:
 
-- **[Aufräumen](aufraeumen.md)** legt Mails nur in den Papierkorb. Das geht nur, wenn die App **genau einen Papierkorb** erkennt. Sonst bleibt Aufräumen für dieses Konto gesperrt.
+- **[Speicher freigeben](aufraeumen.md)** („Aus dem Postfach löschen …“) legt Mails in den Papierkorb und löscht sie dort je nach Einstellung „Gelöschte Mails“ sofort endgültig. Das geht nur, wenn die App **genau einen Papierkorb** erkennt. Sonst bleibt es für dieses Konto gesperrt.
 - **[Wiederherstellen](wiederherstellen.md)** fügt Mails nur hinzu, am liebsten in den ursprünglichen Ordner.
 
 Anders als bei Gmail gibt es keine Labels, sondern Ordner. Ablauf und Sicherheitsregeln sind sonst gleich.

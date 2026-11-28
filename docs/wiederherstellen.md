@@ -10,7 +10,7 @@ Wiederherstellen **fügt nur hinzu**: Auf dem Server wird nichts gelöscht, vers
 
 Du hast zwei Wege:
 
-- **Aufgeräumte Mails:** In der Seitenleiste gibt es je Konto den Eintrag **„Wiederherstellen“**. Dort steht der Abschnitt **„Wiederherstellen“** mit **„Aufgeräumte Mails“**, das sind alle Mails, die Inbox Vault in den Papierkorb gelegt hat (siehe [Aufräumen](aufraeumen.md)). Klicke auf **„Wiederherstellen …“**.
+- **Mails, die nur noch im Archiv liegen:** In der Seitenleiste gibt es je Konto den Eintrag **„Wiederherstellen“**. Dort steht der Abschnitt **„Wiederherstellen“** mit **„Alle Mails, die nur noch im Archiv liegen“** (bis Version 13 „Alle aufgeräumten Mails“), das sind alle Mails, die Inbox Vault vom Server gelöscht oder in den Papierkorb gelegt hat (siehe [Speicher freigeben](aufraeumen.md)). Klicke auf **„Wiederherstellen …“**.
 - **Einzelne Mails, Konversationen oder ganze Postfächer:** Wähle in einer Mailliste das Menü **„Aktionen“** und dann **„Auswahl wiederherstellen …“** oder **„Alle in dieser Liste wiederherstellen …“**. Ab Version 12 kannst du in der Liste mehrere Mails mit ⌘-Klick oder ⇧-Klick wählen. Wiederherstellen wirkt dann auf alle gewählten Mails; gewählte Konversationen zählen immer mit allen Mails.
 
 ### Vorschau
@@ -21,7 +21,7 @@ Bevor etwas passiert, zeigt Inbox Vault eine Vorschau:
 - das Ziel,
 - was **ausgenommen** wird, jeweils mit Grund.
 
-Mit dem Schalter **„Nur aufgeräumte Mails“** beschränkst du die Auswahl auf Mails, die Inbox Vault aufgeräumt hat.
+Mit dem Schalter **„Nur Mails, die nur noch im Archiv liegen“** beschränkst du die Auswahl auf Mails, die Inbox Vault vom Server gelöscht hat.
 
 Mit **„… wiederherstellen“** (Return) startest du, mit **„Abbrechen“** (Esc) schließt du die Vorschau, ohne dass etwas passiert. Auch während des Laufs kannst du abbrechen.
 
@@ -48,7 +48,7 @@ So ziehst du auch von einem Anbieter zum anderen um: Konto des neuen Anbieters e
 
 ### Keine Doppelten
 
-Liegt im Zielordner schon dieselbe Mail (gleiche Message-ID und Größe), wird sie übersprungen. Mails ohne Message-ID lassen sich so nicht prüfen. Sie werden nur zurückgelegt, wenn Inbox Vault sie aufgeräumt hat, und nur einmal.
+Liegt im Zielordner schon dieselbe Mail (gleiche Message-ID und Größe), wird sie übersprungen. Mails ohne Message-ID lassen sich so nicht prüfen. Sie werden nur zurückgelegt, wenn Inbox Vault sie vom Server gelöscht hat, und nur einmal.
 
 ### Mails, die noch im Papierkorb liegen
 
@@ -110,7 +110,7 @@ Quelle: [Apple, Mail-Benutzerhandbuch: Postfächer importieren oder exportieren]
 ## Siehe auch
 
 - [Exportieren](exportieren.md)
-- [Aufräumen](aufraeumen.md)
+- [Speicher freigeben](aufraeumen.md)
 - [Mails lesen und suchen](lesen.md)
 - [Sichern](sichern.md)
 - [Datenschutz](datenschutz.md)

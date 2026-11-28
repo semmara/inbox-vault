@@ -1,5 +1,26 @@
 # Änderungen
 
+## Version 14 – 28.11.2026
+
+Version 13 gibt es nicht: Auf Version 12 folgt Version 14.
+
+Neu:
+- Gelöschte Mails: Unter Einstellungen → „Sicherung“ → „Gelöschte Mails:“ wählst du, was beim Speicher freigeben passiert. **„Sofort endgültig löschen (Speicher gleich frei)“** ist der neue Standard: Inbox Vault legt die Mails in den Papierkorb und löscht genau diese Mails dort sofort endgültig – nur, wenn sie gesichert und unmittelbar vorher geprüft sind. Vorher prüft es jede Archivdatei erneut und vergleicht die Mail im Papierkorb. Andere Mails im Papierkorb werden nie angefasst. Danach liegen die Mails nur noch im Archiv; zurück ins Postfach kommen sie über „Wiederherstellen“. Meldet der Server keine Kennung der verschobenen Mail oder passt die Gegenprobe nicht, bleibt die Mail im Papierkorb, und das Ergebnis sagt, wie viele. Die Alternative **„In den Papierkorb legen (30 Tage im Postfach zurückholbar)“** verhält sich wie bisher, mit Hinweis und dem Knopf „Papierkorb im Browser öffnen“. Live gegen ein Gmail-Testkonto geprüft: Nur die eigenen Mails verschwanden aus dem Papierkorb, vorher dort liegende blieben. Siehe [Speicher freigeben](docs/aufraeumen.md).
+- Die Vorschau zeigt das Ziel: „Endgültig – danach nur noch im Archiv“ bzw. „Papierkorb von Gmail (30 Tage zurückholbar)“.
+- Neue Markierungen an Mails in Liste und Mailansicht: **„Nur noch im Archiv“** (Archiv-Symbol) und **„Im Papierkorb des Servers“** (Papierkorb-Symbol). Siehe [Mails lesen](docs/lesen.md).
+
+Geändert:
+- Neue Begriffe: „Aufräumen“ heißt jetzt **„Speicher freigeben“**. Die Knöpfe heißen „Aus Gmail löschen …“ (bei iCloud „Aus iCloud löschen …“, sonst „Aus dem Postfach löschen …“), „Alle aus Gmail löschen …“ und in der Analyse „Alle ab … aus Gmail löschen …“ (statt „In den Papierkorb legen …“). Die Vorschau heißt „Aus Gmail löschen“, der rote Knopf „N aus Gmail löschen“, „Abbrechen“ bleibt Standard. Das Tastenkürzel ⌘⌫ bleibt.
+- In der Analyse heißt die Zahl „Aufgeräumt“ jetzt „Nur im Archiv“. Beim Wiederherstellen heißt „Alle aufgeräumten Mails“ jetzt „Alle Mails, die nur noch im Archiv liegen“.
+- Die Regel „Mails älter als N Jahre“ liegt unter „Speicher freigeben“ und läuft weiterhin nie automatisch, sondern nur auf Knopfdruck mit Vorschau.
+- Eine Time-Machine-Sicherung des Macs ist jetzt besonders wichtig, weil gelöschte Mails danach nur noch im Archiv liegen.
+
+Wichtig beim Update: Beim ersten Start fragt die App, ob die Archive aktualisiert werden sollen (Archivformat 8). Es ändert sich nur die Formatnummer, die Mails bleiben unverändert. Danach können Version 12 und älter diese Archive nicht mehr öffnen. Der Suchindex wird einmal neu aufgebaut; das kann bei großen Archiven etwas dauern. Eine Time-Machine-Sicherung vor dem Update ist sinnvoll. Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/14)
+
 ## Version 12 – 28.11.2026
 
 Neu:

@@ -35,14 +35,14 @@ Jedes Google-Konto hat 15 GB kostenlosen Speicher für Gmail, Drive und Fotos zu
 1. **Alles sichern** – jede Mail byte-genau als normale `.eml`-Datei auf deinem Mac.
 2. **Alles prüfen** – Prüfsumme (SHA-256) und Größe jeder Mail. Nur Geprüftes gilt als gesichert.
 3. **Speicherfresser finden** – große Mails, Anhänge, Newsletter, alte Jahrgänge, Absender.
-4. **Aufräumen mit Vorschau** – die Mails wandern in den Gmail-Papierkorb. Leerst du ihn (oder nach 30 Tagen), ist der Speicher frei.
+4. **Aus Gmail löschen mit Vorschau** – Standard: sofort endgültig, der Speicher ist gleich frei. Wahlweise nur in den Papierkorb (30 Tage zurückholbar).
 
 Ausführlich: [Gmail-Speicher freigeben](docs/gmail-speicher-freigeben.md)
 
 ## Warum keine Mail verloren geht
 
 - ✅ **Nur Geprüftes.** Aufgeräumt wird nur, was gesichert und geprüft ist – unmittelbar vorher wird jede Mail noch einmal mit Datei und Server verglichen. Was nicht passt, bleibt unangetastet.
-- 🗑️ **Nur in den Papierkorb.** Inbox Vault löscht nie endgültig; den Papierkorb leerst du selbst. Jeder Lauf steht im Löschprotokoll.
+- 🎯 **Nur das Gewählte.** Erst in den Papierkorb, dann genau diese Mails endgültig – andere Mails im Papierkorb bleiben unberührt. Jeder Lauf steht im Löschprotokoll; nichts passiert automatisch.
 - 📂 **Offenes Format.** Standard-`.eml`-Dateien, die nie verändert werden und die jedes Mailprogramm öffnet. Time Machine sichert sie mit.
 - ↩️ **Jederzeit zurück.** Aufgeräumte Mails mit einem Klick wieder nach Gmail – mit Originaldatum, Labels und Markierungen.
 - 🏠 **Alles bleibt bei dir.** Keine Cloud, kein Konto, keine Telemetrie. Optional verschlüsselt (AES-256).
@@ -52,7 +52,7 @@ Ausführlich: [Gmail-Speicher freigeben](docs/gmail-speicher-freigeben.md)
 | | |
 |---|---|
 | <img src="docs/bilder/analysis-de-light.png" alt="Analyse" width="420"> | **Analyse** – wo steckt der Speicher? Nach Absender, Domain, Postfach, Jahr, Newsletter, großen Mails und Anhängen. [Mehr](docs/analyse.md) |
-| <img src="docs/bilder/cleanup-de-light.png" alt="Aufräumen" width="420"> | **Aufräumen** mit Vorschau – nur Geprüftes, nur in den Papierkorb, mit Löschprotokoll. [Mehr](docs/aufraeumen.md) |
+| <img src="docs/bilder/cleanup-de-light.png" alt="Aus Gmail löschen" width="420"> | **Aus Gmail löschen** mit Vorschau – nur Geprüftes, danach nur noch im Archiv, mit Löschprotokoll. [Mehr](docs/aufraeumen.md) |
 | <img src="docs/bilder/invoices-de-light.png" alt="Rechnungen" width="420"> | **Rechnungen finden** und Belege als PDF sammeln – nur lokal. [Mehr](docs/rechnungen.md) |
 | <img src="docs/bilder/restore-de-light.png" alt="Wiederherstellen" width="420"> | **Wiederherstellen** – zurück ins Postfach oder in ein anderes Konto (z. B. Gmail → iCloud). [Mehr](docs/wiederherstellen.md) |
 | <img src="docs/bilder/setup-server-de-light.png" alt="Einrichtung" width="420"> | **Fast jeder Anbieter** – Gmail, iCloud und IMAP mit Vorlagen für GMX, WEB.DE, Telekom, STRATO, mailbox.org. [Mehr](docs/eigener-imap-server.md) |
@@ -67,7 +67,7 @@ Außerdem: offline lesen und suchen (⌘F), Konversationen, Anhänge mit Quick L
 
 ## Anleitungen
 
-**[Gmail-Speicher freigeben](docs/gmail-speicher-freigeben.md)** · [Konto einrichten](docs/konto-einrichten.md) · [Sichern](docs/sichern.md) · [Prüfen](docs/pruefen.md) · [Lesen](docs/lesen.md) · [Analyse](docs/analyse.md) · [Rechnungen](docs/rechnungen.md) · [Aufräumen](docs/aufraeumen.md) · [Wiederherstellen](docs/wiederherstellen.md) · [Exportieren](docs/exportieren.md) · [Verschlüsselung](docs/verschluesselung.md) · [Konto entfernen](docs/konto-entfernen.md) · [Datenschutz](docs/datenschutz.md) · [FAQ](docs/faq.md)
+**[Gmail-Speicher freigeben](docs/gmail-speicher-freigeben.md)** · [Konto einrichten](docs/konto-einrichten.md) · [Sichern](docs/sichern.md) · [Prüfen](docs/pruefen.md) · [Lesen](docs/lesen.md) · [Analyse](docs/analyse.md) · [Rechnungen](docs/rechnungen.md) · [Speicher freigeben](docs/aufraeumen.md) · [Wiederherstellen](docs/wiederherstellen.md) · [Exportieren](docs/exportieren.md) · [Verschlüsselung](docs/verschluesselung.md) · [Konto entfernen](docs/konto-entfernen.md) · [Datenschutz](docs/datenschutz.md) · [FAQ](docs/faq.md)
 
 ## Voraussetzungen
 
@@ -81,7 +81,7 @@ Keine Telemetrie, keine Werbung, keine Konten. Passwörter liegen nur im Schlüs
 
 ## English
 
-**Gmail storage full? Free up space without losing a single email.** Inbox Vault backs up and verifies all your email on your Mac (Gmail, iCloud and other IMAP providers), then moves what you choose to the Gmail Trash – the messages stay readable, searchable and restorable on your Mac. Free, no account, no tracking. The app is available in English and German; the detailed guides are in German. [Website (English)](https://semmara.github.io/inbox-vault/en/)
+**Gmail storage full? Free up space without losing a single email.** Inbox Vault backs up and verifies all your email on your Mac (Gmail, iCloud and other IMAP providers), then deletes what you choose from Gmail – the messages stay readable, searchable and restorable on your Mac. Free, no account, no tracking. The app is available in English and German; the detailed guides are in German. [Website (English)](https://semmara.github.io/inbox-vault/en/)
 
 <a href="https://github.com/semmara/inbox-vault/releases/latest"><img alt="Download the latest version (macOS)" src="docs/bilder/laden-en.svg" width="300" height="56"></a>
 

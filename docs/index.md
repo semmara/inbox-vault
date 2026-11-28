@@ -23,7 +23,7 @@ wide: true
   <li><strong>Alles sichern.</strong> Jede Mail kommt byte-genau als normale .eml-Datei auf deinen Mac – auch große Postfächer, über mehrere Tage, wenn nötig.</li>
   <li><strong>Alles prüfen.</strong> Prüfsumme (SHA-256) und Größe jeder Mail werden kontrolliert. Nur Geprüftes gilt als gesichert.</li>
   <li><strong>Speicherfresser finden.</strong> Die Analyse zeigt große Mails, Anhänge, Newsletter, alte Jahrgänge und Absender – sortiert nach Größe.</li>
-  <li><strong>Aufräumen – mit Vorschau.</strong> Ausgewählte Mails wandern in den Gmail-Papierkorb. Leerst du ihn (oder nach 30 Tagen), ist der Speicher frei.</li>
+  <li><strong>Aus Gmail löschen – mit Vorschau.</strong> Standard: sofort endgültig, der Speicher ist gleich frei. Wahlweise nur in den Papierkorb (30 Tage zurückholbar).</li>
 </ol>
 
 <p><a href="gmail-speicher-freigeben.html">Ausführliche Anleitung: Gmail-Speicher freigeben →</a></p>
@@ -31,8 +31,8 @@ wide: true
 <h2 id="sicherheit">Warum keine Mail verloren geht</h2>
 
 <div class="grid">
-  <div class="card"><h3>✅ Nur Geprüftes</h3><p>Aufgeräumt wird nur, was gesichert und geprüft ist. Unmittelbar vorher wird jede Mail noch einmal mit Datei und Server verglichen – was nicht passt, bleibt unangetastet.</p></div>
-  <div class="card"><h3>🗑️ Nur in den Papierkorb</h3><p>Inbox Vault löscht nie endgültig. Den Papierkorb leerst du selbst – bis dahin lässt sich alles in Gmail rückgängig machen. Jeder Lauf steht im Löschprotokoll.</p></div>
+  <div class="card"><h3>✅ Nur Geprüftes</h3><p>Gelöscht wird nur, was gesichert und geprüft ist. Unmittelbar vorher wird jede Mail noch einmal mit Datei und Server verglichen – was nicht passt, bleibt unangetastet.</p></div>
+  <div class="card"><h3>🎯 Nur das Gewählte</h3><p>Erst in den Papierkorb, dann genau diese Mails endgültig – andere Mails im Papierkorb bleiben unberührt. Wahlweise nur Papierkorb (30 Tage rückholbar). Jeder Lauf steht im Löschprotokoll.</p></div>
   <div class="card"><h3>📂 Offenes Format</h3><p>Standard-.eml-Dateien, die nie verändert werden und die jedes Mailprogramm öffnet. Time Machine sichert sie mit; Export als mbox jederzeit.</p></div>
   <div class="card"><h3>↩️ Jederzeit zurück</h3><p>Aufgeräumte Mails legst du mit einem Klick wieder nach Gmail – mit Originaldatum, Labels und Markierungen. Oder in ein anderes Konto.</p></div>
   <div class="card"><h3>🏠 Alles bleibt bei dir</h3><p>Keine Cloud, kein Konto, keine Telemetrie. Die App spricht nur mit deinem Mailserver – und fragt auf Wunsch einmal am Tag nach Updates.</p></div>
@@ -52,11 +52,11 @@ wide: true
 
 <div class="feature reverse">
   <div class="text">
-    <h3>Aufräumen – sicher, mit Vorschau</h3>
-    <p>Nur gesicherte und geprüfte Mails, unmittelbar vorher noch einmal mit Datei und Server verglichen. Alles landet im Papierkorb des Anbieters – den leerst du selbst. Jeder Lauf steht im Löschprotokoll.</p>
-    <p><a href="aufraeumen.html">Aufräumen</a></p>
+    <h3>Aus Gmail löschen – sicher, mit Vorschau</h3>
+    <p>Nur gesicherte und geprüfte Mails, unmittelbar vorher noch einmal mit Datei und Server verglichen. Danach liegen sie nur noch im Archiv auf deinem Mac – und lassen sich jederzeit zurücklegen. Jeder Lauf steht im Löschprotokoll; nichts passiert automatisch.</p>
+    <p><a href="aufraeumen.html">Speicher freigeben</a></p>
   </div>
-  <img src="bilder/cleanup-de-light.png" alt="Vorschau vor dem Verschieben in den Papierkorb">
+  <img src="bilder/cleanup-de-light.png" alt="Vorschau vor dem Löschen aus Gmail">
 </div>
 
 <div class="feature">
@@ -100,7 +100,7 @@ wide: true
 <ol class="steps">
   <li><strong>Laden und öffnen.</strong> <a href="https://github.com/semmara/inbox-vault/releases/latest">Neueste Version</a> als DMG laden, in „Programme“ ziehen. Beim ersten Start einmal „Dennoch öffnen“ – <a href="app-oeffnen.html">so geht's</a>.</li>
   <li><strong>Gmail-Konto einrichten.</strong> <a href="gmail-app-passwort.html">App-Passwort anlegen</a> und in Inbox Vault eintragen. Optional verschlüsseln.</li>
-  <li><strong>Sichern, prüfen, aufräumen.</strong> <a href="gmail-speicher-freigeben.html">Schritt für Schritt erklärt</a>.</li>
+  <li><strong>Sichern, prüfen, aus Gmail löschen.</strong> <a href="gmail-speicher-freigeben.html">Schritt für Schritt erklärt</a>.</li>
 </ol>
 
 <h2 id="anleitungen">Anleitungen</h2>
@@ -108,7 +108,7 @@ wide: true
 <div class="grid">
   <div class="card"><h3>Start</h3><p><a href="app-oeffnen.html">App öffnen</a><br><a href="konto-einrichten.html">Konto einrichten</a><br><a href="gmail-app-passwort.html">Gmail-App-Passwort</a><br><a href="icloud-app-passwort.html">iCloud-Passwort</a><br><a href="eigener-imap-server.html">Andere Anbieter (IMAP)</a></p></div>
   <div class="card"><h3>Sichern & Lesen</h3><p><a href="sichern.html">Sichern</a><br><a href="pruefen.html">Prüfen</a><br><a href="lesen.html">Lesen, Suchen, Drucken</a><br><a href="verschluesselung.html">Archiv verschlüsseln</a></p></div>
-  <div class="card"><h3>Ordnung schaffen</h3><p><strong><a href="gmail-speicher-freigeben.html">Gmail-Speicher freigeben</a></strong><br><a href="analyse.html">Analyse</a><br><a href="rechnungen.html">Rechnungen</a><br><a href="aufraeumen.html">Aufräumen</a><br><a href="wiederherstellen.html">Wiederherstellen</a><br><a href="exportieren.html">Exportieren</a></p></div>
+  <div class="card"><h3>Ordnung schaffen</h3><p><strong><a href="gmail-speicher-freigeben.html">Gmail-Speicher freigeben</a></strong><br><a href="analyse.html">Analyse</a><br><a href="rechnungen.html">Rechnungen</a><br><a href="aufraeumen.html">Speicher freigeben</a><br><a href="wiederherstellen.html">Wiederherstellen</a><br><a href="exportieren.html">Exportieren</a></p></div>
   <div class="card"><h3>Mehr</h3><p><a href="faq.html">Häufige Fragen</a><br><a href="datenschutz.html">Datenschutz</a><br><a href="konto-entfernen.html">Konto entfernen</a><br><a href="https://github.com/semmara/inbox-vault/blob/main/CHANGELOG.md">Änderungen</a></p></div>
 </div>
 
@@ -116,4 +116,4 @@ wide: true
 
 - **Kostenlos**, Einzelentwickler-Projekt. Fragen und Fehler gern als [Issue auf GitHub](https://github.com/semmara/inbox-vault/issues).
 - **Nicht notarisiert:** Die App ist mit einem eigenen Zertifikat signiert, aber nicht von Apple notarisiert. Darum fragt macOS beim ersten Start nach – [Anleitung](app-oeffnen.html). Nach jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
-- **Speicherort:** `~/Library/Application Support/Inbox Vault/Konten/` – Time Machine sichert mit.
+- **Speicherort:** `~/Library/Application Support/Inbox Vault/Konten/` – Time Machine sichert mit. Weil gelöschte Mails danach nur noch im Archiv liegen, ist eine Time-Machine-Sicherung deines Macs wichtig.

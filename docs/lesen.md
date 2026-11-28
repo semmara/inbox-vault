@@ -9,7 +9,7 @@ Für jedes Konto gibt es einen Abschnitt mit der Kontoadresse als Überschrift. 
 - **„Sicherung“**: die [Sicherungsansicht](sichern.md),
 - **„Analyse“**: zeigt, wo der Speicher steckt ([Anleitung](analyse.md)),
 - **„Rechnungen“**: findet Rechnungen und Belege ([Anleitung](rechnungen.md)),
-- **„Aufräumen“**: Mails in den Papierkorb des Anbieters legen ([Anleitung](aufraeumen.md)),
+- **„Speicher freigeben“** (bis Version 13 „Aufräumen“): Mails aus dem Postfach löschen, damit beim Anbieter Speicher frei wird ([Anleitung](aufraeumen.md)),
 - **„Wiederherstellen“**: Mails zurück ins Postfach legen oder exportieren ([Anleitung](wiederherstellen.md)).
 
 Darunter folgt die Zwischenüberschrift **„Postfächer“** (bei Gmail **„Labels“**) mit:
@@ -17,7 +17,7 @@ Darunter folgt die Zwischenüberschrift **„Postfächer“** (bei Gmail **„La
 - **„Alle Mails“**: alle gesicherten Mails des Kontos,
 - den **Ordnern** bzw. bei Gmail den **Labels**. Die Systemlabels von Gmail heißen „Posteingang“, „Markiert“, „Wichtig“, „Gesendet“ und „Entwürfe“.
 
-(Bis Version 11 standen „Sicherung“ und „Alle Mails“ oben, die Funktionen „Analyse“, „Aufräumen“ und „Wiederherstellen“ unter den Postfächern.)
+(Bis Version 11 standen „Sicherung“ und „Alle Mails“ oben, die Funktionen „Analyse“, „Aufräumen“ (heute „Speicher freigeben“) und „Wiederherstellen“ unter den Postfächern.)
 
 Die Zahl der ungelesenen Mails steht als Kennzeichen daneben.
 
@@ -28,13 +28,14 @@ Links steht die Liste, rechts die gewählte Mail. Die neuesten Mails stehen oben
 - einen **blauen Punkt**: ungelesen,
 - ein **Fähnchen**: markiert,
 - eine **Büroklammer**: die Mail hat Anhänge,
-- ein **Papierkorb-Symbol** (ab Version 7): die Mail wurde aufgeräumt, also auf dem Server in den Papierkorb verschoben. Hier bleibt sie les- und durchsuchbar.
+- ein **Archiv-Symbol** (ab Version 14): **„Nur noch im Archiv“**, die Mail wurde endgültig vom Server gelöscht. Hier bleibt sie les- und durchsuchbar.
+- ein **Papierkorb-Symbol**: **„Im Papierkorb des Servers“**, die Mail liegt beim Anbieter noch im Papierkorb (Version 7 bis 13 kennzeichnete es alle gelöschten Mails).
 
 **„Gelesen“ und „Markiert“ zeigen den Stand der letzten Sicherung.** Beim Lesen ändert Inbox Vault am Postfach nichts. Wenn du eine Mail in Inbox Vault öffnest, wird sie also nicht im Postfach als gelesen markiert.
 
 ### Mehrere Mails wählen (ab Version 12)
 
-Mit **⌘-Klick** wählst du einzelne Mails dazu, mit **⇧-Klick** einen ganzen Bereich. [Aufräumen](aufraeumen.md), [Wiederherstellen](wiederherstellen.md) und [Exportieren](exportieren.md) wirken dann auf alle gewählten Mails. Gewählte Konversationen zählen immer mit allen Mails.
+Mit **⌘-Klick** wählst du einzelne Mails dazu, mit **⇧-Klick** einen ganzen Bereich. [Speicher freigeben](aufraeumen.md), [Wiederherstellen](wiederherstellen.md) und [Exportieren](exportieren.md) wirken dann auf alle gewählten Mails. Gewählte Konversationen zählen immer mit allen Mails.
 
 ### Nach Konversationen ordnen
 
@@ -42,7 +43,7 @@ Standardmäßig sind die Mails nach Konversationen geordnet. Neben dem Absender 
 
 ## Mailansicht
 
-Die Mail zeigt Betreff, **Von**, **An**, **Kopie**, Datum, **„Abgelegt in“** (die Labels bzw. der Ordner), die Anhänge und den Inhalt. Zwei Knöpfe stehen zur Verfügung:
+Die Mail zeigt Betreff, **Von**, **An**, **Kopie**, Datum, **„Abgelegt in“** (die Labels bzw. der Ordner), die Anhänge und den Inhalt. Wurde die Mail vom Server gelöscht, steht im Kopf z. B. **„Nur noch im Archiv – am 28.11.2026 aus Gmail gelöscht“**; liegt sie noch im Papierkorb, steht dort **„Am … in den Papierkorb „…“ gelegt – noch auf dem Server“**. Zwei Knöpfe stehen zur Verfügung:
 
 - **„Original anzeigen“**: zeigt den Quelltext der Mail.
 - **„Mail-Datei im Finder zeigen“**: zeigt die .eml-Datei im Finder.

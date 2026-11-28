@@ -16,7 +16,7 @@ Ab Version 10 schont Inbox Vault dein Datenvolumen:
 
 - Ist der Mac über einen persönlichen Hotspot (z. B. iPhone) oder Mobilfunk verbunden oder ist „Geringe Datennutzung“ eingeschaltet, startet die Sicherung nicht, sondern wartet. Du siehst den Hinweis „Sicherung wartet auf eine normale Verbindung“ mit den Knöpfen **„Trotzdem sichern“** und **„Nicht sichern“**.
 - Wechselt die Verbindung mitten in einer Sicherung, wird sie geordnet angehalten. Bereits Gesichertes bleibt erhalten. Die Sicherung läuft von selbst weiter, sobald wieder eine normale Verbindung besteht.
-- Aufräumen und Wiederherstellen sind davon nicht betroffen.
+- Speicher freigeben und Wiederherstellen sind davon nicht betroffen.
 - Erkannt wird das über macOS selbst, ohne zusätzliche Verbindung.
 - Abschalten: **Einstellungen** (⌘,) → Reiter **„Sicherung“** → **„Nicht über teure Verbindungen sichern“** (standardmäßig an).
 
@@ -34,7 +34,7 @@ Ab Version 4 prüft Inbox Vault die neu gesicherten Mails automatisch (Prüfsumm
 
 Nichts. Für die Sicherung verbindet sich Inbox Vault nur lesend. Es wird nichts verschoben oder gelöscht, und auch der Gelesen-Status deiner Mails bleibt unverändert.
 
-Nur wenn du ab Version 7 selbst **aufräumst**, verschiebt die App die von dir ausgewählten Mails in den Papierkorb des Anbieters, über eine eigene Verbindung und erst nach einer Vorschau. Siehe [Aufräumen](aufraeumen.md).
+Nur wenn du selbst **Speicher freigibst**, verschiebt die App die von dir ausgewählten Mails in den Papierkorb des Anbieters und löscht sie ab Version 14 im Standard dort sofort endgültig, über eine eigene Verbindung und erst nach einer Vorschau. Siehe [Speicher freigeben](aufraeumen.md).
 
 ## Wo liegen die Mails?
 

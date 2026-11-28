@@ -7,7 +7,7 @@ Ab Version 11 kannst du das Archiv eines Kontos verschlüsseln. Ohne dein Passwo
 - Die Verschlüsselung ist **optional** und standardmäßig **aus**.
 - Du wählst sie **je Konto und nur bei der Einrichtung**. Bestehende Konten lassen sich nicht umstellen.
 - Das Archiv-Passwort ist **unabhängig** vom App-Passwort deines Mailkontos.
-- **Vergisst du das Passwort, sind die gesicherten Mails nicht mehr lesbar, auch nicht für Inbox Vault.** Es gibt keine Wiederherstellung. Besonders wichtig, wenn du [aufräumst](aufraeumen.md): Mails, die nur noch im Archiv liegen, wären dann endgültig verloren. Notiere das Passwort am besten in einem Passwort-Manager.
+- **Vergisst du das Passwort, sind die gesicherten Mails nicht mehr lesbar, auch nicht für Inbox Vault.** Es gibt keine Wiederherstellung. Besonders wichtig, wenn du [Speicher freigibst](aufraeumen.md): Mails, die nur noch im Archiv liegen, wären dann endgültig verloren. Notiere das Passwort am besten in einem Passwort-Manager.
 
 ## Bei der Einrichtung einschalten
 
@@ -28,7 +28,7 @@ Die Mails liegen in einem verschlüsselten macOS-Disk-Image (AES-256) im Ordner 
 
 Inbox Vault öffnet das Archiv unsichtbar: Es erscheint nicht als Volume im Finder, und Spotlight indexiert es nicht. Beim **Beenden der App** wird es wieder verschlossen.
 
-Sichern, Lesen, Analyse, Aufräumen, Wiederherstellen und Export funktionieren wie bei unverschlüsselten Konten. Auf der Seite „Sicherung“ steht **„Verschlüsselt“** mit einem Schloss.
+Sichern, Lesen, Analyse, Speicher freigeben, Wiederherstellen und Export funktionieren wie bei unverschlüsselten Konten. Auf der Seite „Sicherung“ steht **„Verschlüsselt“** mit einem Schloss.
 
 ## Archiv öffnen (gesperrt)
 

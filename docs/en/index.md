@@ -8,7 +8,7 @@ wide: true
 <div class="hero">
   <img src="../bilder/icon.png" alt="" width="128" height="128">
   <h1>Gmail storage full?<br>Free up space – without losing a single email.</h1>
-  <p class="lead">Inbox Vault backs up all your email to your Mac and verifies every message. Then you clean up Gmail selectively: the messages leave your Google storage but stay readable and searchable on your Mac – and can be put back at any time.</p>
+  <p class="lead">Inbox Vault backs up all your email to your Mac and verifies every message. Then you delete from Gmail selectively: the messages leave your Google storage but stay readable and searchable on your Mac – and can be put back at any time.</p>
   <p><a class="button" href="https://github.com/semmara/inbox-vault/releases/latest">Free download for macOS</a></p>
   <p class="meta">macOS 15 or later · Apple silicon · also for iCloud and other IMAP providers · no account, no subscription, no tracking</p>
   <img class="shot only-light" src="../bilder/mails-en-light.png" alt="Inbox Vault with message list, an open invoice and the sidebar">
@@ -23,16 +23,16 @@ wide: true
   <li><strong>Back up everything.</strong> Every message is saved byte for byte as a standard .eml file on your Mac – large mailboxes over several days if needed.</li>
   <li><strong>Verify everything.</strong> Checksum (SHA-256) and size of every message are checked. Only verified messages count as backed up.</li>
   <li><strong>Find what takes up space.</strong> The analysis shows large messages, attachments, newsletters, old years and senders – sorted by size.</li>
-  <li><strong>Clean up – with a preview.</strong> Selected messages go to the Gmail Trash. Once you empty it (or after 30 days), the space is free.</li>
+  <li><strong>Delete from Gmail – with a preview.</strong> By default permanently right away, so the space is free immediately. Optionally to the Trash only (recoverable for 30 days).</li>
 </ol>
 
 <h2 id="safety">Why no email gets lost</h2>
 
 <div class="grid">
-  <div class="card"><h3>✅ Verified only</h3><p>Only backed-up and verified messages are cleaned up – each one checked again against file and server right before. Anything that doesn't match stays untouched.</p></div>
-  <div class="card"><h3>🗑️ Trash only</h3><p>Inbox Vault never deletes permanently. You empty the Trash yourself – until then, everything can be undone in Gmail. Every run is logged.</p></div>
+  <div class="card"><h3>✅ Verified only</h3><p>Only backed-up and verified messages are deleted – each one checked again against file and server right before. Anything that doesn't match stays untouched.</p></div>
+  <div class="card"><h3>🎯 Only what you chose</h3><p>First to the Trash, then exactly those messages permanently – other messages in the Trash stay untouched. Optionally Trash only (recoverable for 30 days). Every run is logged.</p></div>
   <div class="card"><h3>📂 Open format</h3><p>Standard .eml files that are never modified and that any mail app can open. Time Machine backs them up; mbox export at any time.</p></div>
-  <div class="card"><h3>↩️ Put it back anytime</h3><p>Restore cleaned-up messages to Gmail with one click – with original date, labels and flags. Or to another account.</p></div>
+  <div class="card"><h3>↩️ Put it back anytime</h3><p>Restore deleted messages to Gmail with one click – with original date, labels and flags. Or to another account.</p></div>
 </div>
 
 <h2 id="features">Features</h2>
@@ -47,10 +47,10 @@ wide: true
 
 <div class="feature reverse">
   <div class="text">
-    <h3>Clean up – safely, with a preview</h3>
-    <p>Only backed-up and verified messages, checked again against file and server right before. Everything goes to your provider's Trash – you empty it yourself. Every run is logged.</p>
+    <h3>Delete from Gmail – safely, with a preview</h3>
+    <p>Only backed-up and verified messages, checked again against file and server right before. Afterwards they are only in the archive on your Mac – and can be put back at any time. Every run is logged; nothing happens automatically.</p>
   </div>
-  <img src="../bilder/cleanup-en-light.png" alt="Preview before moving messages to the Trash">
+  <img src="../bilder/cleanup-en-light.png" alt="Preview before deleting from Gmail">
 </div>
 
 <div class="feature">
@@ -82,7 +82,7 @@ wide: true
 <ol class="steps">
   <li><strong>Download and open.</strong> Get the <a href="https://github.com/semmara/inbox-vault/releases/latest">latest DMG</a> and drag the app to Applications. The app is signed but not notarized: on first launch, open System Settings → Privacy &amp; Security and click “Open Anyway”.</li>
   <li><strong>Add an account.</strong> Create an app password (Gmail, iCloud) or enter your provider's IMAP server. Optionally encrypt the archive.</li>
-  <li><strong>Back up.</strong> The first backup downloads everything, later ones only new mail. Then read, analyze and clean up.</li>
+  <li><strong>Back up.</strong> The first backup downloads everything, later ones only new mail. Then read, analyze and free up storage.</li>
 </ol>
 
 The detailed guides are currently available in German: [Anleitungen](../index.html#anleitungen). Questions and bug reports are welcome as [GitHub issues](https://github.com/semmara/inbox-vault/issues).
