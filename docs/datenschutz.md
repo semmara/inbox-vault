@@ -10,7 +10,7 @@ Kurz gesagt: Deine Mails bleiben auf deinem Mac. Es gibt keine Telemetrie und ke
 - **Löschprotokoll (ab Version 7):** Wenn du aufräumst, hält Inbox Vault jeden Lauf im Archiv fest (Datei `log/cleanup.jsonl`). Das Protokoll bleibt auf deinem Mac. Details: [Aufräumen](aufraeumen.md).
 - **Wiederherstellungsprotokoll (ab Version 9):** Jeder Wiederherstellungslauf wird im Archiv festgehalten und bleibt auf deinem Mac. Details: [Wiederherstellen und exportieren](wiederherstellen.md).
 - **Exportierte Dateien (ab Version 9):** mbox- und .eml-Dateien, die du exportierst, liegen dort, wo du sie speicherst. Sie sind nur für deinen eigenen Benutzer lesbar. Was du danach damit machst (z. B. weitergeben oder in der Cloud ablegen), liegt bei dir.
-- **Verschlüsselung (geplant):** Optional soll ein Archiv in einem verschlüsselten macOS-Disk-Image liegen können. Das ist noch nicht verfügbar.
+- **Verschlüsselung (ab Version 11):** Optional je Konto (bei der Einrichtung wählbar) liegt das Archiv in einem verschlüsselten macOS-Disk-Image (AES-256). Das Archiv-Passwort liegt nur im macOS-Schlüsselbund, wenn du es dort merken lässt, sonst nur bei dir. Das geöffnete Archiv wird von Spotlight nicht indexiert. Time Machine sichert das Image verschlüsselt. Details: [Archiv verschlüsseln](verschluesselung.md).
 - **Passwörter:** Das App-Passwort (Gmail) bzw. app-spezifische Passwort (iCloud) wird im macOS-Schlüsselbund gespeichert, nicht im Archiv. Ab Version 9 liest die App es je Konto nur einmal pro App-Start und behält es bis zum Beenden im Arbeitsspeicher.
 
 ## Was wird übertragen?

@@ -9,4 +9,8 @@ Was dabei passiert:
 - Das Passwort wird aus dem macOS-Schlüsselbund entfernt.
 - Dein Postfach beim Anbieter bleibt unverändert. Mails, die du vorher aufgeräumt hast, bleiben im Papierkorb des Anbieters, bis du ihn leerst.
 
+## Verschlüsselte Konten (ab Version 11)
+
+Auch ein gesperrtes verschlüsseltes Konto lässt sich mit **„Konto entfernen …“** entfernen. Der Konto-Ordner samt verschlüsseltem Archiv kommt nach „Entfernte Konten“, gelöscht wird nichts. Das **Archiv-Passwort bleibt im Schlüsselbund** (Eintrag „Inbox Vault Archiv – <Adresse>“), damit das Archiv lesbar bleibt. Siehe [Archiv verschlüsseln](verschluesselung.md).
+
 Das App-Passwort selbst bleibt bei Google bzw. Apple bestehen, bis du es dort widerrufst. Siehe [Gmail](gmail-app-passwort.md) und [iCloud](icloud-app-passwort.md).

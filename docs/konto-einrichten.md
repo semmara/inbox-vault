@@ -16,6 +16,8 @@ Voraussetzung ab Version 2: Mac mit Apple Silicon und macOS 15 oder neuer.
 5. Klicke auf **„Verbinden“**. Inbox Vault testet die Verbindung zum Mailserver.
 6. Prüfe die Übersicht und klicke auf **„Konto hinzufügen“**.
 
+Ab Version 11 kannst du in der Übersicht den Schalter **„Archiv verschlüsseln“** einschalten (standardmäßig aus, nur bei der Einrichtung wählbar). Dann legst du ein eigenes Archiv-Passwort fest, ohne das die Mails nicht mehr lesbar sind. Siehe [Archiv verschlüsseln](verschluesselung.md).
+
 Danach erscheint das Konto in der Seitenleiste. Wie du die erste Sicherung startest, steht unter [Sichern](sichern.md).
 
 ## Das Passwort

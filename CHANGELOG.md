@@ -1,5 +1,18 @@
 # Änderungen
 
+## Version 11 – 28.11.2026
+
+Neu:
+- Archiv verschlüsseln: Bei der Einrichtung eines neuen Kontos kannst du im letzten Schritt den Schalter „Archiv verschlüsseln“ einschalten und ein eigenes Passwort festlegen (mindestens 8 Zeichen). Die Mails liegen dann in einem verschlüsselten macOS-Disk-Image (AES-256). Standardmäßig aus, nur bei der Einrichtung wählbar; bestehende Konten lassen sich nicht umstellen. **Ohne das Passwort sind die gesicherten Mails nicht mehr lesbar, auch nicht für Inbox Vault.** Das Passwort kannst du im Schlüsselbund merken lassen; sonst erscheint das Konto in der Seitenleiste gesperrt, bis du es eingibst. Sichern, Lesen, Analyse, Aufräumen, Wiederherstellen und Export funktionieren wie bei unverschlüsselten Konten. Anleitung: [Archiv verschlüsseln](docs/verschluesselung.md).
+- Verschlüsselte Konten lassen sich auch im gesperrten Zustand entfernen. Das Archiv-Passwort bleibt dabei im Schlüsselbund. Siehe [Konto entfernen](docs/konto-entfernen.md).
+- Neue Seite [Häufige Fragen (FAQ)](docs/faq.md); die README ist gestrafft.
+
+Wichtig beim Update: Beim ersten Start fragt die App, ob die Archive aktualisiert werden sollen (Archivformat 6). Vorher legt sie eine Kopie der Verwaltungsdaten an, die Mails selbst bleiben unverändert. Die Aktualisierung ist schnell; bei unverschlüsselten Archiven ändert sich nur die Formatnummer. Danach können Version 10 und älter diese Archive nicht mehr öffnen. Eine Time-Machine-Sicherung vor dem Update ist sinnvoll. Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/11)
+
 ## Version 10 – 28.11.2026
 
 Neu:
