@@ -1,0 +1,29 @@
+# GitHub Pages (Jekyll) – Website von Inbox Vault aus dem Ordner docs/.
+# Keine Themes, keine externen Schriften oder Skripte, keine Tracker.
+title: Inbox Vault
+description: E-Mails von Gmail, iCloud und anderen IMAP-Anbietern lokal auf dem Mac sichern, lesen, aufräumen und wiederherstellen.
+lang: de
+baseurl: /inbox-vault
+url: https://semmara.github.io
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
+  - jekyll-default-layout
+relative_links:
+  enabled: true
+  collections: false
+titles_from_headings:
+  enabled: true
+  strip_title: false
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+  - scope: { path: "en" }
+    values: { lang: en }
+download: https://github.com/semmara/inbox-vault/releases/latest
+repository: https://github.com/semmara/inbox-vault

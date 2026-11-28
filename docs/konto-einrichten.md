@@ -1,4 +1,4 @@
-# Konto einrichten (Gmail und iCloud)
+# Konto einrichten (Gmail, iCloud und andere)
 
 Inbox Vault meldet sich mit einem Passwort an, das nur für diese App gilt. Du brauchst es, bevor du ein Konto hinzufügst. Wie du es erstellst, steht in diesen Anleitungen:
 
@@ -10,7 +10,7 @@ Voraussetzung ab Version 2: Mac mit Apple Silicon und macOS 15 oder neuer.
 ## Konto in der App hinzufügen
 
 1. Wähle im Menü **Ablage** den Eintrag **„Konto hinzufügen …“** (⌘N) oder klicke unten in der Seitenleiste auf **„+“**.
-2. Wähle den Anbieter: Gmail oder iCloud.
+2. Wähle den Anbieter: Gmail, iCloud oder ab Version 12 **„Anderer Anbieter (IMAP)“** (z. B. GMX, WEB.DE, Telekom, mailbox.org, STRATO; siehe [Eigener IMAP-Server](eigener-imap-server.md)).
 3. Die App zeigt eine kurze Anleitung zum Passwort. Erstelle das Passwort wie oben verlinkt.
 4. Gib deine Adresse (z. B. `max.mustermann@example.com`) und das Passwort ein.
 5. Klicke auf **„Verbinden“**. Inbox Vault testet die Verbindung zum Mailserver.
@@ -39,3 +39,11 @@ Inbox Vault ist nicht von Apple notarisiert (ad-hoc signiert). Deshalb kann macO
 - Die Zwei-Faktor-Authentifizierung muss für deinen Apple Account eingeschaltet sein. Quelle: [Apple: App-spezifische Passwörter verwenden](https://support.apple.com/de-de/102654)
 - iCloud Mail braucht eine `@icloud.com`-Adresse. Quelle: [Apple: iCloud Mail einrichten](https://support.apple.com/de-de/guide/icloud/mmdd8d1c5c/icloud)
 - Gesichert werden alle Ordner außer Papierkorb und Spam.
+
+## Anderer Anbieter (IMAP)
+
+Ab Version 12 kannst du auch Konten bei anderen Anbietern sichern, sofern sie IMAP anbieten. Es gibt Vorlagen für GMX, mailbox.org, STRATO, Telekom und WEB.DE. Bei manchen musst du IMAP vorher einschalten oder ein eigenes Passwort für E-Mail-Programme anlegen. Verbunden wird nur verschlüsselt (SSL/TLS, meist Port 993). Alle Einzelheiten: [Eigener IMAP-Server](eigener-imap-server.md).
+
+## Nach dem Update auf Version 12
+
+Beim ersten Start fragt die App, ob die Archive aktualisiert werden (Archivformat 7). Nur die Formatnummer ändert sich. Danach können Version 11 und älter sie nicht mehr öffnen. macOS fragt einmal je Konto nach dem Schlüsselbund-Zugriff: **„Immer erlauben“**.

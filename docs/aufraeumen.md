@@ -15,7 +15,7 @@ Beim ersten Start von Version 7 fragt die App, ob das Archiv aktualisiert werden
 Du hast drei Wege:
 
 - **In der Analyse:** Wähle eine Zeile (Absender, Domain, Postfach, Jahr, Newsletter, große Mails …) und klicke auf **„In den Papierkorb legen …“**. Siehe [Analyse](analyse.md).
-- **In einer Mailliste:** Wähle eine oder mehrere Mails oder Konversationen und klicke in der Symbolleiste auf den Papierkorb-Knopf oder drücke **⌘⌫**. Bei einer Liste, die du aus der Analyse geöffnet hast, gibt es außerdem **„Alle in den Papierkorb legen …“**.
+- **In einer Mailliste:** Wähle eine oder mehrere Mails oder Konversationen (ab Version 12 mehrere mit ⌘-Klick oder ⇧-Klick; gewählte Konversationen zählen immer mit allen Mails) und klicke in der Symbolleiste auf den Papierkorb-Knopf oder drücke **⌘⌫**. Bei einer Liste, die du aus der Analyse geöffnet hast, gibt es außerdem **„Alle in den Papierkorb legen …“**.
 - **Mit einer Regel:** In der Seitenleiste gibt es je Konto den Eintrag **„Aufräumen“**. Stelle dort „Mails älter als N Jahre“ ein und wähle, ob die Regel für **„Alle Mails“** oder für ein Postfach gilt. Dann klicke auf **„Regel anwenden …“** (bis Version 8 hieß der Knopf „Vorschau …“). Es öffnet sich die Vorschau. Die Regel wird gespeichert, aber **nie automatisch ausgeführt**, sondern nur, wenn du es auslöst.
 
 ## Vorschau
@@ -73,6 +73,10 @@ Ab Version 9 kann Inbox Vault aufgeräumte Mails auch selbst zurücklegen: Seite
 ## Löschprotokoll
 
 Jeder Lauf wird im Archiv protokolliert, in der Datei `log/cleanup.jsonl` im Kontoordner. Auf der Seite **„Aufräumen“** siehst du die Läufe als aufklappbare Liste. Mit **„Im Finder zeigen“** öffnest du den Ordner.
+
+## Eigene IMAP-Server
+
+Bei Konten auf einem [eigenen IMAP-Server](eigener-imap-server.md) funktioniert Aufräumen wie bei iCloud, aber nur, wenn die App genau einen Papierkorb erkennt.
 
 ## Siehe auch
 

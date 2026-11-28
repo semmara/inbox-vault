@@ -11,7 +11,7 @@ Wiederherstellen **fügt nur hinzu**: Auf dem Server wird nichts gelöscht, vers
 Du hast zwei Wege:
 
 - **Aufgeräumte Mails:** In der Seitenleiste gibt es je Konto den Eintrag **„Wiederherstellen“**. Dort steht der Abschnitt **„Wiederherstellen“** mit **„Aufgeräumte Mails“**, das sind alle Mails, die Inbox Vault in den Papierkorb gelegt hat (siehe [Aufräumen](aufraeumen.md)). Klicke auf **„Wiederherstellen …“**.
-- **Einzelne Mails, Konversationen oder ganze Postfächer:** Wähle in einer Mailliste das Menü **„Aktionen“** und dann **„Auswahl wiederherstellen …“** oder **„Alle in dieser Liste wiederherstellen …“**.
+- **Einzelne Mails, Konversationen oder ganze Postfächer:** Wähle in einer Mailliste das Menü **„Aktionen“** und dann **„Auswahl wiederherstellen …“** oder **„Alle in dieser Liste wiederherstellen …“**. Ab Version 12 kannst du in der Liste mehrere Mails mit ⌘-Klick oder ⇧-Klick wählen. Wiederherstellen wirkt dann auf alle gewählten Mails; gewählte Konversationen zählen immer mit allen Mails.
 
 ### Vorschau
 
@@ -31,7 +31,20 @@ Mit **„… wiederherstellen“** (Return) startest du, mit **„Abbrechen“**
 - **iCloud:** in den ursprünglichen Ordner.
 - Fehlt der ursprüngliche Ordner bzw. ein Label, kommt die Mail in den Ordner bzw. das Label **„Inbox Vault Wiederhergestellt“**. Inbox Vault legt es bei Bedarf an.
 
-Wiederherstellen in ein **anderes** Konto ist noch nicht möglich.
+### In ein anderes Konto wiederherstellen (ab Version 12)
+
+Du kannst Mails auch in ein anderes Konto legen, zum Beispiel ein Gmail-Archiv nach iCloud. In der Vorschau gibt es dafür **„Ziel:“**. Zur Wahl stehen **„Dieses Konto (…)“** und jedes andere in der App eingerichtete, geöffnete Konto.
+
+Bei einem anderen Ziel gilt:
+
+- Die Mails landen nur unter **„Inbox Vault Wiederhergestellt/<Quelladresse>/<Ordner>“**, je Ordner ein Unterordner. Bei Gmail-Quellen heißt der Unterordner wie das erste eigene Label. Weitere Labels gehen am Ziel nicht mit. Ohne eigenes Label heißt er „Posteingang“, „Gesendet“, „Entwürfe“ bzw. „Alle Nachrichten“.
+- Vorhandene Postfächer des Zielkontos bleiben unberührt. Es wird nur hinzugefügt.
+- Doppelte werden übersprungen (Message-ID). Mails ohne Message-ID führt das Protokoll auf.
+- Angemeldet wird mit den Zugangsdaten des Zielkontos.
+- Das Protokoll steht im Archiv der Quelle, als „In anderes Konto: …“.
+- Zielserver, die keine Unterordner anbieten, lehnt die App ab.
+
+So ziehst du auch von einem Anbieter zum anderen um: Konto des neuen Anbieters einrichten, dann aus dem alten Archiv dorthin wiederherstellen.
 
 ### Keine Doppelten
 
@@ -65,6 +78,8 @@ Die Sicherung verbindet sich weiterhin nur lesend. Beim Wiederherstellen nutzt d
 
 ## Exportieren
 
+Ab Version 12 gibt es mehr Exportarten (.eml-Dateien, nur Anhänge, Suchergebnis). Alles dazu steht unter [Exportieren](exportieren.md). Hier das Wichtigste:
+
 ### Als mbox
 
 Das Format **mbox** (Variante „mboxrd“) können zum Beispiel Apple Mail und Thunderbird lesen.
@@ -94,6 +109,7 @@ Quelle: [Apple, Mail-Benutzerhandbuch: Postfächer importieren oder exportieren]
 
 ## Siehe auch
 
+- [Exportieren](exportieren.md)
 - [Aufräumen](aufraeumen.md)
 - [Mails lesen und suchen](lesen.md)
 - [Sichern](sichern.md)

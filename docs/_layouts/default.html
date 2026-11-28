@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <title>{% if page.title and page.title != site.title %}{{ page.title }} – {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <link rel="icon" type="image/png" href="{{ '/bilder/favicon.png' | relative_url }}">
+</head>
+{% assign en = page.lang == "en" %}
+<body>
+  <header class="site-header">
+    <nav class="wrap">
+      <a class="brand" href="{% if en %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}"><img src="{{ '/bilder/icon.png' | relative_url }}" alt="" width="28" height="28"> Inbox Vault</a>
+      <ul>
+        {% if en %}
+        <li><a href="{{ '/en/' | relative_url }}#features">Features</a></li>
+        <li><a href="{{ '/' | relative_url }}#anleitungen">Guides (German)</a></li>
+        <li><a href="{{ site.repository }}/blob/main/CHANGELOG.md">Changes</a></li>
+        <li><a href="{{ '/' | relative_url }}" lang="de">Deutsch</a></li>
+        {% else %}
+        <li><a href="{{ '/' | relative_url }}#funktionen">Funktionen</a></li>
+        <li><a href="{{ '/' | relative_url }}#anleitungen">Anleitungen</a></li>
+        <li><a href="{{ '/faq.html' | relative_url }}">FAQ</a></li>
+        <li><a href="{{ '/datenschutz.html' | relative_url }}">Datenschutz</a></li>
+        <li><a href="{{ '/en/' | relative_url }}" lang="en">English</a></li>
+        {% endif %}
+        <li><a class="button small" href="{{ site.download }}">{% if en %}Download{% else %}Laden{% endif %}</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="wrap{% if page.wide %} wide{% endif %}">
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© Rainer Semma · {% if en %}All rights reserved{% else %}Alle Rechte vorbehalten{% endif %} ·
+        <a href="{{ site.repository }}">GitHub</a> ·
+        <a href="{{ site.repository }}/blob/main/CHANGELOG.md">{% if en %}Changes{% else %}Änderungen{% endif %}</a> ·
+        <a href="{{ '/datenschutz.html' | relative_url }}">{% if en %}Privacy (German){% else %}Datenschutz{% endif %}</a></p>
+      <p class="muted">{% if en %}No cookies, no tracking, no external fonts on this site.{% else %}Diese Seite nutzt keine Cookies, keine Tracker und keine externen Schriften.{% endif %}</p>
+    </div>
+  </footer>
+</body>
+</html>

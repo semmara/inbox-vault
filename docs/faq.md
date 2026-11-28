@@ -1,7 +1,19 @@
 # Häufige Fragen
 
 ## Welche Anbieter werden unterstützt?
-Gmail und iCloud, jeweils per IMAP mit einem App-Passwort. Siehe [Konto einrichten](konto-einrichten.md).
+Gmail und iCloud, jeweils per IMAP mit einem App-Passwort. Ab Version 12 auch andere Anbieter mit IMAP, z. B. GMX, WEB.DE, Telekom, mailbox.org und STRATO. Siehe [Konto einrichten](konto-einrichten.md).
+
+## Kann ich GMX, WEB.DE oder andere Anbieter sichern?
+Ja, ab Version 12 über „Anderer Anbieter (IMAP)“. Bei GMX und WEB.DE schaltest du IMAP vorher in den Einstellungen ein, bei der Telekom brauchst du ein eigenes „Passwort für E-Mail-Programme“. Siehe [Eigener IMAP-Server](eigener-imap-server.md).
+
+## Wie finde ich meine Rechnungen?
+Ab Version 12 über den Eintrag „Rechnungen“ in der Seitenleiste. Die App sucht lokal nach Stichwörtern wie „Rechnung“ oder „Invoice“ in Betreff und Anhangsnamen. Das ist eine Heuristik, prüfe das Ergebnis selbst. Siehe [Rechnungen](rechnungen.md).
+
+## Kann ich von Gmail nach iCloud umziehen?
+Ja, ab Version 12: Richte das iCloud-Konto in der App ein und wähle beim Wiederherstellen aus dem Gmail-Archiv unter „Ziel:“ das iCloud-Konto. Die Mails kommen in Unterordner von „Inbox Vault Wiederhergestellt“; vorhandene Postfächer bleiben unberührt. Siehe [Wiederherstellen](wiederherstellen.md).
+
+## Kann ich Mails als Dateien herausgeben oder drucken?
+Ja: als mbox, als .eml-Dateien oder nur die Anhänge ([Exportieren](exportieren.md)). Einzelne Mails druckst du mit ⌘P oder sicherst sie als PDF ([Mails lesen](lesen.md)).
 
 ## Warum brauche ich ein App-Passwort?
 Inbox Vault meldet sich nicht über Google oder Apple an, sondern mit einem Passwort, das nur für diese App gilt. Es lässt sich jederzeit widerrufen. Anleitungen: [Gmail](gmail-app-passwort.md), [iCloud](icloud-app-passwort.md).

@@ -1,5 +1,24 @@
 # Änderungen
 
+## Version 12 – 28.11.2026
+
+Neu:
+- Eigene IMAP-Server: Bei der Einrichtung gibt es jetzt „Anderer Anbieter (IMAP)“, mit Vorlagen für GMX, mailbox.org, STRATO, Telekom (t-online.de) und WEB.DE. Nur verschlüsselte Verbindungen. Gesichert werden alle Ordner außer Papierkorb und Spam. Aufräumen und Wiederherstellen funktionieren wie bei iCloud. Anleitung: [Eigener IMAP-Server](docs/eigener-imap-server.md).
+- Wiederherstellen in ein anderes Konto, z. B. aus einem Gmail-Archiv nach iCloud. In der Vorschau wählst du unter „Ziel:“ das Konto. Die Mails landen nur in neuen Unterordnern unter „Inbox Vault Wiederhergestellt“; vorhandene Postfächer bleiben unberührt. Siehe [Wiederherstellen](docs/wiederherstellen.md).
+- Rechnungen: Je Konto gibt es den Eintrag „Rechnungen“. Er findet lokal im Archiv Mails mit Stichwörtern wie „Rechnung“ oder „Invoice“ im Betreff oder im Namen eines Anhangs, und „Belege sichern …“ speichert die passenden PDFs und Anhänge in einen neuen Ordner. Siehe [Rechnungen finden](docs/rechnungen.md).
+- Mehrfachauswahl in der Mailliste (⌘-Klick, ⇧-Klick). Aufräumen, Wiederherstellen und Exportieren wirken auf alle gewählten Mails; gewählte Konversationen immer mit allen Mails.
+- Export erweitert: Menü „Aktionen“ (…) in der Mailliste mit „Als mbox …“, „Als .eml-Dateien …“ und „Nur Anhänge …“, für die Auswahl, die ganze Liste oder das Suchergebnis. Siehe [Exportieren](docs/exportieren.md).
+- Drucken (⌘P) und „Als PDF sichern …“ für einzelne Mails: mit Kopf (Betreff, Von, An, Kopie, Datum), immer hell, ohne Inhalte aus dem Netz. Siehe [Mails lesen](docs/lesen.md).
+- Seitenleiste neu geordnet: je Konto zuerst die Funktionen (Sicherung, Analyse, Rechnungen, Aufräumen, Wiederherstellen), darunter die Überschrift „Postfächer“ (bei Gmail „Labels“) mit „Alle Mails“ und den Ordnern bzw. Labels.
+- Neue Website mit Bildern und Anleitungen: [semmara.github.io/inbox-vault](https://semmara.github.io/inbox-vault/) – auch auf Englisch.
+- Technisch: Verschlüsselte Archive legt die App ab macOS 26 mit dem neuen Systemwerkzeug „diskutil image“ an. Für dich ändert sich nichts.
+
+Wichtig beim Update: Beim ersten Start fragt die App, ob die Archive aktualisiert werden sollen (Archivformat 7). Es ändert sich nur die Formatnummer, die Mails bleiben unverändert. Danach können Version 11 und älter diese Archive nicht mehr öffnen. Eine Time-Machine-Sicherung vor dem Update ist sinnvoll. Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/12)
+
 ## Version 11 – 28.11.2026
 
 Neu:

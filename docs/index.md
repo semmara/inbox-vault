@@ -1,0 +1,102 @@
+---
+title: Inbox Vault – E-Mails sicher auf dem Mac
+description: Inbox Vault sichert E-Mails von Gmail, iCloud und anderen IMAP-Anbietern lokal auf deinem Mac – lesbar, durchsuchbar, geprüft. Danach räumst du dein Postfach auf, ohne eine Mail zu verlieren.
+wide: true
+---
+
+<div class="hero">
+  <img src="bilder/icon.png" alt="" width="128" height="128">
+  <h1>Deine Mails. Auf deinem Mac.</h1>
+  <p class="lead">Inbox Vault sichert E-Mails von Gmail, iCloud und anderen IMAP-Anbietern lokal – geprüft, lesbar und durchsuchbar. Danach räumst du dein Postfach auf, ohne eine Mail zu verlieren.</p>
+  <p><a class="button" href="https://github.com/semmara/inbox-vault/releases/latest">Kostenlos laden für macOS</a>
+     <a class="button secondary" href="#anleitungen">Anleitungen</a></p>
+  <p class="meta">macOS 15 oder neuer · Mac mit Apple Silicon · Deutsch und Englisch · ohne Konto, ohne Abo, ohne Tracking</p>
+  <img class="shot only-light" src="bilder/mails-de-light.png" alt="Inbox Vault mit Mailliste, geöffneter Rechnung und Seitenleiste">
+  <img class="shot only-dark" src="bilder/mails-de-dark.png" alt="Inbox Vault im dunklen Design">
+</div>
+
+<div class="grid">
+  <div class="card"><h3>🔒 Nichts geht verloren</h3><p>Jede Mail wird als normale .eml-Datei gesichert und mit Prüfsumme kontrolliert. Aufgeräumt wird nur, was gesichert und geprüft ist – und nur in den Papierkorb.</p></div>
+  <div class="card"><h3>🏠 Alles bleibt bei dir</h3><p>Keine Cloud, kein Konto, keine Telemetrie. Die App spricht nur mit deinem Mailserver – und fragt auf Wunsch einmal am Tag nach Updates.</p></div>
+  <div class="card"><h3>📂 Offenes Format</h3><p>Standard-.eml-Dateien, die jedes Mailprogramm öffnet. Export als mbox, .eml-Dateien oder Anhänge – jederzeit.</p></div>
+  <div class="card"><h3>🔑 Optional verschlüsselt</h3><p>Auf Wunsch liegt das Archiv eines Kontos in einem verschlüsselten Disk-Image (AES-256) – auch ohne App mit Passwort lesbar.</p></div>
+</div>
+
+<h2 id="funktionen">Funktionen</h2>
+
+<div class="feature">
+  <div class="text">
+    <h3>Sichern – vollständig, dann nur Neues</h3>
+    <p>Gmail und iCloud mit App-Passwort, dazu jeder IMAP-Anbieter mit Vorlagen für GMX, WEB.DE, Telekom, STRATO und mailbox.org. Die Sicherung verbindet sich nur lesend; jede Mail wird danach geprüft.</p>
+    <p><a href="konto-einrichten.html">Konto einrichten</a> · <a href="sichern.html">Sichern</a> · <a href="eigener-imap-server.html">Andere Anbieter</a></p>
+  </div>
+  <img src="bilder/backup-de-light.png" alt="Seite Sicherung mit Stand und Prüfung">
+</div>
+
+<div class="feature reverse">
+  <div class="text">
+    <h3>Analyse – wo steckt der Speicher?</h3>
+    <p>Nach Absender, Domain, Postfach, Jahr, Newsletter, großen Mails und Anhängen. Ein Klick zeigt die passenden Mails.</p>
+    <p><a href="analyse.html">Analyse</a></p>
+  </div>
+  <img src="bilder/analysis-de-light.png" alt="Analyse nach Absendern mit Größe und Anteil">
+</div>
+
+<div class="feature">
+  <div class="text">
+    <h3>Aufräumen – sicher, mit Vorschau</h3>
+    <p>Nur gesicherte und geprüfte Mails, unmittelbar vorher noch einmal mit Datei und Server verglichen. Alles landet im Papierkorb des Anbieters – den leerst du selbst. Jeder Lauf steht im Löschprotokoll.</p>
+    <p><a href="aufraeumen.html">Aufräumen</a></p>
+  </div>
+  <img src="bilder/cleanup-de-light.png" alt="Vorschau vor dem Verschieben in den Papierkorb">
+</div>
+
+<div class="feature reverse">
+  <div class="text">
+    <h3>Rechnungen finden</h3>
+    <p>Rechnungen und Belege aus allen Jahren an einer Stelle – gefunden über Betreff und Dateinamen, nur lokal. „Belege sichern …“ legt die PDFs in einen Ordner.</p>
+    <p><a href="rechnungen.html">Rechnungen</a> · <a href="exportieren.html">Exportieren</a></p>
+  </div>
+  <img src="bilder/invoices-de-light.png" alt="Seite Rechnungen mit gefundenen Mails">
+</div>
+
+<div class="feature">
+  <div class="text">
+    <h3>Wiederherstellen – auch in ein anderes Konto</h3>
+    <p>Gesicherte Mails byte-genau zurück aufs Postfach, mit Originaldatum, Markierungen und Labels. Oder umziehen: z. B. ein Gmail-Archiv nach iCloud – sauber in einem eigenen Ordner.</p>
+    <p><a href="wiederherstellen.html">Wiederherstellen</a></p>
+  </div>
+  <img src="bilder/restore-de-light.png" alt="Seite Wiederherstellen mit Protokoll">
+</div>
+
+<div class="feature reverse">
+  <div class="text">
+    <h3>Für fast jeden Anbieter</h3>
+    <p>Neben Gmail und iCloud jeder IMAP-Server mit verschlüsselter Verbindung – mit geprüften Vorlagen für GMX, WEB.DE, Telekom, STRATO und mailbox.org. Offline lesen, suchen (⌘F), drucken und als PDF sichern; HTML-Mails abgeschirmt, ohne Zählpixel.</p>
+    <p><a href="eigener-imap-server.html">Andere Anbieter</a> · <a href="lesen.html">Lesen</a> · <a href="datenschutz.html">Datenschutz</a></p>
+  </div>
+  <img src="bilder/setup-server-de-light.png" alt="Einrichtung eines IMAP-Kontos mit Vorlage">
+</div>
+
+<h2 id="los-gehts">In drei Schritten</h2>
+
+<ol class="steps">
+  <li><strong>Laden und öffnen.</strong> <a href="https://github.com/semmara/inbox-vault/releases/latest">Neueste Version</a> als DMG laden, in „Programme“ ziehen. Beim ersten Start einmal „Dennoch öffnen“ – <a href="app-oeffnen.html">so geht's</a>.</li>
+  <li><strong>Konto einrichten.</strong> App-Passwort anlegen (<a href="gmail-app-passwort.html">Gmail</a>, <a href="icloud-app-passwort.html">iCloud</a>) oder Serverdaten deines Anbieters eintragen. Optional verschlüsseln.</li>
+  <li><strong>Sichern.</strong> Die erste Sicherung lädt alles, danach nur noch Neues. Ab dann kannst du lesen, analysieren und aufräumen.</li>
+</ol>
+
+<h2 id="anleitungen">Anleitungen</h2>
+
+<div class="grid">
+  <div class="card"><h3>Start</h3><p><a href="app-oeffnen.html">App öffnen</a><br><a href="konto-einrichten.html">Konto einrichten</a><br><a href="gmail-app-passwort.html">Gmail-App-Passwort</a><br><a href="icloud-app-passwort.html">iCloud-Passwort</a><br><a href="eigener-imap-server.html">Andere Anbieter (IMAP)</a></p></div>
+  <div class="card"><h3>Sichern & Lesen</h3><p><a href="sichern.html">Sichern</a><br><a href="pruefen.html">Prüfen</a><br><a href="lesen.html">Lesen, Suchen, Drucken</a><br><a href="verschluesselung.html">Archiv verschlüsseln</a></p></div>
+  <div class="card"><h3>Ordnung schaffen</h3><p><a href="analyse.html">Analyse</a><br><a href="rechnungen.html">Rechnungen</a><br><a href="aufraeumen.html">Aufräumen</a><br><a href="wiederherstellen.html">Wiederherstellen</a><br><a href="exportieren.html">Exportieren</a></p></div>
+  <div class="card"><h3>Mehr</h3><p><a href="faq.html">Häufige Fragen</a><br><a href="datenschutz.html">Datenschutz</a><br><a href="konto-entfernen.html">Konto entfernen</a><br><a href="https://github.com/semmara/inbox-vault/blob/main/CHANGELOG.md">Änderungen</a></p></div>
+</div>
+
+<h2>Gut zu wissen</h2>
+
+- **Kostenlos**, Einzelentwickler-Projekt. Fragen und Fehler gern als [Issue auf GitHub](https://github.com/semmara/inbox-vault/issues).
+- **Nicht notarisiert:** Die App ist mit einem eigenen Zertifikat signiert, aber nicht von Apple notarisiert. Darum fragt macOS beim ersten Start nach – [Anleitung](app-oeffnen.html). Nach jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
+- **Speicherort:** `~/Library/Application Support/Inbox Vault/Konten/` – Time Machine sichert mit.

@@ -4,14 +4,20 @@ Ab Version 5 kannst du die gesicherten Mails direkt in Inbox Vault lesen, auch o
 
 ## Seitenleiste
 
-Für jedes Konto gibt es einen Abschnitt mit der Kontoadresse als Überschrift. Darunter stehen:
+Für jedes Konto gibt es einen Abschnitt mit der Kontoadresse als Überschrift. Ab Version 12 stehen darunter zuerst die Funktionen:
 
 - **„Sicherung“**: die [Sicherungsansicht](sichern.md),
+- **„Analyse“**: zeigt, wo der Speicher steckt ([Anleitung](analyse.md)),
+- **„Rechnungen“**: findet Rechnungen und Belege ([Anleitung](rechnungen.md)),
+- **„Aufräumen“**: Mails in den Papierkorb des Anbieters legen ([Anleitung](aufraeumen.md)),
+- **„Wiederherstellen“**: Mails zurück ins Postfach legen oder exportieren ([Anleitung](wiederherstellen.md)).
+
+Darunter folgt die Zwischenüberschrift **„Postfächer“** (bei Gmail **„Labels“**) mit:
+
 - **„Alle Mails“**: alle gesicherten Mails des Kontos,
-- die **Postfächer**: bei Gmail die Labels, bei iCloud die Ordner. Die Systemlabels von Gmail heißen „Posteingang“, „Markiert“, „Wichtig“, „Gesendet“ und „Entwürfe“,
-- ab Version 6 **„Analyse“**: zeigt, wo der Speicher steckt ([Anleitung](analyse.md)),
-- ab Version 7 **„Aufräumen“**: Mails in den Papierkorb des Anbieters legen ([Anleitung](aufraeumen.md)),
-- ab Version 9 **„Wiederherstellen“**: Mails zurück ins Postfach legen oder exportieren ([Anleitung](wiederherstellen.md)).
+- den **Ordnern** bzw. bei Gmail den **Labels**. Die Systemlabels von Gmail heißen „Posteingang“, „Markiert“, „Wichtig“, „Gesendet“ und „Entwürfe“.
+
+(Bis Version 11 standen „Sicherung“ und „Alle Mails“ oben, die Funktionen „Analyse“, „Aufräumen“ und „Wiederherstellen“ unter den Postfächern.)
 
 Die Zahl der ungelesenen Mails steht als Kennzeichen daneben.
 
@@ -26,6 +32,10 @@ Links steht die Liste, rechts die gewählte Mail. Die neuesten Mails stehen oben
 
 **„Gelesen“ und „Markiert“ zeigen den Stand der letzten Sicherung.** Beim Lesen ändert Inbox Vault am Postfach nichts. Wenn du eine Mail in Inbox Vault öffnest, wird sie also nicht im Postfach als gelesen markiert.
 
+### Mehrere Mails wählen (ab Version 12)
+
+Mit **⌘-Klick** wählst du einzelne Mails dazu, mit **⇧-Klick** einen ganzen Bereich. [Aufräumen](aufraeumen.md), [Wiederherstellen](wiederherstellen.md) und [Exportieren](exportieren.md) wirken dann auf alle gewählten Mails. Gewählte Konversationen zählen immer mit allen Mails.
+
 ### Nach Konversationen ordnen
 
 Standardmäßig sind die Mails nach Konversationen geordnet. Neben dem Absender steht dann die Zahl der Mails der Konversation. Wählst du eine Konversation, stehen ihre Mails oben, und die neueste ist ausgewählt. Mit dem Knopf **„Nach Konversationen ordnen“** in der Symbolleiste schaltest du die Ordnung ein und aus.
@@ -37,9 +47,15 @@ Die Mail zeigt Betreff, **Von**, **An**, **Kopie**, Datum, **„Abgelegt in“**
 - **„Original anzeigen“**: zeigt den Quelltext der Mail.
 - **„Mail-Datei im Finder zeigen“**: zeigt die .eml-Datei im Finder.
 
+Ab Version 12 stehen im Kopf der Mail außerdem ein Drucker-Symbol und daneben **„Als PDF sichern …“**.
+
+### Drucken und als PDF sichern
+
+Mit **⌘P**, dem Menü **Ablage** → **„Drucken …“** oder dem Drucker-Symbol druckst du die Mail. Mit **„Als PDF sichern …“** speicherst du sie als PDF-Datei. Gedruckt wird mit Kopf (Betreff, Von, An, Kopie, Datum), immer hell, und **ohne Inhalte aus dem Netz**.
+
 ## Menü „Aktionen“ (ab Version 9)
 
-In jeder Mailliste gibt es das Menü **„Aktionen“**. Dort kannst du die Auswahl oder die ganze Liste wiederherstellen oder als mbox exportieren und eine einzelne Mail als .eml sichern. Eine Mail lässt sich auch aus der Liste in den Finder ziehen. Details: [Wiederherstellen und exportieren](wiederherstellen.md).
+In jeder Mailliste gibt es das Menü **„Aktionen“**. Dort kannst du die Auswahl oder die ganze Liste wiederherstellen oder exportieren und eine einzelne Mail als .eml sichern. Eine Mail lässt sich auch aus der Liste in den Finder ziehen. Details: [Wiederherstellen](wiederherstellen.md) und [Exportieren](exportieren.md).
 
 ## Sicherheit: abgeschirmte Anzeige
 
@@ -79,5 +95,7 @@ Die Suche nutzt den Suchindex im Archiv (Ordner `index/`). Beim ersten Start von
 - [Sichern](sichern.md)
 - [Gesicherte Mails prüfen](pruefen.md)
 - [Analyse: Wo steckt der Speicher?](analyse.md)
-- [Wiederherstellen und exportieren](wiederherstellen.md)
+- [Rechnungen finden und sichern](rechnungen.md)
+- [Wiederherstellen](wiederherstellen.md)
+- [Exportieren](exportieren.md)
 - [Datenschutz](datenschutz.md)

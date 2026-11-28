@@ -1,0 +1,74 @@
+/* Inbox Vault – schlichtes Layout: Systemschrift, hell/dunkel, keine externen Ressourcen. */
+:root {
+  --bg: #ffffff; --fg: #1d1d1f; --muted: #6e6e73; --line: #d2d2d7; --card: #f5f5f7;
+  --accent: #0071e3; --accent-fg: #ffffff; --code: #f0f0f2;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1c1c1e; --fg: #f5f5f7; --muted: #a1a1a6; --line: #3a3a3c; --card: #2c2c2e;
+          --accent: #2997ff; --accent-fg: #ffffff; --code: #2c2c2e; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg);
+       font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+.wrap.wide { max-width: 1080px; }
+.site-header { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 85%, transparent);
+               backdrop-filter: saturate(180%) blur(16px); -webkit-backdrop-filter: saturate(180%) blur(16px);
+               border-bottom: 1px solid var(--line); }
+.site-header nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; flex-wrap: wrap; }
+.site-header ul { display: flex; gap: 18px; list-style: none; margin: 0; padding: 0; align-items: center; flex-wrap: wrap; font-size: 15px; }
+.site-header ul a:not(.button) { color: var(--fg); }
+.brand { display: flex; align-items: center; gap: 8px; font-weight: 600; color: var(--fg) !important; }
+.brand img { border-radius: 6px; }
+main { padding: 32px 20px 64px; }
+h1, h2, h3 { line-height: 1.2; letter-spacing: -0.01em; }
+h1 { font-size: 2.2em; margin: 0.4em 0 0.4em; }
+h2 { font-size: 1.55em; margin: 2em 0 0.6em; }
+h3 { font-size: 1.2em; margin: 1.6em 0 0.4em; }
+img { max-width: 100%; height: auto; }
+code { background: var(--code); padding: 0.1em 0.35em; border-radius: 5px; font-size: 0.9em; }
+pre { background: var(--code); padding: 12px 16px; border-radius: 10px; overflow-x: auto; }
+pre code { background: none; padding: 0; }
+blockquote { margin: 1em 0; padding: 0.6em 1em; border-left: 4px solid var(--accent); background: var(--card); border-radius: 0 10px 10px 0; }
+table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: 0.95em; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
+
+/* Startseite */
+.hero { text-align: center; padding: 24px 0 8px; }
+.hero h1 { font-size: 2.8em; margin-bottom: 0.2em; }
+.hero .lead { font-size: 1.25em; color: var(--muted); max-width: 640px; margin: 0 auto 24px; }
+.hero .meta { color: var(--muted); font-size: 0.9em; margin-top: 12px; }
+.button { display: inline-block; background: var(--accent); color: var(--accent-fg) !important; font-weight: 600;
+          padding: 12px 26px; border-radius: 980px; text-decoration: none !important; }
+.button:hover { filter: brightness(1.08); }
+.button.small { padding: 5px 14px; font-size: 14px; }
+.button.secondary { background: var(--card); color: var(--fg) !important; }
+.shot { display: block; margin: 28px auto; border-radius: 12px; box-shadow: 0 12px 40px rgba(0,0,0,0.18); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 20px 0; }
+.card { background: var(--card); border-radius: 14px; padding: 18px 20px; }
+.card h3 { margin: 0 0 6px; font-size: 1.05em; }
+.card p { margin: 0; color: var(--muted); font-size: 0.95em; }
+.feature { display: grid; grid-template-columns: 1fr 1.4fr; gap: 28px; align-items: center; margin: 48px 0; }
+.feature.reverse { grid-template-columns: 1.4fr 1fr; }
+.feature.reverse .text { order: 2; }
+.feature img { border-radius: 10px; box-shadow: 0 8px 28px rgba(0,0,0,0.16); }
+.feature h3 { margin-top: 0; }
+@media (max-width: 760px) {
+  .feature, .feature.reverse { grid-template-columns: 1fr; }
+  .feature.reverse .text { order: 0; }
+  .hero h1 { font-size: 2.1em; }
+}
+.steps { counter-reset: step; list-style: none; padding: 0; }
+.steps li { counter-increment: step; position: relative; padding: 0 0 14px 48px; }
+.steps li::before { content: counter(step); position: absolute; left: 0; top: -2px; width: 32px; height: 32px; border-radius: 50%;
+                    background: var(--accent); color: var(--accent-fg); display: grid; place-items: center; font-weight: 700; }
+.muted { color: var(--muted); }
+.site-footer { border-top: 1px solid var(--line); padding: 24px 0; font-size: 14px; color: var(--muted); }
+.site-footer p { margin: 4px 0; }
+/* Bilder für hell/dunkel */
+@media (prefers-color-scheme: dark) { .only-light { display: none; } }
+@media (prefers-color-scheme: light) { .only-dark { display: none; } }
