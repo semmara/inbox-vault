@@ -1,5 +1,20 @@
 # Änderungen
 
+## Version 10 – 28.11.2026
+
+Neu:
+- Hinweis auf neue Versionen: Inbox Vault fragt höchstens einmal täglich die öffentliche Liste der Versionen auf GitHub ab. Ist eine neuere Version da, erscheint unten in der Seitenleiste neben der Versionsnummer ein Download-Symbol; ein Klick öffnet die Seite zum Herunterladen. Über das Menü „Inbox Vault“ → „Nach Updates suchen …“ prüfst du sofort. Installiert wird nichts automatisch. Abschaltbar unter Einstellungen → „Allgemein“ → „Automatisch nach neuen Versionen suchen“. Details: [Datenschutz](docs/datenschutz.md).
+- Teure Verbindungen: Ist dein Mac über einen persönlichen Hotspot (z. B. iPhone) oder Mobilfunk verbunden oder ist „Geringe Datennutzung“ eingeschaltet, startet die Sicherung nicht, sondern wartet auf eine normale Verbindung (mit den Knöpfen „Trotzdem sichern“ und „Nicht sichern“). Wechselt die Verbindung mitten in einer Sicherung, wird sie geordnet angehalten und läuft von selbst weiter, sobald wieder eine normale Verbindung besteht. Abschaltbar unter Einstellungen → „Sicherung“ → „Nicht über teure Verbindungen sichern“. Mehr dazu: [Sichern](docs/sichern.md).
+- Regelmäßige Prüfung: Solange Inbox Vault geöffnet ist und der Mac am Netzteil hängt, prüft die App alle 30 Tage jedes Archiv vollständig. So fallen schleichende Plattenfehler früh auf. Abschaltbar unter Einstellungen → „Sicherung“ → „Archive monatlich automatisch prüfen“. Mehr dazu: [Gesicherte Mails prüfen](docs/pruefen.md).
+- Die Einstellungen sind jetzt in die zwei Reiter „Allgemein“ und „Sicherung“ gegliedert.
+- Neues App-Symbol: ein weißer Briefumschlag mit goldenem Tresor-Zahlenrad auf Blau.
+
+Geändert: Die App ist jetzt mit einem eigenen Zertifikat signiert. Weil es kein Apple-Entwicklerzertifikat ist, fragt macOS nach jedem Update einmal je Konto erneut nach dem Schlüsselbund-Zugriff. Wähle dann „Immer erlauben“.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/10)
+
 ## Version 9 – 28.11.2026
 
 Neu: Wiederherstellen und Export ([Anleitung](docs/wiederherstellen.md)):

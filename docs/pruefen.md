@@ -21,6 +21,12 @@ Stimmt beides, gilt die Mail als geprüft.
 
 Das ist nützlich, wenn du sicher sein willst, dass das Archiv in Ordnung ist, z. B. nach dem Zurückspielen aus Time Machine oder von einer externen Festplatte.
 
+## Regelmäßige Prüfung
+
+Ab Version 10 prüft Inbox Vault die Archive auch von selbst. Solange die App geöffnet ist und der Mac am Netzteil hängt (nicht im Stromsparmodus), wird alle 30 Tage jedes Archiv vollständig geprüft, also Prüfsumme und Größe jeder Mail. Das geschieht ein Konto nach dem anderen und nur, wenn gerade nichts anderes läuft. So fallen schleichende Plattenfehler früh auf. Das Ergebnis ist wie bei „Archiv prüfen“. Wird eine Prüfung abgebrochen, versucht die App es frühestens am nächsten Tag erneut.
+
+Abschalten: **Einstellungen** (⌘,) → Reiter **„Sicherung“** → **„Archive monatlich automatisch prüfen“** (standardmäßig an).
+
 ## Was bedeuten die Anzeigen?
 
 - **„Geprüft: X von Y Mails“**: So viele der gesicherten Mails sind schon geprüft.

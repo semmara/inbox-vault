@@ -10,6 +10,16 @@ Inbox Vault kopiert die Mails eines Kontos als Standard-.eml-Dateien auf deinen 
 
 Die erste Sicherung ist vollständig und kann bei großen Postfächern lange dauern. Danach lädt Inbox Vault nur noch, was neu ist.
 
+## Teure Verbindungen (Hotspot, Mobilfunk)
+
+Ab Version 10 schont Inbox Vault dein Datenvolumen:
+
+- Ist der Mac über einen persönlichen Hotspot (z. B. iPhone) oder Mobilfunk verbunden oder ist „Geringe Datennutzung“ eingeschaltet, startet die Sicherung nicht, sondern wartet. Du siehst den Hinweis „Sicherung wartet auf eine normale Verbindung“ mit den Knöpfen **„Trotzdem sichern“** und **„Nicht sichern“**.
+- Wechselt die Verbindung mitten in einer Sicherung, wird sie geordnet angehalten. Bereits Gesichertes bleibt erhalten. Die Sicherung läuft von selbst weiter, sobald wieder eine normale Verbindung besteht.
+- Aufräumen und Wiederherstellen sind davon nicht betroffen.
+- Erkannt wird das über macOS selbst, ohne zusätzliche Verbindung.
+- Abschalten: **Einstellungen** (⌘,) → Reiter **„Sicherung“** → **„Nicht über teure Verbindungen sichern“** (standardmäßig an).
+
 ## Prüfung nach der Sicherung
 
 Ab Version 4 prüft Inbox Vault die neu gesicherten Mails automatisch (Prüfsumme und Größe). Das ganze Archiv kannst du jederzeit mit **„Archiv prüfen“** prüfen. Mehr dazu: [Gesicherte Mails prüfen](pruefen.md).

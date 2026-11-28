@@ -53,7 +53,7 @@ HTML-Mails werden abgeschirmt angezeigt:
 
 ## Darstellung und Design
 
-HTML-Mails erscheinen standardmäßig im Original (hell). Wenn du in den dunklen Designs (Dunkel, Dunkel Pro) dunkle Mails möchtest, öffne **Einstellungen** (⌘,) und schalte **„Mails an Design anpassen“** ein. Dann werden HTML-Mails abgedunkelt, Bilder bleiben unverändert. Reine Text-Mails folgen immer dem Design.
+HTML-Mails erscheinen standardmäßig im Original (hell). Wenn du in den dunklen Designs (Dunkel, Dunkel Pro) dunkle Mails möchtest, öffne **Einstellungen** (⌘,) → Reiter **„Allgemein“** und schalte **„Mails an Design anpassen“** ein. Dann werden HTML-Mails abgedunkelt, Bilder bleiben unverändert. Reine Text-Mails folgen immer dem Design.
 
 ## Suchen
 
