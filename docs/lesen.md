@@ -10,7 +10,8 @@ Für jedes Konto gibt es einen Abschnitt mit der Kontoadresse als Überschrift. 
 - **„Alle Mails“**: alle gesicherten Mails des Kontos,
 - die **Postfächer**: bei Gmail die Labels, bei iCloud die Ordner. Die Systemlabels von Gmail heißen „Posteingang“, „Markiert“, „Wichtig“, „Gesendet“ und „Entwürfe“,
 - ab Version 6 **„Analyse“**: zeigt, wo der Speicher steckt ([Anleitung](analyse.md)),
-- ab Version 7 **„Aufräumen“**: Mails in den Papierkorb des Anbieters legen ([Anleitung](aufraeumen.md)).
+- ab Version 7 **„Aufräumen“**: Mails in den Papierkorb des Anbieters legen ([Anleitung](aufraeumen.md)),
+- ab Version 9 **„Wiederherstellen“**: Mails zurück ins Postfach legen oder exportieren ([Anleitung](wiederherstellen.md)).
 
 Die Zahl der ungelesenen Mails steht als Kennzeichen daneben.
 
@@ -35,6 +36,10 @@ Die Mail zeigt Betreff, **Von**, **An**, **Kopie**, Datum, **„Abgelegt in“**
 
 - **„Original anzeigen“**: zeigt den Quelltext der Mail.
 - **„Mail-Datei im Finder zeigen“**: zeigt die .eml-Datei im Finder.
+
+## Menü „Aktionen“ (ab Version 9)
+
+In jeder Mailliste gibt es das Menü **„Aktionen“**. Dort kannst du die Auswahl oder die ganze Liste wiederherstellen oder als mbox exportieren und eine einzelne Mail als .eml sichern. Eine Mail lässt sich auch aus der Liste in den Finder ziehen. Details: [Wiederherstellen und exportieren](wiederherstellen.md).
 
 ## Sicherheit: abgeschirmte Anzeige
 
@@ -74,4 +79,5 @@ Die Suche nutzt den Suchindex im Archiv (Ordner `index/`). Beim ersten Start von
 - [Sichern](sichern.md)
 - [Gesicherte Mails prüfen](pruefen.md)
 - [Analyse: Wo steckt der Speicher?](analyse.md)
+- [Wiederherstellen und exportieren](wiederherstellen.md)
 - [Datenschutz](datenschutz.md)

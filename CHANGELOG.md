@@ -1,5 +1,28 @@
 # Änderungen
 
+## Version 9 – 28.11.2026
+
+Neu: Wiederherstellen und Export ([Anleitung](docs/wiederherstellen.md)):
+- Wiederherstellen: Je Konto gibt es in der Seitenleiste den Eintrag „Wiederherstellen“ mit „Aufgeräumte Mails“ (alles, was Inbox Vault in den Papierkorb gelegt hat) und dem Knopf „Wiederherstellen …“. Einzelne Mails, Konversationen oder ganze Postfächer stellst du in jeder Mailliste über das Menü „Aktionen“ wieder her („Auswahl wiederherstellen …“ bzw. „Alle in dieser Liste wiederherstellen …“).
+- Vorher zeigt eine Vorschau Anzahl, Größe und Ziel, mit dem Schalter „Nur aufgeräumte Mails“ und den ausgenommenen Mails samt Grund. Auch während des Laufs kannst du abbrechen.
+- Wiederherstellen fügt nur hinzu: Auf dem Server wird nichts gelöscht, verschoben oder verändert. Jede Mail wird unmittelbar vorher geprüft (SHA-256, Größe) und byte-genau zurückgelegt, mit Original-Eingangsdatum und den Markierungen gelesen, markiert und beantwortet.
+- Ziel bei Gmail: „Alle Nachrichten“ mit den gesicherten Labels. Bei iCloud: der ursprüngliche Ordner. Fehlt er, kommt die Mail in „Inbox Vault Wiederhergestellt“.
+- Keine Doppelten: Ist dieselbe Mail im Zielordner schon vorhanden, wird sie übersprungen. Mails im Papierkorb des Anbieters werden als Kopie neu hinzugefügt, nicht zurückverschoben.
+- Danach startet automatisch eine Sicherung. Jeder Lauf steht im Protokoll auf der Seite „Wiederherstellen“. Ist das Postfach beim Anbieter voll, bricht der Lauf ab und sagt das. Wiederherstellen in ein anderes Konto ist noch nicht möglich.
+- Export als mbox (lesbar z. B. von Apple Mail und Thunderbird): für eine Auswahl oder Liste über das Menü „Aktionen“, für das ganze Konto auf der Seite „Wiederherstellen“ unter „Exportieren“ (eine mbox-Datei pro Postfach). Einzelne Mails sicherst du über „Mail als .eml sichern …“ oder ziehst sie in den Finder.
+- Jede Mail wird vor dem Export geprüft; beschädigte werden ausgelassen und gezählt. Das Archiv bleibt unverändert. Exportierte Dateien sind nur für deinen Benutzer lesbar.
+- Die Sicherung verbindet sich weiterhin nur lesend. Nur beim Wiederherstellen öffnet die App eine eigene Verbindung, die ausschließlich Mails hinzufügen und hinzugefügten Mails Labels geben kann.
+
+Geändert:
+- Weniger Schlüsselbund-Abfragen: Die App liest das Passwort je Konto nur noch einmal pro App-Start. Tipp: Wähle bei der Abfrage „Immer erlauben“. Weil die App nicht mit einem Apple-Entwicklerzertifikat signiert ist, fragt macOS nach jedem Update einmal erneut.
+- Aufräumen: Der Knopf bei der Regel heißt jetzt „Regel anwenden …“ (vorher „Vorschau …“).
+
+Wichtig beim Update: Beim ersten Start fragt die App, ob das Archiv aktualisiert werden soll (Archivformat 5). Vorher legt sie eine Kopie der Verwaltungsdaten an, die Mails selbst bleiben unverändert. Die Aktualisierung ist schnell, der Suchindex muss nicht neu aufgebaut werden. Danach können Version 8 und älter dieses Archiv nicht mehr öffnen. Eine Time-Machine-Sicherung vor dem Update ist sinnvoll.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/9)
+
 ## Version 8 – 28.11.2026
 
 Behoben: Bei der Einrichtung eines Kontos hat macOS die Adresse beim Tippen teilweise automatisch groß geschrieben, z. B. nach einem Punkt. Inbox Vault schreibt Adressen jetzt immer klein und entfernt versehentliche Leerzeichen. Bei schon eingerichteten Konten zeigt die App die Adresse ebenfalls klein an. Gmail und iCloud unterscheiden bei Adressen nicht zwischen Groß- und Kleinschreibung, an Anmeldung und Sicherung ändert sich daher nichts. Gesicherte Daten bleiben unverändert.

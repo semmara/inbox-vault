@@ -16,7 +16,7 @@ Du hast drei Wege:
 
 - **In der Analyse:** Wähle eine Zeile (Absender, Domain, Postfach, Jahr, Newsletter, große Mails …) und klicke auf **„In den Papierkorb legen …“**. Siehe [Analyse](analyse.md).
 - **In einer Mailliste:** Wähle eine oder mehrere Mails oder Konversationen und klicke in der Symbolleiste auf den Papierkorb-Knopf oder drücke **⌘⌫**. Bei einer Liste, die du aus der Analyse geöffnet hast, gibt es außerdem **„Alle in den Papierkorb legen …“**.
-- **Mit einer Regel:** In der Seitenleiste gibt es je Konto den Eintrag **„Aufräumen“**. Stelle dort „Mails älter als N Jahre“ ein und wähle, ob die Regel für **„Alle Mails“** oder für ein Postfach gilt. Dann klicke auf **„Vorschau …“**. Die Regel wird gespeichert, aber **nie automatisch ausgeführt**, sondern nur, wenn du es auslöst.
+- **Mit einer Regel:** In der Seitenleiste gibt es je Konto den Eintrag **„Aufräumen“**. Stelle dort „Mails älter als N Jahre“ ein und wähle, ob die Regel für **„Alle Mails“** oder für ein Postfach gilt. Dann klicke auf **„Regel anwenden …“** (bis Version 8 hieß der Knopf „Vorschau …“). Es öffnet sich die Vorschau. Die Regel wird gespeichert, aber **nie automatisch ausgeführt**, sondern nur, wenn du es auslöst.
 
 ## Vorschau
 
@@ -68,12 +68,15 @@ Verschobene Mails liegen weiter im Papierkorb und belegen dort Speicher. Leere d
 
 Hole die Mail im Webmail (oder in der Mail-App) aus dem Papierkorb zurück, solange sie dort noch liegt. Nach der nächsten [Sicherung](sichern.md) gilt sie in Inbox Vault wieder als auf dem Server.
 
+Ab Version 9 kann Inbox Vault aufgeräumte Mails auch selbst zurücklegen: Seitenleiste → **„Wiederherstellen“** → **„Aufgeräumte Mails“**. Siehe [Wiederherstellen und exportieren](wiederherstellen.md).
+
 ## Löschprotokoll
 
 Jeder Lauf wird im Archiv protokolliert, in der Datei `log/cleanup.jsonl` im Kontoordner. Auf der Seite **„Aufräumen“** siehst du die Läufe als aufklappbare Liste. Mit **„Im Finder zeigen“** öffnest du den Ordner.
 
 ## Siehe auch
 
+- [Wiederherstellen und exportieren](wiederherstellen.md)
 - [Analyse](analyse.md)
 - [Gesicherte Mails prüfen](pruefen.md)
 - [Sichern](sichern.md)
