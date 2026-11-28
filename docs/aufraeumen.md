@@ -2,6 +2,8 @@
 
 Ab Version 7 kann Inbox Vault Mails auf dem Server in den **Papierkorb deines Anbieters** legen, damit du Speicher freigeben kannst. Vorher musst du Mails [gesichert](sichern.md) und [geprüft](pruefen.md) haben. Das Archiv auf deinem Mac bleibt dabei vollständig.
 
+Du willst vor allem Gmail-Speicher freigeben? Die Anleitung [Gmail-Speicher freigeben](gmail-speicher-freigeben.md) führt dich vom Sichern bis zum Leeren des Papierkorbs.
+
 **Wichtig:** Inbox Vault löscht nie endgültig. Den Papierkorb leerst du selbst. Erst danach wird beim Anbieter Speicher frei.
 
 ## Vor dem ersten Aufräumen: Archiv aktualisieren

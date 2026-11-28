@@ -1,5 +1,11 @@
 # Häufige Fragen
 
+## Mein Gmail-Speicher ist voll. Wie hilft Inbox Vault?
+Es sichert und prüft zuerst alle Mails auf deinem Mac. Danach legst du gezielt große, alte oder unwichtige Mails in den Gmail-Papierkorb; nach dem Leeren ist der Speicher frei. Die Mails bleiben auf dem Mac lesbar und lassen sich jederzeit zurücklegen. Schritt für Schritt: [Gmail-Speicher freigeben](gmail-speicher-freigeben.md).
+
+## Kann dabei eine Mail verloren gehen?
+Inbox Vault räumt nur Mails auf, die gesichert und geprüft sind, vergleicht jede unmittelbar vorher noch einmal mit Datei und Server und legt sie nur in den Papierkorb – endgültig gelöscht wird erst, wenn du den Papierkorb leerst. Die gesicherten `.eml`-Dateien werden nie verändert. Sichere deinen Mac zusätzlich mit Time Machine, dann ist das Archiv selbst auch geschützt. Details: [Aufräumen](aufraeumen.md).
+
 ## Welche Anbieter werden unterstützt?
 Gmail und iCloud, jeweils per IMAP mit einem App-Passwort. Ab Version 12 auch andere Anbieter mit IMAP, z. B. GMX, WEB.DE, Telekom, mailbox.org und STRATO. Siehe [Konto einrichten](konto-einrichten.md).
 

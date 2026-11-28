@@ -5,9 +5,9 @@
 <h1 align="center">Inbox Vault</h1>
 
 <p align="center">
-  <strong>Deine Mails. Auf deinem Mac.</strong><br>
-  E-Mails von Gmail, iCloud und anderen IMAP-Anbietern lokal sichern – geprüft, lesbar, durchsuchbar.<br>
-  Danach das Postfach aufräumen, ohne eine Mail zu verlieren.
+  <strong>Gmail-Speicher voll? Platz schaffen – ohne eine Mail zu verlieren.</strong><br>
+  Inbox Vault sichert alle Mails auf deinem Mac und prüft jede einzelne. Danach räumst du Gmail gezielt auf:<br>
+  Die Mails verschwinden aus dem Google-Speicher, bleiben aber auf dem Mac lesbar, durchsuchbar und jederzeit wiederherstellbar.
 </p>
 
 <p align="center">
@@ -16,6 +16,7 @@
 
 <p align="center">
   <a href="https://semmara.github.io/inbox-vault/">Website</a> ·
+  <a href="docs/gmail-speicher-freigeben.md">So geht's</a> ·
   <a href="https://semmara.github.io/inbox-vault/#anleitungen">Anleitungen</a> ·
   <a href="docs/faq.md">FAQ</a> ·
   <a href="CHANGELOG.md">Änderungen</a> ·
@@ -27,12 +28,24 @@
   <img alt="Inbox Vault mit Mailliste, geöffneter Rechnung und Seitenleiste" src="docs/bilder/mails-de-light.png">
 </picture>
 
-## Warum Inbox Vault?
+## So gibst du Gmail-Speicher frei
 
-- 🔒 **Nichts geht verloren.** Jede Mail wird als normale `.eml`-Datei gesichert und per Prüfsumme kontrolliert. Aufgeräumt wird nur Gesichertes und Geprüftes – und nur in den Papierkorb des Anbieters.
-- 🏠 **Alles bleibt bei dir.** Keine Cloud, kein Konto, keine Telemetrie. Die App spricht nur mit deinem Mailserver (und fragt auf Wunsch täglich nach Updates).
-- 📂 **Offenes Format.** Standard-`.eml`-Dateien, Export als mbox, `.eml`-Dateien oder Anhänge.
-- 🔑 **Optional verschlüsselt.** Archiv in einem verschlüsselten Disk-Image (AES-256), auch ohne App lesbar.
+Jedes Google-Konto hat 15 GB kostenlosen Speicher für Gmail, Drive und Fotos zusammen; ist er voll, kann Gmail keine Mails mehr senden oder empfangen ([Google-Hilfe](https://support.google.com/mail/answer/9312312)).
+
+1. **Alles sichern** – jede Mail byte-genau als normale `.eml`-Datei auf deinem Mac.
+2. **Alles prüfen** – Prüfsumme (SHA-256) und Größe jeder Mail. Nur Geprüftes gilt als gesichert.
+3. **Speicherfresser finden** – große Mails, Anhänge, Newsletter, alte Jahrgänge, Absender.
+4. **Aufräumen mit Vorschau** – die Mails wandern in den Gmail-Papierkorb. Leerst du ihn (oder nach 30 Tagen), ist der Speicher frei.
+
+Ausführlich: [Gmail-Speicher freigeben](docs/gmail-speicher-freigeben.md)
+
+## Warum keine Mail verloren geht
+
+- ✅ **Nur Geprüftes.** Aufgeräumt wird nur, was gesichert und geprüft ist – unmittelbar vorher wird jede Mail noch einmal mit Datei und Server verglichen. Was nicht passt, bleibt unangetastet.
+- 🗑️ **Nur in den Papierkorb.** Inbox Vault löscht nie endgültig; den Papierkorb leerst du selbst. Jeder Lauf steht im Löschprotokoll.
+- 📂 **Offenes Format.** Standard-`.eml`-Dateien, die nie verändert werden und die jedes Mailprogramm öffnet. Time Machine sichert sie mit.
+- ↩️ **Jederzeit zurück.** Aufgeräumte Mails mit einem Klick wieder nach Gmail – mit Originaldatum, Labels und Markierungen.
+- 🏠 **Alles bleibt bei dir.** Keine Cloud, kein Konto, keine Telemetrie. Optional verschlüsselt (AES-256).
 
 ## Was es kann
 
@@ -46,7 +59,7 @@
 
 Außerdem: offline lesen und suchen (⌘F), Konversationen, Anhänge mit Quick Look, Drucken und „Als PDF sichern“, abgeschirmte HTML-Ansicht ohne Zählpixel, regelmäßige Prüfung, Designs System/Hell/Dunkel/Dunkel Pro.
 
-## In drei Schritten
+## Loslegen
 
 1. **Laden:** [Neueste Version](https://github.com/semmara/inbox-vault/releases/latest) (DMG) laden und die App in „Programme“ ziehen. Beim ersten Start einmal „Dennoch öffnen“ – [so geht's](docs/app-oeffnen.md).
 2. **Konto einrichten:** App-Passwort anlegen ([Gmail](docs/gmail-app-passwort.md), [iCloud](docs/icloud-app-passwort.md)) oder [Serverdaten deines Anbieters](docs/eigener-imap-server.md) eintragen – [Anleitung](docs/konto-einrichten.md).
@@ -54,7 +67,7 @@ Außerdem: offline lesen und suchen (⌘F), Konversationen, Anhänge mit Quick L
 
 ## Anleitungen
 
-[Konto einrichten](docs/konto-einrichten.md) · [Sichern](docs/sichern.md) · [Prüfen](docs/pruefen.md) · [Lesen](docs/lesen.md) · [Analyse](docs/analyse.md) · [Rechnungen](docs/rechnungen.md) · [Aufräumen](docs/aufraeumen.md) · [Wiederherstellen](docs/wiederherstellen.md) · [Exportieren](docs/exportieren.md) · [Verschlüsselung](docs/verschluesselung.md) · [Konto entfernen](docs/konto-entfernen.md) · [Datenschutz](docs/datenschutz.md) · [FAQ](docs/faq.md)
+**[Gmail-Speicher freigeben](docs/gmail-speicher-freigeben.md)** · [Konto einrichten](docs/konto-einrichten.md) · [Sichern](docs/sichern.md) · [Prüfen](docs/pruefen.md) · [Lesen](docs/lesen.md) · [Analyse](docs/analyse.md) · [Rechnungen](docs/rechnungen.md) · [Aufräumen](docs/aufraeumen.md) · [Wiederherstellen](docs/wiederherstellen.md) · [Exportieren](docs/exportieren.md) · [Verschlüsselung](docs/verschluesselung.md) · [Konto entfernen](docs/konto-entfernen.md) · [Datenschutz](docs/datenschutz.md) · [FAQ](docs/faq.md)
 
 ## Voraussetzungen
 
@@ -68,7 +81,7 @@ Keine Telemetrie, keine Werbung, keine Konten. Passwörter liegen nur im Schlüs
 
 ## English
 
-**Inbox Vault** backs up email from Gmail, iCloud and other IMAP providers locally on your Mac – verified, readable and searchable – and then helps you clean up your mailbox without losing a single message. Free, no account, no tracking. The app is available in English and German; the detailed guides are in German. [Website (English)](https://semmara.github.io/inbox-vault/en/)
+**Gmail storage full? Free up space without losing a single email.** Inbox Vault backs up and verifies all your email on your Mac (Gmail, iCloud and other IMAP providers), then moves what you choose to the Gmail Trash – the messages stay readable, searchable and restorable on your Mac. Free, no account, no tracking. The app is available in English and German; the detailed guides are in German. [Website (English)](https://semmara.github.io/inbox-vault/en/)
 
 <a href="https://github.com/semmara/inbox-vault/releases/latest"><img alt="Download the latest version (macOS)" src="docs/bilder/laden-en.svg" width="300" height="56"></a>
 
