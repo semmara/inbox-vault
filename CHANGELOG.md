@@ -1,5 +1,33 @@
 # Änderungen
 
+## Version 18 – 29.11.2026
+
+Neu: Mails schon während der Sicherung sehen
+- Bisher blieben „Alle Mails“ und die Labels leer, bis die Sicherung fertig war – bei der ersten Sicherung eines großen Postfachs sehr lange. Jetzt erscheinen die ersten Mails kurz nach Beginn des Ladens, danach etwa alle 30 Sekunden weitere. Jede ist vorher geprüft (SHA-256 und Größe).
+- Hast du eine Mail gewählt oder die Liste gescrollt, rutscht sie dir nicht weg: Unten steht dann „Weitere Mails gesichert“ mit dem Knopf „Aktualisieren“.
+- Nach einem Abbruch sind die schon geladenen Mails ebenfalls zu sehen.
+- Löschen und Wiederherstellen sind wie bisher erst möglich, wenn die Sicherung fertig oder abgebrochen ist.
+
+Neu: Labels einklappen
+- Ein Klick auf „Labels“ bzw. „Postfächer“ klappt die Liste ein, für jedes Konto einzeln. Auch im Menü „Konto“ oder mit ⌥⌘L. „Alle Mails“ und „Extern gelöscht“ bleiben immer sichtbar.
+
+Neu: Hinweis bei der ersten Sicherung
+- Er empfiehlt, „Symbol in der Menüleiste zeigen“ und „Bei der Anmeldung öffnen“ einzuschalten, damit die Sicherung auch ohne Fenster und nach einem Neustart weitergeht. Eingeschaltet wird nichts von selbst, und der Hinweis lässt sich dauerhaft ausblenden.
+
+Behoben
+- Änderte sich die Verbindung, während die Sicherung wartete und gerade geprüft wurde, ging sie nicht von selbst weiter.
+- Beim Laden stand „Ordner 0 von 1“ statt „Ordner 1 von 1“.
+- Die Einrichtung nannte für iCloud nur @icloud.com-Adressen; @me.com und @mac.com gehen auch.
+
+Wichtig beim Update
+- Die Archive ändern sich nicht (Archivformat 9, Suchindex 5 wie in Version 17).
+- Geprüft gegen Test-Server, noch nicht gegen echte Gmail- oder iCloud-Konten.
+- Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/18)
+
 ## Version 17 – 29.11.2026
 
 Neu: Abgleich mit dem Server

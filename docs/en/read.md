@@ -22,6 +22,8 @@ Below that comes the subheading **“Mailboxes”** (with Gmail **“Labels”**
 
 The number of unread messages appears as a badge next to it.
 
+**Collapse (since version 18):** A click on “Labels” or “Mailboxes” collapses or expands the list, separately for each account. “All Mail” and “Deleted elsewhere” always stay visible. You can also use the menu **Account** → **“Collapse Labels”** or **“Collapse Mailboxes”** (⌥⌘L). The app remembers the state.
+
 ## Mailbox and message list
 
 The list is on the left, the chosen message on the right. The newest messages are at the top. Each row shows sender, subject and date, as well as:
@@ -34,6 +36,10 @@ The list is on the left, the chosen message on the right. The newest messages ar
 - an **envelope symbol with a shield** (since version 17): **“Deleted elsewhere”**, the message is no longer on the server, and Inbox Vault did not delete it.
 
 **“Read” and “Flagged” show the state of the last backup.** While you read, Inbox Vault changes nothing in the mailbox. So when you open a message in Inbox Vault, it is not marked as read in the mailbox.
+
+### During a backup (since version 18)
+
+New messages keep appearing. As long as you have chosen a message or scrolled the list, it stays still. Then **“More messages backed up”** appears at the bottom, and **“Refresh”** brings the new messages into the list. After the backup ends, the list refreshes by itself.
 
 ### Choose several messages (since version 12)
 

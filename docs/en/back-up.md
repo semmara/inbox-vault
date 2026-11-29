@@ -10,6 +10,10 @@ Inbox Vault copies the messages of an account to your Mac as standard .eml files
 
 The first backup is complete and can take a long time for large mailboxes. After that, Inbox Vault downloads only what is new.
 
+**Since version 18**, messages and labels appear while the backup is still running: the first ones shortly after the download starts, then more about every 30 seconds. Up to version 17, you could see them only after the backup had ended. Deleting and restoring are possible only once the backup is finished or stopped, as before.
+
+During the first backup, a note on the “Backup” page recommends turning on the [menu bar icon](#menu-bar-icon-since-version-16) and “Open at login”, so that the backup continues without a window and after a restart. Use the ✕ to hide it permanently.
+
 ## Back up automatically (since version 16)
 
 While Inbox Vault is running, the app backs up new messages on its own. Under **Settings** (⌘,) → **“Backup”** → **“Back up automatically:”**, choose **“Off”**, **“When the app starts”**, **“Hourly”** or **“Daily”** (default).

@@ -10,6 +10,10 @@ Inbox Vault kopiert die Mails eines Kontos als Standard-.eml-Dateien auf deinen 
 
 Die erste Sicherung ist vollständig und kann bei großen Postfächern lange dauern. Danach lädt Inbox Vault nur noch, was neu ist.
 
+**Ab Version 18** erscheinen die Mails und Labels schon während der Sicherung: die ersten kurz nach Beginn des Ladens, danach etwa alle 30 Sekunden weitere. Bis Version 17 waren sie erst nach dem Ende der Sicherung zu sehen. Löschen und Wiederherstellen sind wie bisher erst möglich, wenn die Sicherung fertig oder abgebrochen ist.
+
+Während der ersten Sicherung empfiehlt ein Hinweis auf der Seite „Sicherung“, das [Symbol in der Menüleiste](#symbol-in-der-menüleiste-ab-version-16) und „Bei der Anmeldung öffnen“ einzuschalten, damit die Sicherung auch ohne Fenster und nach einem Neustart weitergeht. Mit dem ✕ blendest du ihn dauerhaft aus.
+
 ## Automatisch sichern (ab Version 16)
 
 Solange Inbox Vault läuft, sichert die App neue Mails von selbst. Unter **Einstellungen** (⌘,) → **„Sicherung“** → **„Automatisch sichern:“** wählst du **„Aus“**, **„Beim Start der App“**, **„Stündlich“** oder **„Täglich“** (Standard).

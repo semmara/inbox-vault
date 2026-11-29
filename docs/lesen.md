@@ -22,6 +22,8 @@ Darunter folgt die Zwischenüberschrift **„Postfächer“** (bei Gmail **„La
 
 Die Zahl der ungelesenen Mails steht als Kennzeichen daneben.
 
+**Einklappen (ab Version 18):** Ein Klick auf „Labels“ bzw. „Postfächer“ klappt die Liste ein oder aus, für jedes Konto einzeln. „Alle Mails“ und „Extern gelöscht“ bleiben immer sichtbar. Das geht auch im Menü **Konto** → **„Labels einklappen“** bzw. **„Postfächer einklappen“** (⌥⌘L). Die App merkt sich den Stand.
+
 ## Postfach und Mailliste
 
 Links steht die Liste, rechts die gewählte Mail. Die neuesten Mails stehen oben. Jede Zeile zeigt Absender, Betreff und Datum sowie:
@@ -34,6 +36,10 @@ Links steht die Liste, rechts die gewählte Mail. Die neuesten Mails stehen oben
 - ein **Brief-Symbol mit Schild** (ab Version 17): **„Extern gelöscht“**, die Mail liegt nicht mehr auf dem Server, Inbox Vault hat sie nicht gelöscht.
 
 **„Gelesen“ und „Markiert“ zeigen den Stand der letzten Sicherung.** Beim Lesen ändert Inbox Vault am Postfach nichts. Wenn du eine Mail in Inbox Vault öffnest, wird sie also nicht im Postfach als gelesen markiert.
+
+### Während einer Sicherung (ab Version 18)
+
+Neue Mails erscheinen laufend. Solange du eine Mail gewählt oder die Liste gescrollt hast, bleibt sie ruhig stehen. Unten steht dann **„Weitere Mails gesichert“**, und **„Aktualisieren“** holt die neuen Mails in die Liste. Nach dem Ende der Sicherung aktualisiert sie sich von selbst.
 
 ### Mehrere Mails wählen (ab Version 12)
 
