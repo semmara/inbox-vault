@@ -22,7 +22,7 @@ Seite **„Wiederherstellen“** → Abschnitt **„Exportieren“** → **„Ga
 
 ## Einzelne Mail
 
-Du kannst eine Mail aus der Liste in den Finder ziehen oder im Menü „Aktionen“ **„Mail als .eml sichern …“** wählen.
+Du kannst eine Mail aus der Liste in den Finder ziehen oder sie wählen und im Menü „Aktionen“ unter „Auswahl exportieren“ **„Als .eml-Dateien …“** anklicken.
 
 ## Drucken und PDF
 

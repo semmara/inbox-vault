@@ -1,0 +1,73 @@
+# Frequently asked questions
+
+## My Gmail storage is full. How does Inbox Vault help?
+It first backs up and verifies all your messages on your Mac. Afterwards you delete large, old or unimportant messages from Gmail selectively (“Delete from Gmail …”); by default the storage is free right away. The messages stay readable on your Mac and can be put back at any time. Step by step: [Free up Gmail storage](free-up-gmail-storage.md).
+
+## Can a message get lost?
+Inbox Vault only deletes messages that are backed up and verified, and compares each one against the file and the server once more right before. Anything that doesn't match stays on the server. By default, the messages are first moved to the Trash and then exactly those messages are permanently deleted there; afterwards they are only in the archive on your Mac. If you prefer to use the Trash (recoverable for 30 days), change this under Settings → “Backup” → “Deleted messages”. The backed-up `.eml` files are never modified. Also back up your Mac with Time Machine, because deleted messages are then only in the archive. Details: [Free up storage](free-up-storage.md).
+
+## Are messages deleted automatically when they are older than X?
+No. The rule “Messages older than N years” (sidebar → “Free Up Storage”) never runs automatically, only when you click “Apply Rule …” and confirm the preview.
+
+## How do I find messages deleted from Gmail in the archive?
+In Inbox Vault they stay readable and searchable. In the list and in the message view, **“Only in the archive”** (archive symbol) appears on messages that have been permanently deleted from the server, and **“In the server's Trash”** (Trash symbol) on messages that are still in the Trash. In the analysis, the switch “Only messages on the server” shows what is still in Gmail. See [Read messages](read.md).
+
+## Which providers are supported?
+Gmail and iCloud, each via IMAP with an app password. Since version 12, also other providers with IMAP, e.g. GMX, WEB.DE, Telekom, mailbox.org and STRATO. See [Set up an account](set-up-an-account.md).
+
+## Can I back up GMX, WEB.DE or other providers?
+Yes, since version 12 via “Other Provider (IMAP)”. For GMX and WEB.DE, you turn on IMAP in the settings beforehand; for Telekom you need a separate “password for email programs”. See [Custom IMAP server](custom-imap-server.md).
+
+## How do I find my invoices?
+Since version 12 via the “Invoices” item in the sidebar. The app searches locally for keywords such as “Rechnung” or “Invoice” in subjects and attachment names. This is a heuristic; check the result yourself. See [Invoices](invoices.md).
+
+## Can I move from Gmail to iCloud?
+Yes, preferably with version 15 or later (in versions 12 and 14 this feature had a security flaw): Set up the iCloud account in the app and, when restoring from the Gmail archive, choose the iCloud account under “Destination:”. The messages go into subfolders of “Inbox Vault Wiederhergestellt” (German for “Inbox Vault Restored”); existing mailboxes stay untouched. See [Restore](restore.md).
+
+## Can I hand out messages as files or print them?
+Yes: as mbox, as .eml files or just the attachments ([Export](export.md)). You print single messages with ⌘P or save them as PDF ([Read messages](read.md)).
+
+## Why do I need an app password?
+Inbox Vault doesn't sign in through Google or Apple, but with a password that is valid only for this app. You can revoke it at any time. Guides: [Gmail](gmail-app-password.md), [iCloud](icloud-app-password.md).
+
+## Where are my messages stored?
+On your Mac under `~/Library/Application Support/Inbox Vault/Konten/<address>/` (in the Finder: **“Show in Finder”**). Time Machine backs up the folder. Only the search index is excluded; it is rebuilt when needed. See [Back up](back-up.md).
+
+## Can I read the messages without Inbox Vault?
+Yes. Every message is a normal .eml file. You can also export as mbox (e.g. for Apple Mail or Thunderbird): [Restore and export](restore.md). You open an encrypted archive by double-clicking it: [Encryption](encryption.md).
+
+## Does Inbox Vault delete messages?
+Only when you free up storage yourself (“Delete from Gmail …”), and only backed-up and verified messages, after a preview. By default (since version 14) they are permanently deleted on the server and are only in the archive; if you prefer, the app moves them to the Trash only. It never touches other messages in the Trash. See [Free up storage](free-up-storage.md).
+
+## Can I get deleted messages back?
+Yes, as long as the message is in the archive: With “Restore”, the app puts it back into the mailbox. See [Restore](restore.md).
+
+## Why do I have to choose “Open Anyway”?
+The app is not notarized by Apple. See [Open the app](open-the-app.md).
+
+## Why does macOS ask for the keychain after an update?
+The app is not signed with an Apple developer certificate. macOS therefore asks once per account after every update. Choose **“Always Allow”**.
+
+## How do I get updates?
+When a new version is available, a download symbol appears at the bottom of the sidebar. You can also choose **“Check for Updates …”** in the “Inbox Vault” menu. Download the new version under [Releases](https://github.com/semmara/inbox-vault/releases) and replace the app in the Applications folder. Nothing is installed automatically.
+
+## What happens to my archive when I update?
+If the archive format changes, the app asks on first launch. Before that, it makes a copy of the management data; the messages stay unchanged. Older versions reject a newer archive with an explanation. A Time Machine backup beforehand is a good idea. See [Changes](https://github.com/semmara/inbox-vault/blob/main/CHANGELOG.md) (German).
+
+## What happens if I delete or move messages in Gmail myself?
+They always stay in the archive. Since version 17, the app notices this: Deleted messages appear under “Deleted elsewhere”, and changed labels are brought up to date. If an unusually large number disappear, there is an alarm. Up to version 16, messages you deleted yourself still counted as “on the server”. See [Back up](back-up.md).
+
+## Does the app back up new messages by itself?
+Since version 16, yes, as long as it is running: daily by default, adjustable under Settings → “Backup”. If you like, it also runs without a window, with an icon in the menu bar. Up to version 15, it only backs up when you click “Back Up Now”. See [Back up](back-up.md).
+
+## Does the app back up over a hotspot or cellular?
+No, there the backup waits until a regular connection is available. With “Back Up Anyway” you can start it regardless. See [Back up](back-up.md).
+
+## Can I turn on encryption later?
+No. You can only choose it when you set up a new account. As an alternative, FileVault encrypts the whole Mac. See [Encryption](encryption.md).
+
+## I forgot the archive password.
+It can't be recovered. Without the password, the backed-up messages can't be read. Messages that are still with your provider can be backed up again: [Remove](remove-an-account.md) the locked account and set it up again. **Messages that are only in the archive are then lost** – so be sure to write the password down somewhere safe.
+
+## Does the app send data?
+No. There is no telemetry. The app only connects to your provider's mail server and checks GitHub for new versions (can be turned off). See [Privacy](privacy.md).

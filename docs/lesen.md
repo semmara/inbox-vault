@@ -9,12 +9,13 @@ Für jedes Konto gibt es einen Abschnitt mit der Kontoadresse als Überschrift. 
 - **„Sicherung“**: die [Sicherungsansicht](sichern.md),
 - **„Analyse“**: zeigt, wo der Speicher steckt ([Anleitung](analyse.md)),
 - **„Rechnungen“**: findet Rechnungen und Belege ([Anleitung](rechnungen.md)),
-- **„Speicher freigeben“** (bis Version 13 „Aufräumen“): Mails aus dem Postfach löschen, damit beim Anbieter Speicher frei wird ([Anleitung](aufraeumen.md)),
+- **„Speicher freigeben“** (bis Version 12 „Aufräumen“): Mails aus dem Postfach löschen, damit beim Anbieter Speicher frei wird ([Anleitung](aufraeumen.md)),
 - **„Wiederherstellen“**: Mails zurück ins Postfach legen oder exportieren ([Anleitung](wiederherstellen.md)).
 
 Darunter folgt die Zwischenüberschrift **„Postfächer“** (bei Gmail **„Labels“**) mit:
 
 - **„Alle Mails“**: alle gesicherten Mails des Kontos,
+- **„Extern gelöscht“** (ab Version 17, nur wenn es solche Mails gibt): Mails, die nicht mehr auf dem Server liegen und nicht von Inbox Vault gelöscht wurden,
 - den **Ordnern** bzw. bei Gmail den **Labels**. Die Systemlabels von Gmail heißen „Posteingang“, „Markiert“, „Wichtig“, „Gesendet“ und „Entwürfe“.
 
 (Bis Version 11 standen „Sicherung“ und „Alle Mails“ oben, die Funktionen „Analyse“, „Aufräumen“ (heute „Speicher freigeben“) und „Wiederherstellen“ unter den Postfächern.)
@@ -29,7 +30,8 @@ Links steht die Liste, rechts die gewählte Mail. Die neuesten Mails stehen oben
 - ein **Fähnchen**: markiert,
 - eine **Büroklammer**: die Mail hat Anhänge,
 - ein **Archiv-Symbol** (ab Version 14): **„Nur noch im Archiv“**, die Mail wurde endgültig vom Server gelöscht. Hier bleibt sie les- und durchsuchbar.
-- ein **Papierkorb-Symbol**: **„Im Papierkorb des Servers“**, die Mail liegt beim Anbieter noch im Papierkorb (Version 7 bis 13 kennzeichnete es alle gelöschten Mails).
+- ein **Papierkorb-Symbol**: **„Im Papierkorb des Servers“**, die Mail liegt beim Anbieter noch im Papierkorb (Version 7 bis 12 kennzeichnete es alle gelöschten Mails).
+- ein **Brief-Symbol mit Schild** (ab Version 17): **„Extern gelöscht“**, die Mail liegt nicht mehr auf dem Server, Inbox Vault hat sie nicht gelöscht.
 
 **„Gelesen“ und „Markiert“ zeigen den Stand der letzten Sicherung.** Beim Lesen ändert Inbox Vault am Postfach nichts. Wenn du eine Mail in Inbox Vault öffnest, wird sie also nicht im Postfach als gelesen markiert.
 

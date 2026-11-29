@@ -1,0 +1,44 @@
+# Privacy
+
+In short: Your messages stay on your Mac. There is no telemetry and no server run by the developer.
+
+## Where is your data stored?
+
+- **Archives:** Each account has its own, independent archive under `~/Library/Application Support/Inbox Vault/Konten/<address>/`. Every message is stored as a standard .eml file. Messages are only stored locally.
+- **Search index (since version 4):** The archive contains the folder `index/` with data derived from your messages (e.g. sender, subject, text, verification results). It stays on your Mac, is not transmitted anywhere and is excluded from Time Machine. It can be rebuilt at any time.
+- **Reading messages (since version 5):** HTML messages are displayed shielded: without JavaScript and without content from the internet. External images, fonts and tracking pixels are never loaded, and nothing is stored. Preview files of attachments are only kept temporarily in your Mac's temporary folder and are removed when you quit the app. Details: [Read and search messages](read.md).
+- **Deletion log (since version 7):** When you free up storage, Inbox Vault records every run in the archive (file `log/cleanup.jsonl`). The log stays on your Mac. Details: [Free up storage](free-up-storage.md).
+- **Restore log (since version 9):** Every restore run is recorded in the archive and stays on your Mac. Details: [Restore and export](restore.md).
+- **Exported files (since version 9):** mbox and .eml files that you export are stored where you save them. They are readable only by your own user. What you do with them afterwards (e.g. share them or put them in the cloud) is up to you.
+- **Printing and PDF (since version 12):** When printing or saving as PDF, the app loads nothing from the network. Only what is in the message itself is printed. The PDF file is stored where you save it.
+- **Invoices (since version 12):** The search for invoices runs only locally in the archive. The files saved with “Save Documents …” are stored where you save them. Details: [Invoices](invoices.md).
+- **Encryption (since version 11):** Optionally per account (selectable during setup), the archive is kept in an encrypted macOS disk image (AES-256). The archive password is stored in the macOS keychain only if you let it remember it there; otherwise it is only with you. Spotlight doesn't index the opened archive. Time Machine backs up the image encrypted. Details: [Encrypt the archive](encryption.md).
+- **Backup times (since version 16):** The app remembers in its settings on this Mac when an account was last backed up and whether that succeeded.
+- **Passwords:** The app password (Gmail) or app-specific password (iCloud) is stored in the macOS keychain, not in the archive. Since version 9, the app reads it only once per account per app launch and keeps it in memory until you quit.
+
+## What is transmitted?
+
+- **Provider's mail server:** The app connects via IMAP only to `imap.gmail.com` (Gmail) or `imap.mail.me.com` (iCloud). With a [custom IMAP server](custom-imap-server.md) (since version 12), it connects only to the server you entered. The connection is always encrypted with TLS; there are no unencrypted connections and no STARTTLS. If you restore to another account, the app connects to that account's server and signs in with its credentials.
+- **Read-only, except when deleting and restoring:** For the backup, the app connects read-only and changes nothing in the mailbox. Only when you [free up storage](free-up-storage.md) (since version 7) does it open a separate connection that can only move the messages you selected to the provider's Trash. Since version 14, by default (“Delete permanently right away (storage freed immediately)”), this connection can also permanently delete exactly those messages in the Trash, but only backed-up messages that were verified right before; it never touches other messages in the Trash. Up to version 12, the app could not permanently delete anything. Since version 9, [restoring](restore.md) likewise uses a separate connection that can only add messages and give labels to added messages. [Exporting](export.md) needs no connection.
+- **Update check:** Inbox Vault asks the public list of versions on GitHub at most once a day (only published versions of the app). If a newer one is available, a download symbol appears at the bottom of the sidebar next to the version number; a click opens the download page. Via the “Inbox Vault” menu → “Check for Updates …” you check immediately. Nothing is installed automatically. Only the request itself is transmitted: GitHub sees your IP address and the app's version number, no cookies, no identifier, no data from the app. You can turn it off under Settings → “General” → “Automatically check for new versions”.
+- **Costly connections and regular verification (since version 10):** The app detects through macOS itself, without an additional connection, that your Mac is connected via a hotspot or cellular. The regular verification of the archives also runs only locally. Neither transmits anything.
+- Nothing else. No telemetry, no usage statistics, no server run by the developer.
+
+## This website
+
+The website sets no cookies and embeds no third-party content. For the language choice, a small script reads your browser's language list and remembers only in your browser which language you chose at the top (local storage) and that a page was already open in this tab. None of this is transmitted. The website is hosted by GitHub; GitHub may process technical data such as your IP address when you load it ([GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)).
+
+## Sharing
+
+Your data is not shared with the developer or with third parties.
+
+## Deleting data
+
+1. Quit Inbox Vault.
+2. Removed accounts are in the folder “Entfernte Konten” (removed accounts) and are not deleted automatically. Delete the folder `~/Library/Application Support/Inbox Vault/` (in the Finder: “Go” menu → “Go to Folder…” and enter the path). This irrevocably deletes the backed-up messages unless you have a copy of your own.
+3. Open **Keychain Access** and delete the Inbox Vault items.
+4. If needed, revoke the app password at [Google](https://myaccount.google.com/apppasswords) or [Apple](https://account.apple.com).
+
+## Questions
+
+You can ask questions about privacy as an issue in this repository. Please don't include personal data.

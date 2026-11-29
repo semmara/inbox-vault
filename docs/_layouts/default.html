@@ -1,5 +1,5 @@
-<!doctype html>
-<html lang="{{ page.lang | default: site.lang }}">
+{% assign en = page.lang == "en" %}{% assign german = nil %}{% assign english = nil %}{% for pair in site.data.translations %}{% if pair.de == page.url or pair.en == page.url %}{% assign german = pair.de %}{% assign english = pair.en %}{% endif %}{% endfor %}<!doctype html>
+<html lang="{{ page.lang | default: site.lang }}"{% if page.url == "/" %} data-english-home="{{ '/en/' | relative_url }}"{% endif %}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,9 +8,12 @@
   <title>{% if page.title and page.title != site.title %}{{ page.title }} – {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <script src="{{ '/assets/language.js' | relative_url }}"></script>
+  {% if german %}<link rel="alternate" hreflang="de" href="{{ german | absolute_url }}">
+  <link rel="alternate" hreflang="en" href="{{ english | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ english | absolute_url }}">{% endif %}
   <link rel="icon" type="image/png" href="{{ '/bilder/favicon.png' | relative_url }}">
 </head>
-{% assign en = page.lang == "en" %}
 <body>
   <header class="site-header">
     <nav class="wrap">
@@ -18,15 +21,16 @@
       <ul>
         {% if en %}
         <li><a href="{{ '/en/' | relative_url }}#features">Features</a></li>
-        <li><a href="{{ '/' | relative_url }}#anleitungen">Guides (German)</a></li>
-        <li><a href="{{ site.repository }}/blob/main/CHANGELOG.md">Changes</a></li>
-        <li><a href="{{ '/' | relative_url }}" lang="de">Deutsch</a></li>
+        <li><a href="{{ '/en/' | relative_url }}#guides">Guides</a></li>
+        <li><a href="{{ '/en/faq.html' | relative_url }}">FAQ</a></li>
+        <li><a href="{{ '/en/privacy.html' | relative_url }}">Privacy</a></li>
+        <li><a href="{{ german | default: '/' | relative_url }}" lang="de" hreflang="de" data-language="de">Deutsch</a></li>
         {% else %}
         <li><a href="{{ '/' | relative_url }}#funktionen">Funktionen</a></li>
         <li><a href="{{ '/' | relative_url }}#anleitungen">Anleitungen</a></li>
         <li><a href="{{ '/faq.html' | relative_url }}">FAQ</a></li>
         <li><a href="{{ '/datenschutz.html' | relative_url }}">Datenschutz</a></li>
-        <li><a href="{{ '/en/' | relative_url }}" lang="en">English</a></li>
+        <li><a href="{{ english | default: '/en/' | relative_url }}" lang="en" hreflang="en" data-language="en">English</a></li>
         {% endif %}
         <li><a class="button small" href="{{ site.download }}">{% if en %}Download{% else %}Laden{% endif %}</a></li>
       </ul>
@@ -39,8 +43,8 @@
     <div class="wrap">
       <p>© Rainer Semma · {% if en %}All rights reserved{% else %}Alle Rechte vorbehalten{% endif %} ·
         <a href="{{ site.repository }}">GitHub</a> ·
-        <a href="{{ site.repository }}/blob/main/CHANGELOG.md">{% if en %}Changes{% else %}Änderungen{% endif %}</a> ·
-        <a href="{{ '/datenschutz.html' | relative_url }}">{% if en %}Privacy (German){% else %}Datenschutz{% endif %}</a></p>
+        <a href="{{ site.repository }}/blob/main/CHANGELOG.md">{% if en %}Changes (German){% else %}Änderungen{% endif %}</a> ·
+        {% if en %}<a href="{{ '/en/privacy.html' | relative_url }}">Privacy</a>{% else %}<a href="{{ '/datenschutz.html' | relative_url }}">Datenschutz</a>{% endif %}</p>
       <p class="muted">{% if en %}No cookies, no tracking, no external fonts on this site.{% else %}Diese Seite nutzt keine Cookies, keine Tracker und keine externen Schriften.{% endif %}</p>
     </div>
   </footer>

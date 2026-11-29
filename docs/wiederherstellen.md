@@ -10,9 +10,9 @@ Wiederherstellen **fügt nur hinzu**: Auf dem Server wird nichts gelöscht, vers
 
 ### Mails auswählen
 
-Du hast zwei Wege:
+Du hast drei Wege:
 
-- **Mails, die nur noch im Archiv liegen:** In der Seitenleiste gibt es je Konto den Eintrag **„Wiederherstellen“**. Dort steht der Abschnitt **„Wiederherstellen“** mit **„Alle Mails, die nur noch im Archiv liegen“** (bis Version 13 „Alle aufgeräumten Mails“), das sind alle Mails, die Inbox Vault vom Server gelöscht oder in den Papierkorb gelegt hat (siehe [Speicher freigeben](aufraeumen.md)). Klicke auf **„Wiederherstellen …“**.
+- **Mails, die nur noch im Archiv liegen:** In der Seitenleiste gibt es je Konto den Eintrag **„Wiederherstellen“**. Dort steht der Abschnitt **„Wiederherstellen“** mit **„Alle Mails, die nur noch im Archiv liegen“** (bis Version 12 „Alle aufgeräumten Mails“), das sind alle Mails, die Inbox Vault vom Server gelöscht oder in den Papierkorb gelegt hat (siehe [Speicher freigeben](aufraeumen.md)), und ab Version 17 auch die extern gelöschten. Klicke auf **„Wiederherstellen …“**.
 - **Extern gelöschte Mails (ab Version 17):** Wähle in der Seitenleiste **„Extern gelöscht“** und dann im Menü **„Aktionen“** **„Alle in dieser Liste wiederherstellen …“**. Siehe [Sichern](sichern.md).
 - **Einzelne Mails, Konversationen oder ganze Postfächer:** Wähle in einer Mailliste das Menü **„Aktionen“** und dann **„Auswahl wiederherstellen …“** oder **„Alle in dieser Liste wiederherstellen …“**. Ab Version 12 kannst du in der Liste mehrere Mails mit ⌘-Klick oder ⇧-Klick wählen. Wiederherstellen wirkt dann auf alle gewählten Mails; gewählte Konversationen zählen immer mit allen Mails.
 
@@ -24,7 +24,7 @@ Bevor etwas passiert, zeigt Inbox Vault eine Vorschau:
 - das Ziel,
 - was **ausgenommen** wird, jeweils mit Grund.
 
-Mit dem Schalter **„Nur Mails, die nur noch im Archiv liegen“** beschränkst du die Auswahl auf Mails, die Inbox Vault vom Server gelöscht hat.
+Mit dem Schalter **„Nur Mails, die nur noch im Archiv liegen“** beschränkst du die Auswahl auf Mails, die nicht mehr auf dem Server liegen.
 
 Mit **„… wiederherstellen“** (Return) startest du, mit **„Abbrechen“** (Esc) schließt du die Vorschau, ohne dass etwas passiert. Auch während des Laufs kannst du abbrechen.
 
@@ -40,7 +40,7 @@ Du kannst Mails auch in ein anderes Konto legen, zum Beispiel ein Gmail-Archiv n
 
 Bei einem anderen Ziel gilt:
 
-- Die Mails landen nur unter **„Inbox Vault Wiederhergestellt/<Quelladresse>/<Ordner>“**, je Ordner ein Unterordner. Bei Gmail-Quellen heißt der Unterordner wie das erste eigene Label. Weitere Labels gehen am Ziel nicht mit. Ohne eigenes Label heißt er „Posteingang“, „Gesendet“, „Entwürfe“ bzw. „Alle Nachrichten“.
+- Die Mails landen nur unter **„Inbox Vault Wiederhergestellt/&lt;Quelladresse&gt;/&lt;Ordner&gt;“**, je Ordner ein Unterordner. Bei Gmail-Quellen heißt der Unterordner wie das erste eigene Label. Weitere Labels gehen am Ziel nicht mit. Ohne eigenes Label heißt er „Posteingang“, „Gesendet“, „Entwürfe“ bzw. „Alle Nachrichten“.
 - Zu lange Namen werden ab Version 15 gekürzt: der Anfang und eine kurze Prüfsumme, zum Beispiel „Alle N-4d569c“.
 - Ab Version 15: Vorhandene Postfächer des Zielkontos bleiben unberührt. Es wird nur hinzugefügt. Zu Version 12 und 14 siehe den Sicherheitshinweis oben.
 - Doppelte werden übersprungen (Message-ID). Mails ohne Message-ID führt das Protokoll auf.
@@ -94,7 +94,7 @@ Das Format **mbox** (Variante „mboxrd“) können zum Beispiel Apple Mail und 
 
 ### Einzelne Mail als .eml
 
-Menü **„Aktionen“** → **„Mail als .eml sichern …“**. Oder ziehe die Mail aus der Liste in den Finder.
+Wähle die Mail, dann Menü **„Aktionen“** → Abschnitt **„Auswahl exportieren“** → **„Als .eml-Dateien …“**. Oder ziehe die Mail aus der Liste in den Finder.
 
 ### Hinweise zum Export
 

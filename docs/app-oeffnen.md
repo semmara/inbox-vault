@@ -19,5 +19,5 @@ Hinweise:
 
 ## Quellen
 
-- Apple-Support: [Eine Mac-App öffnen, die nicht notarisiert ist / von einem nicht verifizierten Entwickler stammt](https://support.apple.com/de-de/102445)
-- Apple-Support: [Apps auf dem Mac sicher öffnen](https://support.apple.com/de-de/guide/mac-help/mh40616/mac)
+- Apple-Support: [Apps auf dem Mac sicher öffnen](https://support.apple.com/de-de/102445)
+- Apple-Support: [Eine Mac-App von einem unbekannten Entwickler öffnen](https://support.apple.com/de-de/guide/mac-help/mh40616/mac)

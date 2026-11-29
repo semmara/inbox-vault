@@ -15,7 +15,7 @@ Die **2-Schritt-Bestätigung** muss für dein Google-Konto eingeschaltet sein. O
 
 ## Gut zu wissen
 
-- Pro App oder Gerät empfiehlt Google ein eigenes App-Passwort.
+- Laut Google gibst du ein App-Passwort in der Regel nur einmal je App oder Gerät ein.
 - Wenn du dein Google-Passwort änderst, werden bestehende App-Passwörter entfernt. Erstelle dann ein neues.
 - Zum Widerrufen öffnest du die Seite „App-Passwörter“ und wählst beim betreffenden Eintrag **„Entfernen“**.
 

@@ -52,7 +52,7 @@ Die App ist nicht mit einem Apple-Entwicklerzertifikat signiert. macOS fragt des
 Ist eine neue Version da, erscheint unten in der Seitenleiste ein Download-Symbol. Du kannst auch im Menü „Inbox Vault“ **„Nach Updates suchen …“** wählen. Lade die neue Version unter [Releases](https://github.com/semmara/inbox-vault/releases) herunter und ersetze die App im Ordner Programme. Es wird nichts automatisch installiert.
 
 ## Was passiert bei einem Update mit meinem Archiv?
-Wenn sich das Archivformat ändert, fragt die App beim ersten Start nach. Vorher legt sie eine Kopie der Verwaltungsdaten an; die Mails bleiben unverändert. Ältere Versionen lehnen ein neueres Archiv mit Begründung ab. Eine Time-Machine-Sicherung vorher ist sinnvoll. Siehe [Änderungen](../CHANGELOG.md).
+Wenn sich das Archivformat ändert, fragt die App beim ersten Start nach. Vorher legt sie eine Kopie der Verwaltungsdaten an; die Mails bleiben unverändert. Ältere Versionen lehnen ein neueres Archiv mit Begründung ab. Eine Time-Machine-Sicherung vorher ist sinnvoll. Siehe [Änderungen](https://github.com/semmara/inbox-vault/blob/main/CHANGELOG.md).
 
 ## Was passiert, wenn ich selbst in Gmail Mails lösche oder verschiebe?
 Im Archiv bleiben sie immer erhalten. Ab Version 17 bemerkt die App das: Gelöschte Mails erscheinen unter „Extern gelöscht“, geänderte Labels werden nachgezogen. Verschwinden auffällig viele, gibt es einen Alarm. Bis Version 16 galten selbst gelöschte Mails weiter als „auf dem Server“. Siehe [Sichern](sichern.md).

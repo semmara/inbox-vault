@@ -11,7 +11,7 @@ Für deinen Apple Account muss die **Zwei-Faktor-Authentifizierung** aktiviert s
 1. Melde dich auf <https://account.apple.com> mit deinem Apple Account an.
 2. Wähle im Bereich **„Anmelden und Sicherheit“** den Eintrag **„App-spezifische Passwörter“**.
 3. Wähle **„App-spezifisches Passwort erstellen“** und folge den Anweisungen auf dem Bildschirm. Vergib einen Namen, den du wiedererkennst, z. B. „Inbox Vault“.
-4. Kopiere das erzeugte Passwort und gib es in Inbox Vault ein, wenn du ein iCloud-Konto hinzufügst. Die Schritte in der App stehen unter [Konto einrichten](konto-einrichten.md). iCloud Mail braucht eine `@icloud.com`-Adresse.
+4. Kopiere das erzeugte Passwort und gib es in Inbox Vault ein, wenn du ein iCloud-Konto hinzufügst. Die Schritte in der App stehen unter [Konto einrichten](konto-einrichten.md). Du brauchst eine iCloud-Mail-Adresse (`@icloud.com`, ältere auch `@me.com` oder `@mac.com`).
 
 ## Gut zu wissen
 

@@ -6,7 +6,7 @@ Alles passiert lokal auf deinem Mac. Die Analyse selbst verändert nichts, weder
 
 ## Analyse öffnen
 
-In der Seitenleiste gibt es für jedes Konto den Eintrag **„Analyse“**, unter „Sicherung“ und „Alle Mails“.
+In der Seitenleiste gibt es für jedes Konto den Eintrag **„Analyse“**, direkt unter „Sicherung“.
 
 **Die Größe ist die Größe der gesicherten Mails** auf deinem Mac.
 
@@ -18,7 +18,7 @@ Oben steht eine Übersicht über das Konto:
 - **Größe**: Gesamtgröße,
 - **Zeitraum**: von der ältesten bis zur neuesten Mail,
 - **Geprüft**: „X von Y“, also wie viele Mails bereits per Prüfsumme geprüft sind (siehe [Gesicherte Mails prüfen](pruefen.md)),
-- **Nur im Archiv** (bis Version 13 „Aufgeräumt“): Anzahl und Größe der Mails, die du bereits vom Server gelöscht hast und die nur noch im Archiv liegen (siehe [Speicher freigeben](aufraeumen.md)).
+- **Nur im Archiv** (bis Version 12 „Aufgeräumt“): Anzahl und Größe der Mails, die du bereits vom Server gelöscht hast und die nur noch im Archiv liegen (siehe [Speicher freigeben](aufraeumen.md)).
 
 Der Schalter **„Nur Mails auf dem Server“** ist standardmäßig an. Dann zählt die Analyse nur, was noch beim Anbieter liegt. Schaltest du ihn aus, zählen auch Mails mit, die nur noch im Archiv liegen.
 
@@ -45,7 +45,7 @@ Wähle eine Zeile und öffne die passenden Mails mit **„Mails anzeigen“**: p
 
 Zurück kommst du mit **„Zurück zur Analyse“** in der Symbolleiste oder mit **⌘[**.
 
-Bei **„Große Mails“** und **„Anhänge“** öffnet ein Doppelklick die Mail in einem eigenen Fenster. Mit **„Alle Mails ab <Größe>“** siehst du alle Mails ab dieser Größe.
+Bei **„Große Mails“** und **„Anhänge“** öffnet ein Doppelklick die Mail in einem eigenen Fenster. Mit **„Alle Mails ab &lt;Größe&gt;“** siehst du alle Mails ab dieser Größe.
 
 ## Aus Gmail löschen
 

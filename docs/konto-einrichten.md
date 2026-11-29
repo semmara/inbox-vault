@@ -24,7 +24,7 @@ Danach erscheint das Konto in der Seitenleiste. Wie du die erste Sicherung start
 
 Das Passwort wird nur im macOS-Schlüsselbund dieses Macs gespeichert, nicht im Archiv und nicht in Dateien.
 
-Inbox Vault ist nicht von Apple notarisiert (ad-hoc signiert). Deshalb kann macOS nach einem Update der App einmal fragen, ob Inbox Vault auf den Schlüsselbund-Eintrag zugreifen darf. Wähle dann **„Immer erlauben“**.
+Inbox Vault ist mit einem eigenen Zertifikat signiert, aber nicht mit einem Apple-Entwicklerzertifikat. Deshalb fragt macOS nach einem Update der App einmal je Konto, ob Inbox Vault auf den Schlüsselbund-Eintrag zugreifen darf. Wähle dann **„Immer erlauben“**.
 
 ## Gmail: Besonderheiten
 
@@ -37,13 +37,13 @@ Inbox Vault ist nicht von Apple notarisiert (ad-hoc signiert). Deshalb kann macO
 ## iCloud: Besonderheiten
 
 - Die Zwei-Faktor-Authentifizierung muss für deinen Apple Account eingeschaltet sein. Quelle: [Apple: App-spezifische Passwörter verwenden](https://support.apple.com/de-de/102654)
-- iCloud Mail braucht eine `@icloud.com`-Adresse. Quelle: [Apple: iCloud Mail einrichten](https://support.apple.com/de-de/guide/icloud/mmdd8d1c5c/icloud)
+- Du brauchst eine iCloud-Mail-Adresse (`@icloud.com`, ältere auch `@me.com` oder `@mac.com`). Quelle: [Apple: iCloud Mail einrichten](https://support.apple.com/de-de/guide/icloud/mmdd8d1c5c/icloud)
 - Gesichert werden alle Ordner außer Papierkorb und Spam.
 
 ## Anderer Anbieter (IMAP)
 
 Ab Version 12 kannst du auch Konten bei anderen Anbietern sichern, sofern sie IMAP anbieten. Es gibt Vorlagen für GMX, mailbox.org, STRATO, Telekom und WEB.DE. Bei manchen musst du IMAP vorher einschalten oder ein eigenes Passwort für E-Mail-Programme anlegen. Verbunden wird nur verschlüsselt (SSL/TLS, meist Port 993). Alle Einzelheiten: [Eigener IMAP-Server](eigener-imap-server.md).
 
-## Nach dem Update auf Version 12
+## Nach einem Update
 
-Beim ersten Start fragt die App, ob die Archive aktualisiert werden (Archivformat 7). Nur die Formatnummer ändert sich. Danach können Version 11 und älter sie nicht mehr öffnen. macOS fragt einmal je Konto nach dem Schlüsselbund-Zugriff: **„Immer erlauben“**.
+Hat sich das Archivformat geändert, fragt die App beim ersten Start, ob die Archive aktualisiert werden (zuletzt mit Version 17, Archivformat 9). Ältere Versionen können sie danach nicht mehr öffnen. macOS fragt einmal je Konto nach dem Schlüsselbund-Zugriff: **„Immer erlauben“**.

@@ -1,6 +1,6 @@
 # Gesicherte Mails prüfen
 
-Ab Version 4 prüft Inbox Vault, ob jede gesicherte Mail noch unverändert und vollständig auf deinem Mac liegt. Nur geprüfte Mails gelten als gesichert. Diese Prüfung ist die Grundlage für das [Speicher freigeben](aufraeumen.md) (ab Version 7, bis Version 13 „Aufräumen“): Es kommt nur in Frage, was gesichert **und** geprüft ist.
+Ab Version 4 prüft Inbox Vault, ob jede gesicherte Mail noch unverändert und vollständig auf deinem Mac liegt. Nur geprüfte Mails gelten als gesichert. Diese Prüfung ist die Grundlage für das [Speicher freigeben](aufraeumen.md) (ab Version 7, bis Version 12 „Aufräumen“): Es kommt nur in Frage, was gesichert **und** geprüft ist.
 
 ## Was wird geprüft?
 
@@ -30,7 +30,7 @@ Abschalten: **Einstellungen** (⌘,) → Reiter **„Sicherung“** → **„Arc
 ## Was bedeuten die Anzeigen?
 
 - **„Geprüft: X von Y Mails“**: So viele der gesicherten Mails sind schon geprüft.
-- **„Ganzes Archiv geprüft: <Datum>“**: Zu diesem Zeitpunkt wurde das ganze Archiv vollständig geprüft.
+- **„Ganzes Archiv geprüft: &lt;Datum&gt;“**: Zu diesem Zeitpunkt wurde das ganze Archiv vollständig geprüft.
 
 ## Abbrechen und fortsetzen
 

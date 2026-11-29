@@ -1,6 +1,6 @@
 # Speicher freigeben (Mails aus Gmail löschen)
 
-Ab Version 14 heißt die Funktion **„Speicher freigeben“** (bis Version 13 „Aufräumen“, die Datei heißt aus Kompatibilitätsgründen weiter `aufraeumen.md`). Inbox Vault löscht damit ausgewählte Mails auf dem Server, damit beim Anbieter Speicher frei wird. Vorher müssen die Mails [gesichert](sichern.md) und [geprüft](pruefen.md) sein. Das Archiv auf deinem Mac bleibt dabei vollständig.
+Ab Version 14 heißt die Funktion **„Speicher freigeben“** (bis Version 12 „Aufräumen“). Inbox Vault löscht damit ausgewählte Mails auf dem Server, damit beim Anbieter Speicher frei wird. Vorher müssen die Mails [gesichert](sichern.md) und [geprüft](pruefen.md) sein. Das Archiv auf deinem Mac bleibt dabei vollständig.
 
 Du willst vor allem Gmail-Speicher freigeben? Die Anleitung [Gmail-Speicher freigeben](gmail-speicher-freigeben.md) führt dich vom Sichern bis zum fertigen Ergebnis.
 
@@ -8,7 +8,7 @@ Du willst vor allem Gmail-Speicher freigeben? Die Anleitung [Gmail-Speicher frei
 
 ## Vor dem ersten Löschen: Archiv aktualisieren
 
-Beim ersten Start einer neuen Version fragt die App, ob das Archiv aktualisiert werden soll, wenn sich das Archivformat geändert hat. Vorher legt sie eine Kopie der Verwaltungsdaten an. Deine Mails bleiben unverändert. Mit Version 14 gilt Archivformat 8: Der Suchindex wird einmal neu aufgebaut (bei großen Archiven kann das etwas dauern), und Version 12 und älter können diese Archive danach nicht mehr öffnen. Die alte App sagt das mit Begründung. Eine Time-Machine-Sicherung vorher ist sinnvoll.
+Beim ersten Start einer neuen Version fragt die App, ob das Archiv aktualisiert werden soll, wenn sich das Archivformat geändert hat. Vorher legt sie eine Kopie der Verwaltungsdaten an. Deine Mails bleiben unverändert. Mit Version 14 gilt Archivformat 8: Der Suchindex wird einmal neu aufgebaut (bei großen Archiven kann das etwas dauern), und Version 12 und älter können diese Archive danach nicht mehr öffnen. Mit Version 17 gilt Archivformat 9; Version 16 und älter können diese Archive danach nicht mehr öffnen. Die alte App sagt das mit Begründung. Eine Time-Machine-Sicherung vorher ist sinnvoll.
 
 ## Einstellung „Gelöschte Mails“
 
@@ -55,11 +55,11 @@ Mit Stern markierte Mails werden standardmäßig ausgenommen. Mit dem Schalter *
 - Mails gehen **immer zuerst in den Papierkorb des Anbieters**. Im Standard löscht Inbox Vault danach genau diese Mails dort endgültig, aber nur, wenn der Server die Kennung der verschobenen Mail meldet und die Gegenprobe im Papierkorb passt. Sonst bleibt die Mail im Papierkorb; das Ergebnis sagt, wie viele.
 - Andere Mails im Papierkorb fasst Inbox Vault nie an. Das wurde live gegen ein Gmail-Testkonto geprüft: Nur die eigenen Mails verschwanden aus dem Papierkorb, vorher dort liegende blieben.
 - Bei Gmail verschwindet eine Mail damit aus allen Labels.
+- Ist ein [Alarm bei auffälligem Schwund](sichern.md) offen (ab Version 17), ist Löschen gesperrt, bis du geantwortet hast.
+- Unmittelbar vor dem Löschen sichert die App die aktuellen Labels und Markierungen (ab Version 17). Klappt das nicht, bleibt die Mail auf dem Server.
 - Für die Sicherung verbindet sich Inbox Vault weiterhin nur lesend. Nur beim Löschen öffnet die App eine eigene Verbindung, die ausschließlich die ausgewählten Mails verschieben und genau diese Mails im Papierkorb löschen kann.
 
 ## Während des Löschens abbrechen
-
-Ist ein [Alarm bei auffälligem Schwund](sichern.md) offen (ab Version 17), ist Löschen gesperrt, bis du geantwortet hast. Unmittelbar vor dem Löschen sichert die App außerdem die aktuellen Labels und Markierungen; klappt das nicht, bleibt die Mail auf dem Server.
 
 Mit **„Abbrechen“** wird der Block, der gerade läuft, noch fertig. Der Rest bleibt unberührt auf dem Server.
 

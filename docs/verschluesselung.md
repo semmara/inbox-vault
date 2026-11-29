@@ -43,7 +43,7 @@ Solange das Archiv gesperrt ist, kann Inbox Vault das Konto weder sichern noch a
 2. Doppelklicke im Finder im Ordner des Kontos auf `Archiv.sparsebundle` (Ordner öffnen: Konto wählen, **„Im Finder zeigen“**, ⇧⌘R).
 3. Gib das Passwort ein.
 
-Es erscheint ein Volume „Inbox Vault – <Adresse>“ mit dem Archiv. Die Mails liegen als .eml-Dateien im Ordner `messages/`. Wirf das Volume danach wieder aus.
+Es erscheint ein Volume „Inbox Vault – &lt;Adresse&gt;“ mit dem Archiv. Die Mails liegen als .eml-Dateien im Ordner `messages/`. Wirf das Volume danach wieder aus.
 
 ## Time Machine
 
