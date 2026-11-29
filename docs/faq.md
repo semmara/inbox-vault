@@ -22,7 +22,7 @@ Ja, ab Version 12 über „Anderer Anbieter (IMAP)“. Bei GMX und WEB.DE schalt
 Ab Version 12 über den Eintrag „Rechnungen“ in der Seitenleiste. Die App sucht lokal nach Stichwörtern wie „Rechnung“ oder „Invoice“ in Betreff und Anhangsnamen. Das ist eine Heuristik, prüfe das Ergebnis selbst. Siehe [Rechnungen](rechnungen.md).
 
 ## Kann ich von Gmail nach iCloud umziehen?
-Ja, ab Version 12: Richte das iCloud-Konto in der App ein und wähle beim Wiederherstellen aus dem Gmail-Archiv unter „Ziel:“ das iCloud-Konto. Die Mails kommen in Unterordner von „Inbox Vault Wiederhergestellt“; vorhandene Postfächer bleiben unberührt. Siehe [Wiederherstellen](wiederherstellen.md).
+Ja, am besten mit Version 15 oder neuer (in Version 12 und 14 hatte diese Funktion eine Sicherheitslücke): Richte das iCloud-Konto in der App ein und wähle beim Wiederherstellen aus dem Gmail-Archiv unter „Ziel:“ das iCloud-Konto. Die Mails kommen in Unterordner von „Inbox Vault Wiederhergestellt“; vorhandene Postfächer bleiben unberührt. Siehe [Wiederherstellen](wiederherstellen.md).
 
 ## Kann ich Mails als Dateien herausgeben oder drucken?
 Ja: als mbox, als .eml-Dateien oder nur die Anhänge ([Exportieren](exportieren.md)). Einzelne Mails druckst du mit ⌘P oder sicherst sie als PDF ([Mails lesen](lesen.md)).

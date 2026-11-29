@@ -1,5 +1,27 @@
 # Änderungen
 
+## Version 15 – 29.11.2026
+
+**Wichtiges Sicherheitsupdate.** Wer mit Version 9 bis 14 Mails wiederherstellt, sollte vorher auf Version 15 aktualisieren.
+
+Behobene Sicherheitslücke beim Wiederherstellen (Version 9 bis 14)
+- **Was passieren konnte:** War der Name des Zielordners länger als 70 Zeichen (Umlaute zählen mehrfach), konnten beim Zurücklegen Zeilen aus einer Mail beim Mailserver als Befehle ankommen. Eine dafür präparierte Mail hätte so Mails oder Ordner auf dem Server löschen können. Die Zusage „Wiederherstellen fügt nur hinzu“ galt in diesem Fall nicht. Außerdem konnte die App Mails als wiederhergestellt melden, die nicht angekommen sind.
+- **Wann:** beim Wiederherstellen in ein anderes Konto (Version 12 und 14) schon mit gewöhnlichen Namen, beim Zurücklegen in das eigene iCloud-Konto oder einen eigenen Server (Version 9 bis 14, eigener Server ab 12) nur bei sehr langen Ordnernamen. Nur bei Mailservern ohne die Erweiterung LITERAL+ oder LITERAL-.
+- **Nicht betroffen:** Sichern, Lesen, Speicher freigeben, Export und das Zurücklegen in das eigene Gmail-Konto mit kurzem Namen von „Alle Nachrichten“. Das Archiv auf deinem Mac wurde dabei nie verändert.
+- **Ursache:** ein Fehler in der verwendeten IMAP-Bibliothek (swift-nio-imap 0.5.0), den unsere Prüfungen nicht bemerkt haben. Inbox Vault lehnt solche Namen jetzt ab, bevor etwas gesendet wird. Ein neuer Test prüft Byte für Byte, was beim Server ankommt.
+- **Was du tun solltest:** Wenn du mit Version 9 bis 14 so wiederhergestellt hast, sieh im Zielpostfach nach, ob Mails oder Ordner fehlen, und prüfe, ob die wiederhergestellten Mails dort liegen. Fehlt etwas: noch einmal wiederherstellen. Mails mit Message-ID, die fehlen, legt die App dann an.
+
+Geändert
+- Wiederherstellen in ein anderes Konto: Zu lange Ordnernamen werden gekürzt (Anfang + kurze Prüfsumme). Mails, die schon im ungekürzten Ordner liegen, werden nicht doppelt angelegt.
+- Zurücklegen in das eigene Konto: Ist der Name des ursprünglichen Ordners zu lang, kommt die Mail in „Inbox Vault Wiederhergestellt“.
+- Sprache: Steht auf dem Mac weder Deutsch noch Englisch in der Sprachliste, erscheint die App jetzt auf Englisch.
+
+Keine Formatänderung: Archive aus Version 14 werden ohne Umwandlung weiterverwendet. Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/15)
+
 ## Version 14 – 28.11.2026
 
 Version 13 gibt es nicht: Auf Version 12 folgt Version 14.
@@ -25,7 +47,7 @@ Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Be
 
 Neu:
 - Eigene IMAP-Server: Bei der Einrichtung gibt es jetzt „Anderer Anbieter (IMAP)“, mit Vorlagen für GMX, mailbox.org, STRATO, Telekom (t-online.de) und WEB.DE. Nur verschlüsselte Verbindungen. Gesichert werden alle Ordner außer Papierkorb und Spam. Aufräumen und Wiederherstellen funktionieren wie bei iCloud. Anleitung: [Eigener IMAP-Server](docs/eigener-imap-server.md).
-- Wiederherstellen in ein anderes Konto, z. B. aus einem Gmail-Archiv nach iCloud. In der Vorschau wählst du unter „Ziel:“ das Konto. Die Mails landen nur in neuen Unterordnern unter „Inbox Vault Wiederhergestellt“; vorhandene Postfächer bleiben unberührt. Siehe [Wiederherstellen](docs/wiederherstellen.md).
+- Wiederherstellen in ein anderes Konto, z. B. aus einem Gmail-Archiv nach iCloud. In der Vorschau wählst du unter „Ziel:“ das Konto. Die Mails landen nur in neuen Unterordnern unter „Inbox Vault Wiederhergestellt“; vorhandene Postfächer bleiben unberührt *(Nachtrag: in Version 12 und 14 nicht gewährleistet, siehe Version 15)*. Siehe [Wiederherstellen](docs/wiederherstellen.md).
 - Rechnungen: Je Konto gibt es den Eintrag „Rechnungen“. Er findet lokal im Archiv Mails mit Stichwörtern wie „Rechnung“ oder „Invoice“ im Betreff oder im Namen eines Anhangs, und „Belege sichern …“ speichert die passenden PDFs und Anhänge in einen neuen Ordner. Siehe [Rechnungen finden](docs/rechnungen.md).
 - Mehrfachauswahl in der Mailliste (⌘-Klick, ⇧-Klick). Aufräumen, Wiederherstellen und Exportieren wirken auf alle gewählten Mails; gewählte Konversationen immer mit allen Mails.
 - Export erweitert: Menü „Aktionen“ (…) in der Mailliste mit „Als mbox …“, „Als .eml-Dateien …“ und „Nur Anhänge …“, für die Auswahl, die ganze Liste oder das Suchergebnis. Siehe [Exportieren](docs/exportieren.md).

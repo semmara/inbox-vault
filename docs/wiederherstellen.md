@@ -2,6 +2,8 @@
 
 Ab Version 9 kann Inbox Vault gesicherte Mails ins Postfach beim Anbieter **zurücklegen** und als Datei **exportieren**. Das Archiv auf deinem Mac bleibt dabei unverändert.
 
+> **Sicherheitshinweis zu Version 9 bis 14:** Dort konnten beim Wiederherstellen in Ordner mit langem Namen Zeilen aus einer Mail beim Mailserver als Befehle ankommen; „nur hinzufügen“ war dann nicht gewährleistet. Stelle Mails nur mit **Version 15 oder neuer** wieder her. Details: [Änderungen](https://github.com/semmara/inbox-vault/blob/main/CHANGELOG.md).
+
 ## Wiederherstellen
 
 Wiederherstellen **fügt nur hinzu**: Auf dem Server wird nichts gelöscht, verschoben oder verändert. Jede Mail wird unmittelbar vorher geprüft (Prüfsumme SHA-256 und Größe) und **byte-genau** so zurückgelegt, wie sie gesichert wurde, mit dem ursprünglichen Eingangsdatum und den Markierungen gelesen, markiert (Stern bzw. Fähnchen) und beantwortet.
@@ -29,7 +31,7 @@ Mit **„… wiederherstellen“** (Return) startest du, mit **„Abbrechen“**
 
 - **Gmail:** nach „Alle Nachrichten“, mit den gesicherten Labels.
 - **iCloud:** in den ursprünglichen Ordner.
-- Fehlt der ursprüngliche Ordner bzw. ein Label, kommt die Mail in den Ordner bzw. das Label **„Inbox Vault Wiederhergestellt“**. Inbox Vault legt es bei Bedarf an.
+- Fehlt der ursprüngliche Ordner bzw. ein Label oder ist der Ordnername zu lang (über 70 Zeichen, Umlaute zählen mehrfach), kommt die Mail in den Ordner bzw. das Label **„Inbox Vault Wiederhergestellt“**. Inbox Vault legt es bei Bedarf an.
 
 ### In ein anderes Konto wiederherstellen (ab Version 12)
 
@@ -38,7 +40,8 @@ Du kannst Mails auch in ein anderes Konto legen, zum Beispiel ein Gmail-Archiv n
 Bei einem anderen Ziel gilt:
 
 - Die Mails landen nur unter **„Inbox Vault Wiederhergestellt/<Quelladresse>/<Ordner>“**, je Ordner ein Unterordner. Bei Gmail-Quellen heißt der Unterordner wie das erste eigene Label. Weitere Labels gehen am Ziel nicht mit. Ohne eigenes Label heißt er „Posteingang“, „Gesendet“, „Entwürfe“ bzw. „Alle Nachrichten“.
-- Vorhandene Postfächer des Zielkontos bleiben unberührt. Es wird nur hinzugefügt.
+- Zu lange Namen werden ab Version 15 gekürzt: der Anfang und eine kurze Prüfsumme, zum Beispiel „Alle N-4d569c“.
+- Ab Version 15: Vorhandene Postfächer des Zielkontos bleiben unberührt. Es wird nur hinzugefügt. Zu Version 12 und 14 siehe den Sicherheitshinweis oben.
 - Doppelte werden übersprungen (Message-ID). Mails ohne Message-ID führt das Protokoll auf.
 - Angemeldet wird mit den Zugangsdaten des Zielkontos.
 - Das Protokoll steht im Archiv der Quelle, als „In anderes Konto: …“.
