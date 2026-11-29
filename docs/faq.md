@@ -54,6 +54,9 @@ Ist eine neue Version da, erscheint unten in der Seitenleiste ein Download-Symbo
 ## Was passiert bei einem Update mit meinem Archiv?
 Wenn sich das Archivformat ändert, fragt die App beim ersten Start nach. Vorher legt sie eine Kopie der Verwaltungsdaten an; die Mails bleiben unverändert. Ältere Versionen lehnen ein neueres Archiv mit Begründung ab. Eine Time-Machine-Sicherung vorher ist sinnvoll. Siehe [Änderungen](../CHANGELOG.md).
 
+## Was passiert, wenn ich selbst in Gmail Mails lösche oder verschiebe?
+Im Archiv bleiben sie immer erhalten. Ab Version 17 bemerkt die App das: Gelöschte Mails erscheinen unter „Extern gelöscht“, geänderte Labels werden nachgezogen. Verschwinden auffällig viele, gibt es einen Alarm. Bis Version 16 galten selbst gelöschte Mails weiter als „auf dem Server“. Siehe [Sichern](sichern.md).
+
 ## Sichert die App neue Mails von selbst?
 Ab Version 16 ja, solange sie läuft: standardmäßig täglich, einstellbar unter Einstellungen → „Sicherung“. Auf Wunsch läuft sie mit einem Symbol in der Menüleiste auch ohne Fenster. Bis Version 15 wird nur gesichert, wenn du auf „Jetzt sichern“ klickst. Siehe [Sichern](sichern.md).
 

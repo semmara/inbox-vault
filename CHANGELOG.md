@@ -1,5 +1,31 @@
 # Änderungen
 
+## Version 17 – 29.11.2026
+
+Neu: Abgleich mit dem Server
+- Bisher bemerkte Inbox Vault nicht, wenn du Mails beim Anbieter selbst gelöscht, verschoben oder umsortiert hast. Jetzt gleicht die App das Archiv am Ende der Sicherung mit dem Server ab – **nur lesend**, und ohne deine gesicherten Mails zu verändern.
+- **Extern gelöscht:** Was nicht mehr auf dem Server liegt und nicht von der App gelöscht wurde, erscheint in der Seitenleiste unter „Extern gelöscht“. Als fehlend gilt eine Mail erst, wenn zwei Sicherungen im Abstand von mindestens 12 Stunden sie nicht finden. Solche Mails kannst du jederzeit wiederherstellen, jetzt auch die ohne Message-ID.
+- **Labels, gelesen, Stern:** Änderungen an schon gesicherten Mails werden nachgezogen – und unmittelbar vor jedem Löschen noch einmal.
+
+Neu: Alarm bei auffälligem Schwund
+- Verschwinden plötzlich viele Mails (innerhalb von 7 Tagen mindestens 100 und mindestens 20 %) oder ist ein Ordner auf einmal leer, warnt die App sofort. Bis du antwortest, löscht sie aus diesem Konto nichts mehr. Gesichert wird weiter.
+- „Das war ich“ hebt die Sperre auf. „Das war ich nicht …“ zeigt, was jetzt zu tun ist: Passwort ändern, Papierkorb prüfen, Mails aus dem Archiv zurücklegen.
+
+Behoben
+- Mails, die du beim Anbieter verschoben und später mit der App gelöscht hast, galten weiter als „auf dem Server“. Die Kennzeichnung wird mit den nächsten Sicherungen richtig.
+- Beim Wiederherstellen kamen Mails unter veraltete Labels zurück, wenn du sie nach der ersten Sicherung umsortiert hattest.
+- Bei iCloud und eigenen Servern zeigte die App verschobene Mails im alten und im neuen Ordner.
+
+Wichtig beim Update
+- Beim ersten Start fragt die App, ob die Archive aktualisiert werden sollen (Archivformat 9). Es ändert sich nur die Formatnummer. Danach können Version 16 und älter diese Archive nicht mehr öffnen. Eine Time-Machine-Sicherung vorher ist sinnvoll. Der Suchindex wird einmal neu aufgebaut.
+- Der erste Abgleich kann viele Mails als „Extern gelöscht“ finden, die du vor langer Zeit gelöscht hast. Einen Alarm löst das nicht aus.
+- Labels, die vor dem Update durch endgültiges Löschen veraltet waren, lassen sich nicht nachträglich berichtigen.
+- Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/17)
+
 ## Version 16 – 29.11.2026
 
 Neu: Automatisch sichern

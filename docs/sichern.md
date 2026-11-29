@@ -22,6 +22,24 @@ Solange Inbox Vault läuft, sichert die App neue Mails von selbst. Unter **Einst
 
 **Warnung:** Wurde ein Konto seit 7 Tagen nicht vollständig gesichert, steht auf der Seite „Sicherung“ ein Hinweis, und die Seitenleiste zeigt ein Warnsymbol.
 
+## Abgleich mit dem Server (ab Version 17)
+
+Am Ende der Sicherung vergleicht Inbox Vault das Archiv mit dem Server, normalerweise höchstens einmal in 20 Stunden, sonst sofort, wenn Mails fehlen. Das geschieht **nur lesend**; die gesicherten Mails werden nie verändert oder gelöscht.
+
+- **Labels, gelesen, Stern:** Änderungen an schon gesicherten Mails werden nachgezogen.
+- **Extern gelöscht:** Mails, die du (oder jemand anders) beim Anbieter gelöscht hast, erscheinen in der Seitenleiste unter **„Extern gelöscht“**. Das gilt erst, wenn zwei Sicherungen im Abstand von mindestens 12 Stunden sie nicht finden. Im Archiv bleiben sie vollständig, und du kannst sie [wiederherstellen](wiederherstellen.md).
+- **Verschoben** ist nicht gelöscht: Liegt die Mail in einem anderen gesicherten Ordner, zeigt die App sie dort. Papierkorb und Spam werden nicht gesichert; Mails dort gelten als extern gelöscht.
+- Eine Mail, die du löschst, **bevor** sie gesichert ist, fehlt im Archiv.
+
+## Alarm bei auffälligem Schwund (ab Version 17)
+
+Verschwinden innerhalb von 7 Tagen mindestens 100 und mindestens 20 % der Mails, oder ist ein Ordner mit mindestens 20 Mails plötzlich leer, warnt die App auf der Seite „Sicherung“, in der Seitenleiste und in der Menüleiste. Was du mit Inbox Vault selbst gelöscht hast, zählt nicht. **Bis du antwortest, löscht die App aus diesem Konto nichts.** Gesichert wird weiter.
+
+- **„Das war ich“** hebt die Sperre auf.
+- **„Das war ich nicht …“** zeigt die nächsten Schritte: Passwort ändern, Papierkorb und Spam prüfen, fehlende Mails zurücklegen.
+
+Bei Gmail kann auch die Einstellung „Weiterleitung & POP/IMAP“ → „Limits für die Ordnergröße“ der Grund sein: Dann zeigt Gmail dem Programm nur einen Teil der Mails.
+
 ## Symbol in der Menüleiste (ab Version 16)
 
 Mit **Einstellungen** → **„Allgemein“** → **„Symbol in der Menüleiste zeigen“** (standardmäßig aus) läuft Inbox Vault auch ohne Fenster weiter und sichert im Hintergrund. Schließt du das Fenster, verschwindet das Dock-Symbol. Das Menü zeigt den Stand je Konto, startet Sicherungen und öffnet die App. Mit **„Bei der Anmeldung öffnen“** startet Inbox Vault beim Anmelden am Mac ohne Fenster.

@@ -13,6 +13,7 @@ Wiederherstellen **fügt nur hinzu**: Auf dem Server wird nichts gelöscht, vers
 Du hast zwei Wege:
 
 - **Mails, die nur noch im Archiv liegen:** In der Seitenleiste gibt es je Konto den Eintrag **„Wiederherstellen“**. Dort steht der Abschnitt **„Wiederherstellen“** mit **„Alle Mails, die nur noch im Archiv liegen“** (bis Version 13 „Alle aufgeräumten Mails“), das sind alle Mails, die Inbox Vault vom Server gelöscht oder in den Papierkorb gelegt hat (siehe [Speicher freigeben](aufraeumen.md)). Klicke auf **„Wiederherstellen …“**.
+- **Extern gelöschte Mails (ab Version 17):** Wähle in der Seitenleiste **„Extern gelöscht“** und dann im Menü **„Aktionen“** **„Alle in dieser Liste wiederherstellen …“**. Siehe [Sichern](sichern.md).
 - **Einzelne Mails, Konversationen oder ganze Postfächer:** Wähle in einer Mailliste das Menü **„Aktionen“** und dann **„Auswahl wiederherstellen …“** oder **„Alle in dieser Liste wiederherstellen …“**. Ab Version 12 kannst du in der Liste mehrere Mails mit ⌘-Klick oder ⇧-Klick wählen. Wiederherstellen wirkt dann auf alle gewählten Mails; gewählte Konversationen zählen immer mit allen Mails.
 
 ### Vorschau
@@ -51,7 +52,7 @@ So ziehst du auch von einem Anbieter zum anderen um: Konto des neuen Anbieters e
 
 ### Keine Doppelten
 
-Liegt im Zielordner schon dieselbe Mail (gleiche Message-ID und Größe), wird sie übersprungen. Mails ohne Message-ID lassen sich so nicht prüfen. Sie werden nur zurückgelegt, wenn Inbox Vault sie vom Server gelöscht hat, und nur einmal.
+Liegt im Zielordner schon dieselbe Mail (gleiche Message-ID und Größe), wird sie übersprungen. Mails ohne Message-ID lassen sich so nicht prüfen. Sie werden nur zurückgelegt, wenn Inbox Vault sie vom Server gelöscht hat oder (ab Version 17) wenn feststeht, dass sie extern gelöscht wurden, und nur einmal.
 
 ### Mails, die noch im Papierkorb liegen
 

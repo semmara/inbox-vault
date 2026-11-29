@@ -59,6 +59,8 @@ Mit Stern markierte Mails werden standardmäßig ausgenommen. Mit dem Schalter *
 
 ## Während des Löschens abbrechen
 
+Ist ein [Alarm bei auffälligem Schwund](sichern.md) offen (ab Version 17), ist Löschen gesperrt, bis du geantwortet hast. Unmittelbar vor dem Löschen sichert die App außerdem die aktuellen Labels und Markierungen; klappt das nicht, bleibt die Mail auf dem Server.
+
 Mit **„Abbrechen“** wird der Block, der gerade läuft, noch fertig. Der Rest bleibt unberührt auf dem Server.
 
 ## Ergebnis
