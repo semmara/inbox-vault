@@ -1,0 +1,32 @@
+name: "Idee oder Verbesserung / Idea or improvement"
+description: "Ein neuer Wunsch oder etwas, das besser gehen könnte / A new wish or something that could work better"
+title: "[Idee] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Öffentlich!** Bitte keine E-Mail-Adressen, Mailinhalte, Betreffzeilen, Passwörter oder Bildschirmfotos damit. Ersetze sie durch Platzhalter wie `max.mustermann@example.com`.
+        **Public!** Please don't post email addresses, message contents, subjects, passwords, or screenshots showing them. Use placeholders like `max.mustermann@example.com`.
+  - type: textarea
+    id: description
+    attributes:
+      label: "Beschreibung / Description"
+      description: "Was möchtest du tun, und wie könnte Inbox Vault dabei helfen? / What would you like to do, and how could Inbox Vault help?"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Version
+      description: "App-Version (unten in der Seitenleiste) und macOS-Version / App version (bottom of the sidebar) and macOS version"
+      placeholder: "Inbox Vault 20 · macOS 15.1"
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Datenschutz / Privacy
+      options:
+        - label: "Ich habe keine persönlichen Daten angegeben. / I have not included any personal data."
+          required: true
