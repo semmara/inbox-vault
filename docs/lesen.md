@@ -39,11 +39,26 @@ Links steht die Liste, rechts die gewählte Mail. Die neuesten Mails stehen oben
 
 ### Während einer Sicherung (ab Version 18)
 
-Neue Mails erscheinen laufend. Solange du eine Mail gewählt oder die Liste gescrollt hast, bleibt sie ruhig stehen. Unten steht dann **„Weitere Mails gesichert“**, und **„Aktualisieren“** holt die neuen Mails in die Liste. Nach dem Ende der Sicherung aktualisiert sie sich von selbst.
+Neue Mails erscheinen laufend. Solange du eine Mail gewählt oder die Liste gescrollt hast, bleibt sie ruhig stehen. Unten steht dann **„Weitere Mails gesichert“**, und **„Aktualisieren“** holt die neuen Mails in die Liste. Bis dahin sind Befehle für die ganze Liste (exportieren, alle wiederherstellen) gesperrt, damit sie nicht auf Mails wirken, die du noch nicht siehst (ab Version 19). Nach dem Ende der Sicherung aktualisiert sie sich von selbst.
 
 ### Mehrere Mails wählen (ab Version 12)
 
 Mit **⌘-Klick** wählst du einzelne Mails dazu, mit **⇧-Klick** einen ganzen Bereich. [Speicher freigeben](aufraeumen.md), [Wiederherstellen](wiederherstellen.md) und [Exportieren](exportieren.md) wirken dann auf alle gewählten Mails. Gewählte Konversationen zählen immer mit allen Mails.
+
+### Sortieren (ab Version 19)
+
+Das Menü **„Sortieren“** (Kreis mit zwei Pfeilen in der Symbolleiste) ordnet die Liste nach **Datum**, **Absender**, **Betreff** oder **Größe**, jeweils in beiden Richtungen. Standard ist Datum, neueste zuerst. Beim Betreff stehen Antworten („Re:“, „AW:“) beim ursprünglichen Betreff, und Zahlen werden nach ihrem Wert sortiert. Die Reihenfolge gilt für alle Postfächer und bleibt erhalten. Beim Sortieren nach Größe zeigt die Liste einzelne Mails.
+
+### Filtern (ab Version 19)
+
+Das Menü **„Filtern“** (Kreis mit drei Linien) zeigt nur bestimmte Mails:
+
+- **„Ungelesen“**, **„Markiert“**, **„Mit Anhang“**,
+- **„Ort“**: auf dem Server, im Papierkorb des Servers, nur noch im Archiv oder extern gelöscht,
+- **„Zeitraum“**: letzte 7 Tage, letzte 30 Tage, letzte 12 Monate oder älter als 1 Jahr,
+- **„Größe“**: ab 1, 5, 10 oder 25 MB.
+
+Mehrere Bedingungen müssen zusammen zutreffen. Solange ein Filter wirkt, ist das Symbol ausgefüllt, und eine Leiste über der Liste zeigt die Bedingungen und die Zahl der sichtbaren Mails. **„Zurücksetzen“** hebt ihn auf. Er gilt nur für das gerade gewählte Postfach, auch zusammen mit der Suche. Die Liste zeigt dann einzelne Mails, und Löschen, Wiederherstellen und Exportieren wirken nur auf die sichtbaren.
 
 ### Nach Konversationen ordnen
 

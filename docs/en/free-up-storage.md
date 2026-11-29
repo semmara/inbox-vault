@@ -15,7 +15,7 @@ When you first start a new version, the app asks whether to update the archive i
 **Settings** (⌘,) → **“Backup”** tab → **“Deleted messages:”**
 
 - **“Delete permanently right away (storage freed immediately)”** – default since version 14. Inbox Vault moves the messages to the provider's Trash and deletes exactly those messages there permanently right away. This only happens if they are backed up and verified right before. Other messages in the Trash are never touched. Afterwards, the messages are only in the archive.
-- **“Move to Trash (recoverable in the mailbox for 30 days)”** – this is how it worked up to version 12. The storage is only freed when you empty the Trash or after 30 days. After the deletion, the app shows a note and the **“Open Trash in Browser”** button.
+- **“Move to Trash (recoverable for 30 days)”** – this is how it worked up to version 12. The storage is only freed when you empty the Trash or after 30 days. After the deletion, the app shows a note and the **“Open Trash in Browser”** button.
 
 The preview shows which mode applies: **“Destination: Permanently – afterwards only in the archive”** or **“Destination: Gmail Trash (recoverable for 30 days)”**.
 
@@ -91,7 +91,7 @@ After the deletion, Inbox Vault shows:
 
 ## Deletion Log
 
-Every run is recorded in the archive, in the file `log/cleanup.jsonl` in the account folder. On the **“Free Up Storage”** page, you see the runs as an expandable list. With **“Show in Finder”**, you open the folder.
+Every run is recorded in the archive, in the file `log/cleanup.jsonl` in the account folder. On the **“Free Up Storage”** page, you see the runs as an expandable list. Since version 19, each run shows how many messages were **permanently deleted** (only in the archive), **moved to the Trash**, or have an **unknown outcome** (connection interrupted). Up to version 18, it only said “deleted” and always named the Trash, even after permanent deletion. With **“Show in Finder”**, you open the folder.
 
 ## Custom IMAP servers
 

@@ -55,7 +55,7 @@ Mit Stern markierte Mails bleiben standardmäßig verschont. Details: [Speicher 
 Was nach dem Bestätigen passiert, stellst du unter **Einstellungen** (⌘,) → **„Sicherung“** → **„Gelöschte Mails:“** ein:
 
 - **„Sofort endgültig löschen (Speicher gleich frei)“** (Standard): Die Mails liegen danach nur noch im Archiv auf deinem Mac. Zurück nach Gmail kommen sie über [„Wiederherstellen“](wiederherstellen.md).
-- **„In den Papierkorb legen (30 Tage im Postfach zurückholbar)“:** Die Mails liegen im Papierkorb von Gmail und belegen dort weiter Speicher. Frei wird er, wenn du den Papierkorb in Gmail leerst (im Browser: links „Papierkorb“ → „Papierkorb jetzt leeren“) oder Gmail die Mails nach **30 Tagen** von selbst endgültig löscht. Die App zeigt dazu den Knopf **„Papierkorb im Browser öffnen“**. Bis dahin kannst du deine Entscheidung in Gmail noch rückgängig machen.
+- **„In den Papierkorb legen (30 Tage zurückholbar)“:** Die Mails liegen im Papierkorb von Gmail und belegen dort weiter Speicher. Frei wird er, wenn du den Papierkorb in Gmail leerst (im Browser: links „Papierkorb“ → „Papierkorb jetzt leeren“) oder Gmail die Mails nach **30 Tagen** von selbst endgültig löscht. Die App zeigt dazu den Knopf **„Papierkorb im Browser öffnen“**. Bis dahin kannst du deine Entscheidung in Gmail noch rückgängig machen.
 
 Quelle: [Google – Nachrichten löschen oder wiederherstellen](https://support.google.com/mail/answer/7401).
 

@@ -1,5 +1,33 @@
 # Änderungen
 
+## Version 19 – 29.11.2026
+
+Neu: Mailliste sortieren und filtern
+- **Sortieren** nach Datum, Absender, Betreff oder Größe, auf- oder absteigend. Antworten („Re:“, „AW:“) stehen beim ursprünglichen Betreff, Zahlen nach ihrem Wert. Die Reihenfolge gilt für alle Postfächer und bleibt erhalten.
+- **Filtern** nach ungelesen, markiert, mit Anhang, Ort (auf dem Server, im Papierkorb, nur noch im Archiv, extern gelöscht), Zeitraum und Größe. Eine Leiste über der Liste zeigt, was gilt und wie viele Mails sichtbar sind. Ein Filter gilt nur für das gerade gewählte Postfach.
+- Bei einem Filter, einer Suche oder beim Sortieren nach Größe zeigt die Liste einzelne Mails statt Konversationen. Löschen, Wiederherstellen und Exportieren wirken bei einem Filter nur auf die sichtbaren Mails.
+
+Schneller sichern
+- Inbox Vault holt jetzt bis zu 250 Mails auf einmal statt 25 und passt die Menge laufend an: schnelle Verbindungen große Stapel, langsame kleine. Wie viel das bringt, hängt vom Anbieter ab.
+- Während der Sicherung siehst du Tempo und ungefähre Restzeit, danach den Durchschnitt. Kommt gerade nichts an, steht das dort ebenfalls.
+- Die Tagesgrenze von Google für den Download gilt weiter.
+
+Behoben
+- Während einer Sicherung konnte „Ganze Liste exportieren“ bzw. „Alle in dieser Liste wiederherstellen …“ auch Mails erfassen, die nach dem Öffnen der Liste dazukamen und noch nicht zu sehen waren (Version 18). Diese Befehle sind jetzt gesperrt, bis die Liste aktualisiert ist.
+
+Klarer: das Löschprotokoll
+- Bisher stand dort immer der Papierkorb, auch wenn die Mails danach endgültig gelöscht wurden. Jetzt steht je Lauf, wie viele Mails **endgültig gelöscht**, **in den Papierkorb gelegt** oder **offen** sind. Das gilt auch für frühere Läufe.
+- In den Einstellungen war „In den Papierkorb legen …“ abgeschnitten.
+
+Wichtig beim Update
+- Die Archive ändern sich nicht (Archivformat 9, Suchindex 5 wie in Version 17 und 18).
+- Geprüft gegen Test-Server, noch nicht gegen echte Gmail- oder iCloud-Konten.
+- Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/19)
+
 ## Version 18 – 29.11.2026
 
 Neu: Mails schon während der Sicherung sehen

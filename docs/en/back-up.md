@@ -12,6 +12,8 @@ The first backup is complete and can take a long time for large mailboxes. After
 
 **Since version 18**, messages and labels appear while the backup is still running: the first ones shortly after the download starts, then more about every 30 seconds. Up to version 17, you could see them only after the backup had ended. Deleting and restoring are possible only once the backup is finished or stopped, as before.
 
+Since version 19, the “Backup” page shows the speed and the approximate time remaining during the download, and the average afterwards. The app fetches up to 250 messages at once and adapts the amount to the connection.
+
 During the first backup, a note on the “Backup” page recommends turning on the [menu bar icon](#menu-bar-icon-since-version-16) and “Open at login”, so that the backup continues without a window and after a restart. Use the ✕ to hide it permanently.
 
 ## Back up automatically (since version 16)

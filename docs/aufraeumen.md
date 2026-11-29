@@ -15,7 +15,7 @@ Beim ersten Start einer neuen Version fragt die App, ob das Archiv aktualisiert 
 **Einstellungen** (⌘,) → Reiter **„Sicherung“** → **„Gelöschte Mails:“**
 
 - **„Sofort endgültig löschen (Speicher gleich frei)“** – Standard ab Version 14. Inbox Vault legt die Mails in den Papierkorb des Anbieters und löscht genau diese Mails dort sofort endgültig. Das geschieht nur, wenn sie gesichert und unmittelbar vorher geprüft sind. Andere Mails im Papierkorb werden nie angefasst. Danach liegen die Mails nur noch im Archiv.
-- **„In den Papierkorb legen (30 Tage im Postfach zurückholbar)“** – so lief es bis Version 12. Der Speicher wird erst frei, wenn du den Papierkorb leerst oder nach 30 Tagen. Nach dem Löschen zeigt die App einen Hinweis und den Knopf **„Papierkorb im Browser öffnen“**.
+- **„In den Papierkorb legen (30 Tage zurückholbar)“** – so lief es bis Version 12. Der Speicher wird erst frei, wenn du den Papierkorb leerst oder nach 30 Tagen. Nach dem Löschen zeigt die App einen Hinweis und den Knopf **„Papierkorb im Browser öffnen“**.
 
 Die Vorschau zeigt, welcher Modus gilt: **„Ziel: Endgültig – danach nur noch im Archiv“** bzw. **„Ziel: Papierkorb von Gmail (30 Tage zurückholbar)“**.
 
@@ -91,7 +91,7 @@ Nach dem Löschen zeigt Inbox Vault:
 
 ## Löschprotokoll
 
-Jeder Lauf wird im Archiv protokolliert, in der Datei `log/cleanup.jsonl` im Kontoordner. Auf der Seite **„Speicher freigeben“** siehst du die Läufe als aufklappbare Liste. Mit **„Im Finder zeigen“** öffnest du den Ordner.
+Jeder Lauf wird im Archiv protokolliert, in der Datei `log/cleanup.jsonl` im Kontoordner. Auf der Seite **„Speicher freigeben“** siehst du die Läufe als aufklappbare Liste. Ab Version 19 steht bei jedem Lauf, wie viele Mails **endgültig gelöscht** (nur noch im Archiv), **in den Papierkorb gelegt** oder **offen** sind (Verbindung unterbrochen). Bis Version 18 stand dort nur „gelöscht“ und immer der Papierkorb, auch nach endgültigem Löschen. Mit **„Im Finder zeigen“** öffnest du den Ordner.
 
 ## Eigene IMAP-Server
 

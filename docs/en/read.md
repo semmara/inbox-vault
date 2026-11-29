@@ -39,11 +39,26 @@ The list is on the left, the chosen message on the right. The newest messages ar
 
 ### During a backup (since version 18)
 
-New messages keep appearing. As long as you have chosen a message or scrolled the list, it stays still. Then **“More messages backed up”** appears at the bottom, and **“Refresh”** brings the new messages into the list. After the backup ends, the list refreshes by itself.
+New messages keep appearing. As long as you have chosen a message or scrolled the list, it stays still. Then **“More messages backed up”** appears at the bottom, and **“Refresh”** brings the new messages into the list. Until then, commands for the whole list (export, restore all) are disabled so that they do not affect messages you cannot see yet (since version 19). After the backup ends, the list refreshes by itself.
 
 ### Choose several messages (since version 12)
 
 With **⌘-click** you add single messages, with **⇧-click** a whole range. [Free Up Storage](free-up-storage.md), [Restore](restore.md) and [Export](export.md) then apply to all chosen messages. Chosen conversations always count with all their messages.
+
+### Sort (since version 19)
+
+The **“Sort”** menu (circle with two arrows in the toolbar) orders the list by **Date**, **Sender**, **Subject** or **Size**, in either direction. The default is date, newest first. For subjects, replies (“Re:”, “AW:”) are placed with the original subject, and numbers are sorted by value. The order applies to all mailboxes and is kept. When sorting by size, the list shows single messages.
+
+### Filter (since version 19)
+
+The **“Filter”** menu (circle with three lines) shows only certain messages:
+
+- **“Unread”**, **“Flagged”**, **“With Attachments”**,
+- **“Location”**: on the server, in the server’s Trash, only in the archive, or deleted elsewhere,
+- **“Period”**: last 7 days, last 30 days, last 12 months, or older than 1 year,
+- **“Size”**: 1, 5, 10 or 25 MB or larger.
+
+Several conditions must all apply. While a filter is on, the symbol is filled, and a bar above the list shows the conditions and the number of visible messages. **“Reset”** removes it. It applies only to the mailbox you are viewing, also together with search. The list then shows single messages, and deleting, restoring and exporting apply only to the visible ones.
 
 ### Organize by conversation
 

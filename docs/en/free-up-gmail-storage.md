@@ -55,7 +55,7 @@ Flagged messages are left alone by default. Details: [Free up storage](free-up-s
 What happens after you confirm is set under **Settings** (⌘,) → **“Backup”** → **“Deleted messages:”**:
 
 - **“Delete permanently right away (storage freed immediately)”** (default): Afterwards, the messages are only in the archive on your Mac. You can put them back into Gmail with [“Restore”](restore.md).
-- **“Move to Trash (recoverable in the mailbox for 30 days)”:** The messages are in Gmail's Trash and still use storage there. The storage is freed when you empty the Trash in Gmail (in the browser: “Trash” on the left → “Empty Trash now”) or when Gmail deletes the messages permanently on its own after **30 days**. For this, the app shows the **“Open Trash in Browser”** button. Until then, you can still undo your decision in Gmail.
+- **“Move to Trash (recoverable for 30 days)”:** The messages are in Gmail's Trash and still use storage there. The storage is freed when you empty the Trash in Gmail (in the browser: “Trash” on the left → “Empty Trash now”) or when Gmail deletes the messages permanently on its own after **30 days**. For this, the app shows the **“Open Trash in Browser”** button. Until then, you can still undo your decision in Gmail.
 
 Source: [Google – Delete messages in Gmail](https://support.google.com/mail/answer/7401?hl=en).
 
