@@ -26,7 +26,7 @@ Die Mails liegen in einem verschlüsselten macOS-Disk-Image (AES-256) im Ordner 
 - `archive.json` enthält nur Konto-Kennung, Anbieter und Adresse, keine Mails.
 - `Archiv.sparsebundle` ist das verschlüsselte Image. Es wächst mit dem Inhalt. Darin liegt das normale Archiv (.eml-Dateien, Suchindex, Protokolle).
 
-Inbox Vault öffnet das Archiv unsichtbar: Es erscheint nicht als Volume im Finder, und Spotlight indexiert es nicht. Beim **Beenden der App** wird es wieder verschlossen.
+Inbox Vault öffnet das Archiv unsichtbar: Es erscheint nicht als Volume im Finder, und Spotlight indexiert es nicht. Beim **Beenden der App** wird es wieder verschlossen. Läuft die App mit [Symbol in der Menüleiste](sichern.md) ohne Fenster weiter (ab Version 16), bleibt es offen, bis du im Menü „Verschlüsselte Archive auswerfen“ wählst oder die App beendest.
 
 Sichern, Lesen, Analyse, Speicher freigeben, Wiederherstellen und Export funktionieren wie bei unverschlüsselten Konten. Auf der Seite „Sicherung“ steht **„Verschlüsselt“** mit einem Schloss.
 

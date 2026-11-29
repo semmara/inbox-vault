@@ -1,5 +1,32 @@
 # Änderungen
 
+## Version 16 – 29.11.2026
+
+Neu: Automatisch sichern
+- Inbox Vault sichert neue Mails jetzt **von selbst, solange die App läuft** – standardmäßig einmal täglich. Einstellen unter Einstellungen → Sicherung → „Automatisch sichern“: Aus, Beim Start der App, Stündlich oder Täglich.
+- Es ist dieselbe nur lesende Sicherung wie „Jetzt sichern“. **Gelöscht wird dabei nie etwas.** Ein Konto nach dem anderen, nicht über teure Verbindungen und nicht, während etwas anderes läuft. Gesperrte verschlüsselte Konten werden ausgelassen.
+- **Bitte beachten:** Bis Version 15 wurden neue Mails nur auf Knopfdruck gesichert. Die Anleitung „Gmail-Speicher freigeben“ sagte fälschlich etwas anderes; das ist berichtigt.
+
+Neu: Warnung bei veralteter Sicherung
+- Wurde ein Konto seit 7 Tagen nicht vollständig gesichert, warnt die App auf der Seite „Sicherung“ und mit einem Symbol in der Seitenleiste.
+
+Neu: Symbol in der Menüleiste (standardmäßig aus)
+- Einschalten unter Einstellungen → Allgemein → „Symbol in der Menüleiste zeigen“. Inbox Vault läuft dann auch ohne Fenster und ohne Dock-Symbol weiter und sichert im Hintergrund. Das Menü zeigt den Stand je Konto und startet Sicherungen.
+- Auf Wunsch „Bei der Anmeldung öffnen“.
+- Geöffnete verschlüsselte Archive bleiben offen, solange die App läuft. Im Menü gibt es „Verschlüsselte Archive auswerfen“.
+
+Verbessert
+- Wiederherstellen: Lehnt der Mailserver eine Mail schon vor der Übertragung ab (z. B. weil sie zu groß ist), bricht nicht mehr der ganze Lauf ab. Die Mail wird als gescheitert gemeldet, die übrigen kommen zurück.
+
+Behoben
+- Seitenleiste: Das „+“ unten links wurde bei vielen Labels überdeckt.
+
+Keine Formatänderung: Archive aus Version 14 und 15 werden ohne Umwandlung weiterverwendet. Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen. Wegen der automatischen Sicherung kann die Frage jetzt schon kurz nach dem Start kommen.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/16)
+
 ## Version 15 – 29.11.2026
 
 **Wichtiges Sicherheitsupdate.** Wer mit Version 9 bis 14 Mails wiederherstellt, sollte vorher auf Version 15 aktualisieren.

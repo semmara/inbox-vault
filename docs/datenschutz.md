@@ -13,6 +13,7 @@ Kurz gesagt: Deine Mails bleiben auf deinem Mac. Es gibt keine Telemetrie und ke
 - **Drucken und PDF (ab Version 12):** Beim Drucken oder Sichern als PDF lädt die App nichts aus dem Netz. Gedruckt wird nur, was in der Mail selbst steckt. Die PDF-Datei liegt dort, wo du sie speicherst.
 - **Rechnungen (ab Version 12):** Die Suche nach Rechnungen läuft nur lokal im Archiv. Die mit „Belege sichern …“ gespeicherten Dateien liegen dort, wo du sie speicherst. Details: [Rechnungen](rechnungen.md).
 - **Verschlüsselung (ab Version 11):** Optional je Konto (bei der Einrichtung wählbar) liegt das Archiv in einem verschlüsselten macOS-Disk-Image (AES-256). Das Archiv-Passwort liegt nur im macOS-Schlüsselbund, wenn du es dort merken lässt, sonst nur bei dir. Das geöffnete Archiv wird von Spotlight nicht indexiert. Time Machine sichert das Image verschlüsselt. Details: [Archiv verschlüsseln](verschluesselung.md).
+- **Zeitpunkte der Sicherung (ab Version 16):** Wann ein Konto zuletzt gesichert wurde und ob das gelang, merkt sich die App in ihren Einstellungen auf diesem Mac.
 - **Passwörter:** Das App-Passwort (Gmail) bzw. app-spezifische Passwort (iCloud) wird im macOS-Schlüsselbund gespeichert, nicht im Archiv. Ab Version 9 liest die App es je Konto nur einmal pro App-Start und behält es bis zum Beenden im Arbeitsspeicher.
 
 ## Was wird übertragen?

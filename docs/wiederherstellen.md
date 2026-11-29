@@ -72,6 +72,7 @@ Diese Mails lässt Inbox Vault aus und nennt den Grund:
 
 - Danach startet automatisch eine [Sicherung](sichern.md), damit das Archiv den neuen Stand kennt.
 - Ist das Postfach beim Anbieter voll, bricht der Lauf ab und sagt das.
+- Lehnt der Server eine einzelne Mail ab, z. B. weil sie zu groß ist, wird sie als gescheitert gemeldet und der Lauf geht weiter (ab Version 16 auch, wenn der Server schon vor der Übertragung ablehnt).
 - **Protokoll:** Jeder Lauf wird im Archiv festgehalten und auf der Seite **„Wiederherstellen“** aufgelistet. Mit **„Im Finder zeigen“** öffnest du den Ordner.
 - Wird ein Lauf unterbrochen, steht das bis dahin Wiederhergestellte im Protokoll. Starte einfach erneut: Was schon da ist, wird übersprungen.
 

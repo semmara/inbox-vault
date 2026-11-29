@@ -54,6 +54,9 @@ Ist eine neue Version da, erscheint unten in der Seitenleiste ein Download-Symbo
 ## Was passiert bei einem Update mit meinem Archiv?
 Wenn sich das Archivformat ändert, fragt die App beim ersten Start nach. Vorher legt sie eine Kopie der Verwaltungsdaten an; die Mails bleiben unverändert. Ältere Versionen lehnen ein neueres Archiv mit Begründung ab. Eine Time-Machine-Sicherung vorher ist sinnvoll. Siehe [Änderungen](../CHANGELOG.md).
 
+## Sichert die App neue Mails von selbst?
+Ab Version 16 ja, solange sie läuft: standardmäßig täglich, einstellbar unter Einstellungen → „Sicherung“. Auf Wunsch läuft sie mit einem Symbol in der Menüleiste auch ohne Fenster. Bis Version 15 wird nur gesichert, wenn du auf „Jetzt sichern“ klickst. Siehe [Sichern](sichern.md).
+
 ## Sichert die App über Hotspot oder Mobilfunk?
 Nein, dort wartet die Sicherung, bis eine normale Verbindung besteht. Mit „Trotzdem sichern“ startest du sie dennoch. Siehe [Sichern](sichern.md).
 

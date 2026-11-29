@@ -77,6 +77,6 @@ Gelöschte Mails bleiben in Inbox Vault vollständig erhalten:
 - Jeder Lauf steht im **Löschprotokoll** (Seite „Speicher freigeben“).
 - Das Archiv liegt in deinem Benutzerordner. **Time Machine** sichert es mit; das ist jetzt besonders wichtig, weil gelöschte Mails nur noch dort liegen. Auf Wunsch ist das Archiv [verschlüsselt](verschluesselung.md).
 
-**Tipp:** Halte Inbox Vault danach regelmäßig geöffnet oder starte die Sicherung ab und zu. Neue Mails kommen dann automatisch dazu, und du kannst später wieder Speicher freigeben.
+**Tipp:** Ab Version 16 sichert Inbox Vault neue Mails von selbst, solange die App läuft (standardmäßig täglich, siehe [Sichern](sichern.md)). In Version 15 und älter musst du dafür auf „Jetzt sichern“ klicken. Danach kannst du später wieder Speicher freigeben.
 
 Siehe auch: [Häufige Fragen](faq.md), [Datenschutz](datenschutz.md).

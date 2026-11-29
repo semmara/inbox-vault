@@ -10,6 +10,24 @@ Inbox Vault kopiert die Mails eines Kontos als Standard-.eml-Dateien auf deinen 
 
 Die erste Sicherung ist vollständig und kann bei großen Postfächern lange dauern. Danach lädt Inbox Vault nur noch, was neu ist.
 
+## Automatisch sichern (ab Version 16)
+
+Solange Inbox Vault läuft, sichert die App neue Mails von selbst. Unter **Einstellungen** (⌘,) → **„Sicherung“** → **„Automatisch sichern:“** wählst du **„Aus“**, **„Beim Start der App“**, **„Stündlich“** oder **„Täglich“** (Standard).
+
+- Es ist dieselbe nur lesende Sicherung wie „Jetzt sichern“. Gelöscht wird dabei nie etwas.
+- Ein Konto nach dem anderen, nicht über teure Verbindungen und nicht, während etwas anderes läuft oder ein Dialog offen ist.
+- Scheitert die Verbindung, versucht es die App nach einer Stunde erneut. Wird die Anmeldung abgelehnt, wartet sie auf dich.
+- Gesperrte [verschlüsselte](verschluesselung.md) Konten werden ausgelassen.
+- Bis Version 15 wurde nur gesichert, wenn du auf „Jetzt sichern“ geklickt hast.
+
+**Warnung:** Wurde ein Konto seit 7 Tagen nicht vollständig gesichert, steht auf der Seite „Sicherung“ ein Hinweis, und die Seitenleiste zeigt ein Warnsymbol.
+
+## Symbol in der Menüleiste (ab Version 16)
+
+Mit **Einstellungen** → **„Allgemein“** → **„Symbol in der Menüleiste zeigen“** (standardmäßig aus) läuft Inbox Vault auch ohne Fenster weiter und sichert im Hintergrund. Schließt du das Fenster, verschwindet das Dock-Symbol. Das Menü zeigt den Stand je Konto, startet Sicherungen und öffnet die App. Mit **„Bei der Anmeldung öffnen“** startet Inbox Vault beim Anmelden am Mac ohne Fenster.
+
+Geöffnete verschlüsselte Archive bleiben dabei offen, bis du im Menü **„Verschlüsselte Archive auswerfen“** wählst oder die App beendest.
+
 ## Teure Verbindungen (Hotspot, Mobilfunk)
 
 Ab Version 10 schont Inbox Vault dein Datenvolumen:
