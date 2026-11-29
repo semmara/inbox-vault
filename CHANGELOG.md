@@ -37,8 +37,6 @@ Wichtig beim Update
 
 Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
 
-[Download](https://github.com/semmara/inbox-vault/releases/tag/20)
-
 ## Version 19 – 29.11.2026
 
 Neu: Mailliste sortieren und filtern
@@ -64,8 +62,6 @@ Wichtig beim Update
 - Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
 
 Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
-
-[Download](https://github.com/semmara/inbox-vault/releases/tag/19)
 
 ## Version 18 – 29.11.2026
 
@@ -93,8 +89,6 @@ Wichtig beim Update
 
 Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
 
-[Download](https://github.com/semmara/inbox-vault/releases/tag/18)
-
 ## Version 17 – 29.11.2026
 
 Neu: Abgleich mit dem Server
@@ -118,8 +112,6 @@ Wichtig beim Update
 - Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
 
 Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
-
-[Download](https://github.com/semmara/inbox-vault/releases/tag/17)
 
 ## Version 16 – 29.11.2026
 
@@ -146,8 +138,6 @@ Keine Formatänderung: Archive aus Version 14 und 15 werden ohne Umwandlung weit
 
 Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
 
-[Download](https://github.com/semmara/inbox-vault/releases/tag/16)
-
 ## Version 15 – 29.11.2026
 
 **Wichtiges Sicherheitsupdate.** Wer mit Version 9 bis 14 Mails wiederherstellt, sollte vorher auf Version 15 aktualisieren.
@@ -168,8 +158,6 @@ Keine Formatänderung: Archive aus Version 14 werden ohne Umwandlung weiterverwe
 
 Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
 
-[Download](https://github.com/semmara/inbox-vault/releases/tag/15)
-
 ## Version 14 – 28.11.2026
 
 Version 13 gibt es nicht: Auf Version 12 folgt Version 14.
@@ -189,8 +177,6 @@ Wichtig beim Update: Beim ersten Start fragt die App, ob die Archive aktualisier
 
 Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
 
-[Download](https://github.com/semmara/inbox-vault/releases/tag/14)
-
 ## Version 12 – 28.11.2026
 
 Neu:
@@ -208,8 +194,6 @@ Wichtig beim Update: Beim ersten Start fragt die App, ob die Archive aktualisier
 
 Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
 
-[Download](https://github.com/semmara/inbox-vault/releases/tag/12)
-
 ## Version 11 – 28.11.2026
 
 Neu:
@@ -220,8 +204,6 @@ Neu:
 Wichtig beim Update: Beim ersten Start fragt die App, ob die Archive aktualisiert werden sollen (Archivformat 6). Vorher legt sie eine Kopie der Verwaltungsdaten an, die Mails selbst bleiben unverändert. Die Aktualisierung ist schnell; bei unverschlüsselten Archiven ändert sich nur die Formatnummer. Danach können Version 10 und älter diese Archive nicht mehr öffnen. Eine Time-Machine-Sicherung vor dem Update ist sinnvoll. Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
 
 Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
-
-[Download](https://github.com/semmara/inbox-vault/releases/tag/11)
 
 ## Version 10 – 28.11.2026
 
@@ -235,8 +217,6 @@ Neu:
 Geändert: Die App ist jetzt mit einem eigenen Zertifikat signiert. Weil es kein Apple-Entwicklerzertifikat ist, fragt macOS nach jedem Update einmal je Konto erneut nach dem Schlüsselbund-Zugriff. Wähle dann „Immer erlauben“.
 
 Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
-
-[Download](https://github.com/semmara/inbox-vault/releases/tag/10)
 
 ## Version 9 – 28.11.2026
 
@@ -259,15 +239,11 @@ Wichtig beim Update: Beim ersten Start fragt die App, ob das Archiv aktualisiert
 
 Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
 
-[Download](https://github.com/semmara/inbox-vault/releases/tag/9)
-
 ## Version 8 – 28.11.2026
 
 Behoben: Bei der Einrichtung eines Kontos hat macOS die Adresse beim Tippen teilweise automatisch groß geschrieben, z. B. nach einem Punkt. Inbox Vault schreibt Adressen jetzt immer klein und entfernt versehentliche Leerzeichen. Bei schon eingerichteten Konten zeigt die App die Adresse ebenfalls klein an. Gmail und iCloud unterscheiden bei Adressen nicht zwischen Groß- und Kleinschreibung, an Anmeldung und Sicherung ändert sich daher nichts. Gesicherte Daten bleiben unverändert.
 
 Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
-
-[Download](https://github.com/semmara/inbox-vault/releases/tag/8)
 
 ## Version 7 – 27.11.2026
 
@@ -286,8 +262,6 @@ Wichtig beim Update: Beim ersten Start fragt die App, ob das Archiv aktualisiert
 
 Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
 
-[Download](https://github.com/semmara/inbox-vault/releases/tag/7)
-
 ## Version 6 – 27.11.2026
 
 Neu: Analyse – wo steckt der Speicher?
@@ -305,8 +279,6 @@ Neu: Analyse – wo steckt der Speicher?
 
 Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
 
-[Download](https://github.com/semmara/inbox-vault/releases/tag/6)
-
 ## Version 5 – 27.11.2026
 
 Gesicherte Mails lesen und durchsuchen:
@@ -321,8 +293,6 @@ Beim ersten Start wird der Suchindex einmal neu aufgebaut. Die gesicherten Mails
 
 Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert, deshalb beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
 
-[Download](https://github.com/semmara/inbox-vault/releases/tag/5)
-
 ## Version 4 – 27.11.2026
 
 Gesicherte Mails werden jetzt geprüft:
@@ -335,8 +305,6 @@ Wichtig beim Update: Beim ersten Start bietet die App an, das Archiv zu aktualis
 
 Weiterhin macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
 
-[Download](https://github.com/semmara/inbox-vault/releases/tag/4)
-
 ## Version 3 – 27.11.2026
 
 Fehlerbehebung für große Postfächer:
@@ -344,8 +312,6 @@ Fehlerbehebung für große Postfächer:
 - Kontoeinrichtung: Lange Ordnerlisten in der Übersicht scrollen jetzt. Vorher waren bei vielen Ordnern die Knöpfe nicht mehr erreichbar.
 
 Weiterhin macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
-
-[Download](https://github.com/semmara/inbox-vault/releases/tag/3)
 
 ## Version 2 – 27.11.2026
 
@@ -360,8 +326,6 @@ Inbox Vault sichert jetzt deine Mails:
 
 Ab dieser Version ist macOS 15 (Sequoia) oder neuer nötig. Die App ist weiterhin nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
 
-[Download](https://github.com/semmara/inbox-vault/releases/tag/2)
-
 ## Version 1 – 26.11.2026
 
 Erstes Release von Inbox Vault – ein erster Blick auf die App:
@@ -371,5 +335,3 @@ Erstes Release von Inbox Vault – ein erster Blick auf die App:
 - Versionsanzeige in der Seitenleiste und im Über-Dialog
 
 Noch keine Sicherungsfunktion. Die App ist nicht notarisiert. Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
-
-[Download](https://github.com/semmara/inbox-vault/releases/tag/1)
