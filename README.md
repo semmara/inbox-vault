@@ -71,7 +71,7 @@ Außerdem: offline lesen und suchen (⌘F), Konversationen, Anhänge mit Quick L
 
 ## Voraussetzungen
 
-- Mac mit Apple Silicon, **macOS 15 (Sequoia)** oder neuer
+- Mac mit Apple Silicon oder Intel (Intel ab Version 21), **macOS 15 (Sequoia)** oder neuer
 - Gmail, iCloud Mail oder ein IMAP-Postfach mit verschlüsselter Verbindung (SSL/TLS)
 - Die App ist mit eigenem Zertifikat signiert, aber **nicht notarisiert** – macOS fragt beim ersten Start nach ([Anleitung](docs/app-oeffnen.md)).
 

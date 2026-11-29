@@ -1,5 +1,27 @@
 # Änderungen
 
+## Version 21 – 29.11.2026
+
+Neu: auch für Intel-Macs
+- Inbox Vault läuft jetzt auf Macs mit Apple Silicon **und** Intel, mit demselben Download. Voraussetzung bleibt macOS 15 oder neuer.
+- **Noch nicht auf einem echten Intel-Mac geprüft**, nur unter Rosetta: alle Kern-Tests, verschlüsselte Verbindungen und die App mit einem erfundenen Postfach. Rückmeldungen gern über Hilfe → „Feedback …“. Bis dahin gilt auf Intel-Macs besonders: erst Time Machine, dann löschen.
+
+Neu: Installation mit Anleitung
+- Das Fenster des DMG zeigt, wohin die App gezogen wird.
+- Dazu steht dort, wie du die App beim ersten Start freigibst („Dennoch öffnen“), auf Deutsch und Englisch, auch als Textdatei.
+
+Verbessert
+- Das Programm enthält keine Dateipfade des Rechners mehr, auf dem es gebaut wurde (Versionen 11 bis 20 enthielten sie). Deine Daten waren davon nie betroffen.
+
+Wichtig beim Update
+- Die Archive ändern sich nicht (Archivformat 9, Suchindex 5 wie in Version 17 bis 20).
+- Der Download ist größer als bisher (rund 21 statt 11 MB), weil er beide Prozessoren unterstützt.
+- Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/21)
+
 ## Version 20 – 29.11.2026
 
 Neu: Feedback direkt aus der App

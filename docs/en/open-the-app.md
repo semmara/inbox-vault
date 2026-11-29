@@ -6,6 +6,8 @@ Only allow the app if you downloaded it from the official release page of this r
 
 ## Steps
 
+Since version 21, these steps are also shown in the DMG window and included there as a text file.
+
 1. Drag Inbox Vault from the DMG into the **Applications** folder and try to open the app. macOS shows a warning. Close it.
 2. Open **System Settings** (Apple menu) and choose **“Privacy & Security”** in the sidebar.
 3. Scroll down to the **“Security”** section. The blocked app is named there. Click **“Open Anyway”**.

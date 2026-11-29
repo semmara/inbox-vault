@@ -6,6 +6,8 @@ Gib die App nur frei, wenn du sie von der offiziellen Release-Seite dieses Repos
 
 ## Schritte
 
+Ab Version 21 stehen diese Schritte auch im Fenster des DMG und als Textdatei darin.
+
 1. Ziehe Inbox Vault aus dem DMG in den Ordner **Programme** und versuche, die App zu öffnen. macOS zeigt eine Warnung. Schließe sie.
 2. Öffne die **Systemeinstellungen** (Apple-Menü) und wähle in der Seitenleiste **„Datenschutz & Sicherheit“**.
 3. Scrolle nach unten zum Bereich **„Sicherheit“**. Dort wird die blockierte App genannt. Klicke auf **„Dennoch öffnen“**.

@@ -11,7 +11,7 @@ wide: true
   <p class="lead">Inbox Vault backs up all your email to your Mac and verifies every message. Then you delete from Gmail selectively: the messages leave your Google storage but stay readable and searchable on your Mac – and can be put back at any time.</p>
   <p><a class="button" href="https://github.com/semmara/inbox-vault/releases/latest">Free download for macOS</a>
      <a class="button secondary" href="free-up-gmail-storage.html">How it works</a></p>
-  <p class="meta">macOS 15 or later · Apple silicon · also for iCloud and other IMAP providers · no account, no subscription, no tracking</p>
+  <p class="meta">macOS 15 or later · Apple silicon and Intel · also for iCloud and other IMAP providers · no account, no subscription, no tracking</p>
   <img class="shot only-light" src="../bilder/mails-en-light.png" alt="Inbox Vault with message list, an open invoice and the sidebar">
   <img class="shot only-dark" src="../bilder/mails-en-dark.png" alt="Inbox Vault in dark mode">
 </div>

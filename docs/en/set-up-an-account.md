@@ -5,7 +5,7 @@ Inbox Vault signs in with a password that is valid only for this app. You need i
 - [Gmail: Create an app password](gmail-app-password.md)
 - [iCloud: Create an app-specific password](icloud-app-password.md)
 
-Requirement since version 2: a Mac with Apple silicon and macOS 15 or later.
+Requirement: macOS 15 or later on a Mac with Apple silicon or, since version 21, with an Intel processor. So far, the Intel version has only been tested under Rosetta, not yet on an actual Intel Mac.
 
 ## Add an account in the app
 

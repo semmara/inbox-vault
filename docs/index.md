@@ -10,7 +10,7 @@ wide: true
   <p class="lead">Inbox Vault sichert alle deine Mails auf deinem Mac und prüft jede einzelne. Danach räumst du Gmail gezielt auf: Die Mails verschwinden aus dem Google-Speicher, bleiben aber auf deinem Mac lesbar, durchsuchbar – und lassen sich jederzeit zurücklegen.</p>
   <p><a class="button" href="https://github.com/semmara/inbox-vault/releases/latest">Kostenlos laden für macOS</a>
      <a class="button secondary" href="gmail-speicher-freigeben.html">So geht's</a></p>
-  <p class="meta">macOS 15 oder neuer · Mac mit Apple Silicon · auch für iCloud und andere IMAP-Anbieter · ohne Konto, ohne Abo, ohne Tracking</p>
+  <p class="meta">macOS 15 oder neuer · Apple Silicon und Intel · auch für iCloud und andere IMAP-Anbieter · ohne Konto, ohne Abo, ohne Tracking</p>
   <img class="shot only-light" src="bilder/mails-de-light.png" alt="Inbox Vault mit Mailliste, geöffneter Rechnung und Seitenleiste">
   <img class="shot only-dark" src="bilder/mails-de-dark.png" alt="Inbox Vault im dunklen Design">
 </div>
