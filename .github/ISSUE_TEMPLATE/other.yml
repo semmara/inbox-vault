@@ -1,6 +1,5 @@
 name: "Frage oder Sonstiges / Question or other"
 description: "Alles andere / Anything else"
-title: ""
 labels: ["question"]
 body:
   - type: markdown
