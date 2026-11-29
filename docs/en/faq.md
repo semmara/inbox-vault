@@ -71,3 +71,6 @@ It can't be recovered. Without the password, the backed-up messages can't be rea
 
 ## Does the app send data?
 No. There is no telemetry. The app only connects to your provider's mail server and checks GitHub for new versions (can be turned off). See [Privacy](privacy.md).
+
+## How can I suggest an idea or report a bug?
+Since version 20, in the app through **Help → “Feedback…”**, otherwise directly on [GitHub](https://github.com/semmara/inbox-vault/issues/new/choose). Both require a free GitHub account and are public: Please don’t include email addresses, message contents, passwords or screenshots showing them. What the app does is described under [Privacy](privacy.md).

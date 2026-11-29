@@ -71,3 +71,6 @@ Es lässt sich nicht wiederherstellen. Ohne Passwort sind die gesicherten Mails 
 
 ## Sendet die App Daten?
 Nein. Es gibt keine Telemetrie. Die App verbindet sich nur mit dem Mailserver deines Anbieters und prüft bei GitHub auf neue Versionen (abschaltbar). Siehe [Datenschutz](datenschutz.md).
+
+## Wie kann ich eine Idee vorschlagen oder einen Fehler melden?
+Ab Version 20 in der App über **Hilfe → „Feedback …“**, sonst direkt auf [GitHub](https://github.com/semmara/inbox-vault/issues/new/choose). Beides braucht ein kostenloses GitHub-Konto und ist öffentlich: Bitte keine E-Mail-Adressen, Mailinhalte, Passwörter oder Bildschirmfotos damit. Was die App dabei tut, steht im [Datenschutz](datenschutz.md).

@@ -115,6 +115,6 @@ wide: true
 
 <h2>Good to know</h2>
 
-- **Free**, a one-person project. Questions and bug reports are welcome as [GitHub issues](https://github.com/semmara/inbox-vault/issues).
+- **Free**, a one-person project. Ideas, questions and bug reports are welcome as [GitHub issues](https://github.com/semmara/inbox-vault/issues/new/choose) or, since version 20, in the app through **Help → “Feedback…”**.
 - **Not notarized:** The app is signed with its own certificate but not notarized by Apple, so macOS asks on first launch – [guide](open-the-app.html). After every update, macOS asks once per account for keychain access: choose “Always Allow”.
 - **Location:** `~/Library/Application Support/Inbox Vault/Konten/` – Time Machine backs it up. Because deleted messages are then only in the archive, a Time Machine backup of your Mac is important.

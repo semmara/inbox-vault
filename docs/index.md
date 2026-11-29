@@ -114,6 +114,6 @@ wide: true
 
 <h2>Gut zu wissen</h2>
 
-- **Kostenlos**, Einzelentwickler-Projekt. Fragen und Fehler gern als [Issue auf GitHub](https://github.com/semmara/inbox-vault/issues).
+- **Kostenlos**, Einzelentwickler-Projekt. Ideen, Fragen und Fehler gern als [Issue auf GitHub](https://github.com/semmara/inbox-vault/issues/new/choose) oder ab Version 20 in der App über **Hilfe → „Feedback …“**.
 - **Nicht notarisiert:** Die App ist mit einem eigenen Zertifikat signiert, aber nicht von Apple notarisiert. Darum fragt macOS beim ersten Start nach – [Anleitung](app-oeffnen.html). Nach jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
 - **Speicherort:** `~/Library/Application Support/Inbox Vault/Konten/` – Time Machine sichert mit. Weil gelöschte Mails danach nur noch im Archiv liegen, ist eine Time-Machine-Sicherung deines Macs wichtig.

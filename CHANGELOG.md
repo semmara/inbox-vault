@@ -1,5 +1,22 @@
 # Änderungen
 
+## Version 20 – 29.11.2026
+
+Neu: Feedback direkt aus der App
+- **Hilfe → „Feedback …“:** Idee, Verbesserungsvorschlag, Fehler oder Sonstiges auswählen, Kurztitel und Beschreibung eingeben, fertig.
+- „Weiter auf GitHub …“ öffnet das ausgefüllte Formular im Browser. Abgeschickt wird es dort von dir mit deinem GitHub-Konto. **Inbox Vault sendet nichts selbst.**
+- Angehängt werden auf Wunsch nur App- und macOS-Version, nie Konten, Adressen, Ordner oder Protokolle.
+- Was du auf GitHub schreibst, ist öffentlich. Sieht der Text nach einer E-Mail-Adresse, einem App-Passwort oder einem Pfad mit Benutzernamen aus, fragt die App vorher nach.
+- Auf GitHub gibt es jetzt Formulare für Ideen, Fehler und Fragen, auf Deutsch und Englisch.
+
+Wichtig beim Update
+- Die Archive ändern sich nicht (Archivformat 9, Suchindex 5 wie in Version 17 bis 19).
+- Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/20)
+
 ## Version 19 – 29.11.2026
 
 Neu: Mailliste sortieren und filtern
