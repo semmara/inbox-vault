@@ -53,7 +53,7 @@ wide: true
 <div class="feature reverse">
   <div class="text">
     <h3>Aus Gmail löschen – sicher, mit Vorschau</h3>
-    <p>Nur gesicherte und geprüfte Mails, unmittelbar vorher noch einmal mit Datei und Server verglichen. Danach liegen sie nur noch im Archiv auf deinem Mac – und lassen sich jederzeit zurücklegen. Jeder Lauf steht im Löschprotokoll; nichts passiert automatisch.</p>
+    <p>Nur gesicherte und geprüfte Mails, unmittelbar vorher noch einmal mit Datei und Server verglichen. Danach liegen sie nur noch im Archiv auf deinem Mac – und lassen sich jederzeit zurücklegen. Jeder Lauf steht im Löschprotokoll. Automatisch passiert das nur, wenn du es einschaltest: ab Version 22 nach einer Regel („Mails älter als …“), die du nach einer Vorschau bestätigst.</p>
     <p><a href="aufraeumen.html">Speicher freigeben</a></p>
   </div>
   <img src="bilder/cleanup-de-light.png" alt="Vorschau vor dem Löschen aus Gmail">

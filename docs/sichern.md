@@ -18,15 +18,35 @@ Während der ersten Sicherung empfiehlt ein Hinweis auf der Seite „Sicherung�
 
 ## Automatisch sichern (ab Version 16)
 
-Solange Inbox Vault läuft, sichert die App neue Mails von selbst. Unter **Einstellungen** (⌘,) → **„Sicherung“** → **„Automatisch sichern:“** wählst du **„Aus“**, **„Beim Start der App“**, **„Stündlich“** oder **„Täglich“** (Standard).
+Solange Inbox Vault läuft, sichert die App neue Mails von selbst. Ab Version 22 stellst du **„Automatisch sichern:“** **für jedes Konto einzeln** auf der Seite **„Sicherung“** ein. Du wählst **„Aus“**, **„Beim Start der App“**, **„Stündlich“** oder **„Täglich“** (Standard, auch für neue Konten). Die bisherige Einstellung wird für alle Konten übernommen. In Version 16 bis 21 galt eine gemeinsame Einstellung unter **Einstellungen** (⌘,) → **„Sicherung“**.
 
-- Es ist dieselbe nur lesende Sicherung wie „Jetzt sichern“. Gelöscht wird dabei nie etwas.
+- Es ist dieselbe nur lesende Sicherung wie „Jetzt sichern“. Gelöscht wird dabei nichts, außer du hast ab Version 22 für dieses Konto [„Automatisch löschen“](aufraeumen.md#automatisch-löschen-ab-version-22) eingeschaltet. „Aus“ schaltet beides aus: Die App fragt dann nach und schaltet mit **„Beides ausschalten“** auch „Automatisch löschen“ aus.
 - Ein Konto nach dem anderen, nicht über teure Verbindungen und nicht, während etwas anderes läuft oder ein Dialog offen ist.
 - Scheitert die Verbindung, versucht es die App nach einer Stunde erneut. Wird die Anmeldung abgelehnt, wartet sie auf dich.
 - Gesperrte [verschlüsselte](verschluesselung.md) Konten werden ausgelassen.
 - Bis Version 15 wurde nur gesichert, wenn du auf „Jetzt sichern“ geklickt hast.
 
 **Warnung:** Wurde ein Konto seit 7 Tagen nicht vollständig gesichert, steht auf der Seite „Sicherung“ ein Hinweis, und die Seitenleiste zeigt ein Warnsymbol.
+
+## Mitteilungen (ab Version 22)
+
+Bei wichtigen Ereignissen zeigt macOS eine Mitteilung, auch wenn Inbox Vault im Hintergrund läuft:
+
+- Anmeldung abgelehnt,
+- Sicherung veraltet oder nicht möglich,
+- viele Mails vom Server verschwunden,
+- Probleme im Archiv,
+- automatisches Löschen angehalten,
+- nach jedem automatischen Löschen, das etwas gelöscht hat (einzeln abschaltbar).
+
+So funktioniert es:
+
+- Je Ereignis gibt es **eine** Mitteilung. Erneut meldet sich die App nur, wenn es schlimmer wird (eine veraltete Sicherung wöchentlich). Ist das Ereignis behoben, verschwindet die Mitteilung.
+- Ein Klick öffnet die passende Seite.
+- Es gibt sie nur, **solange Inbox Vault läuft**. Sie entstehen nur auf deinem Mac; es gibt keinen Push-Dienst.
+- Sie nennen nur den **Anbieter**, keine Adresse und keine Mail, denn sie können auf dem Sperrbildschirm erscheinen.
+- macOS fragt einmal um Erlaubnis. Lehnst du ab, erscheint in den Einstellungen ein Hinweis mit „Systemeinstellungen öffnen …“.
+- Abschalten: **Einstellungen** → **„Allgemein“** → **„Mitteilungen bei wichtigen Ereignissen“**. Darunter steht **„Auch nach jedem automatischen Löschen“**. Beide sind standardmäßig an.
 
 ## Abgleich mit dem Server (ab Version 17)
 
@@ -76,7 +96,7 @@ Ab Version 4 prüft Inbox Vault die neu gesicherten Mails automatisch (Prüfsumm
 
 Nichts. Für die Sicherung verbindet sich Inbox Vault nur lesend. Es wird nichts verschoben oder gelöscht, und auch der Gelesen-Status deiner Mails bleibt unverändert.
 
-Nur wenn du selbst **Speicher freigibst**, verschiebt die App die von dir ausgewählten Mails in den Papierkorb des Anbieters und löscht sie ab Version 14 im Standard dort sofort endgültig, über eine eigene Verbindung und erst nach einer Vorschau. Siehe [Speicher freigeben](aufraeumen.md).
+Nur wenn du selbst **Speicher freigibst**, verschiebt die App die von dir ausgewählten Mails in den Papierkorb des Anbieters und löscht sie ab Version 14 im Standard dort sofort endgültig, über eine eigene Verbindung und erst nach einer Vorschau. Ab Version 22 tut sie das auch von selbst, aber nur, wenn du für ein Konto [„Automatisch löschen“](aufraeumen.md#automatisch-löschen-ab-version-22) mit einer Regel bestätigt hast. Siehe [Speicher freigeben](aufraeumen.md).
 
 ## Wo liegen die Mails?
 

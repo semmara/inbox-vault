@@ -44,7 +44,7 @@ Der Schalter **„Nur Mails auf dem Server“** blendet Mails aus, die nur noch 
 
 ### 3. Aus Gmail löschen – mit Vorschau
 
-Wähle in der Analyse eine Zeile und klicke auf **„Aus Gmail löschen …“**. Alternativ wählst du Mails in einer Liste (⌘-Klick für mehrere) oder stellst unter **„Speicher freigeben“** eine Regel ein, z. B. „Mails älter als 3 Jahre“, und klickst auf **„Regel anwenden …“**. Vor jedem Schritt siehst du eine Vorschau mit Anzahl, Größe und Ziel. Der Standardknopf ist **„Abbrechen“**; der rote Knopf heißt **„N aus Gmail löschen“**. Die Regel läuft nie automatisch.
+Wähle in der Analyse eine Zeile und klicke auf **„Aus Gmail löschen …“**. Alternativ wählst du Mails in einer Liste (⌘-Klick für mehrere) oder stellst unter **„Speicher freigeben“** eine Regel ein, z. B. „Mails älter als 3 Jahre“ (ab Version 22 auch in Tagen, Wochen oder Monaten, mindestens 30 Tage), und klickst auf **„Regel anwenden …“**. Vor jedem Schritt siehst du eine Vorschau mit Anzahl, Größe und Ziel. Der Standardknopf ist **„Abbrechen“**; der rote Knopf heißt **„N aus Gmail löschen“**. Die Regel läuft nur, wenn du es auslöst – oder ab Version 22, wenn du „Automatisch löschen“ für das Konto eingeschaltet hast (standardmäßig aus, siehe [Automatisch löschen](aufraeumen.md#automatisch-löschen-ab-version-22)).
 
 ![Vorschau vor dem Löschen aus Gmail](bilder/cleanup-de-light.png)
 
@@ -77,6 +77,6 @@ Gelöschte Mails bleiben in Inbox Vault vollständig erhalten:
 - Jeder Lauf steht im **Löschprotokoll** (Seite „Speicher freigeben“).
 - Das Archiv liegt in deinem Benutzerordner. **Time Machine** sichert es mit; das ist jetzt besonders wichtig, weil gelöschte Mails nur noch dort liegen. Auf Wunsch ist das Archiv [verschlüsselt](verschluesselung.md).
 
-**Tipp:** Ab Version 16 sichert Inbox Vault neue Mails von selbst, solange die App läuft (standardmäßig täglich, siehe [Sichern](sichern.md)). In Version 15 und älter musst du dafür auf „Jetzt sichern“ klicken. Danach kannst du später wieder Speicher freigeben.
+**Tipp:** Ab Version 16 sichert Inbox Vault neue Mails von selbst, solange die App läuft (standardmäßig täglich; ab Version 22 stellst du das je Konto auf der Seite „Sicherung“ ein, siehe [Sichern](sichern.md)). In Version 15 und älter musst du dafür auf „Jetzt sichern“ klicken. Danach kannst du später wieder Speicher freigeben.
 
 Siehe auch: [Häufige Fragen](faq.md), [Datenschutz](datenschutz.md).

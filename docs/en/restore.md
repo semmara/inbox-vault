@@ -56,7 +56,7 @@ If the same message (same Message-ID and size) is already in the destination fol
 
 ### Messages that are still in the Trash
 
-Messages in the provider's Trash are **not moved back**, but added again as a copy. The old version stays in the Trash until you empty it (with Gmail, Google empties the Trash automatically after 30 days). Emptying then deletes only this old version.
+Messages in the provider's Trash are **not moved back**, but added again as a copy. With Gmail, in our tests the old version disappeared from the Trash as soon as the same message had been put back (observed with a Gmail test account). With other providers, it can stay there until the Trash is emptied. Emptying then deletes only this old version.
 
 ### What is excluded
 

@@ -1,5 +1,41 @@
 # Änderungen
 
+## Version 22 – 30.11.2026
+
+Neu: Automatisch löschen (standardmäßig aus)
+- Unter „Speicher freigeben“ lässt sich die Regel „Mails älter als …“ je Konto automatisch anwenden: nach jeder Sicherung, stündlich, täglich, wöchentlich oder monatlich, solange Inbox Vault läuft. Das Alter geht jetzt in Tagen, Wochen, Monaten oder Jahren, mindestens 30 Tage.
+- **Einschalten nur nach Vorschau und Bestätigung.** Danach löscht die App ohne weitere Rückfrage. Änderst du die Regel, ist die Automatik aus, bis du neu bestätigst.
+- **Jedes Mal erst sichern, prüfen und mit dem Server abgleichen, dann löschen.** Gelöscht wird wie bei „Regel anwenden …“, also nach der Einstellung „Gelöschte Mails“: sofort endgültig (Standard) oder in den Papierkorb. Im Archiv bleibt alles erhalten.
+- **Nie automatisch gelöscht:** Mails mit Stern, Entwürfe, zurückgeholte oder wiederhergestellte Mails und solche, die erst seit weniger als 7 Tagen im Archiv oder vor weniger als 30 Tagen an einem anderen Ort waren.
+- **Bremse:** Wären es auf einmal mehr als 500 Mails oder (ab 50) mehr als 10 % des Kontos, löscht die App nichts und fragt dich. Sie hält auch an, wenn viele Mails vom Server verschwunden sind, das Postfach der Regel fehlt oder ein Ergebnis unklar ist.
+- **Zähler:** „Beim nächsten Lauf“ zeigt, wie viele Mails voraussichtlich gelöscht werden und wann.
+- Das Löschprotokoll kennzeichnet automatische Läufe.
+
+Geändert: Automatisch sichern je Konto
+- „Automatisch sichern“ stellst du jetzt für jedes Konto einzeln auf der Seite „Sicherung“ ein. Deine bisherige Einstellung wird für alle Konten übernommen.
+- Automatisch gelöscht wird nur, wenn das Konto auch automatisch gesichert wird. „Aus“ schaltet beides aus.
+
+Neu: Mitteilungen von macOS
+- Bei wichtigen Ereignissen: Anmeldung abgelehnt, Sicherung veraltet oder nicht möglich, viele Mails vom Server verschwunden, Probleme im Archiv, automatisches Löschen angehalten. Auch nach jedem automatischen Löschen, das lässt sich einzeln abschalten.
+- Sie entstehen nur auf deinem Mac und nennen nur den Anbieter, keine Adressen und keine Mails. macOS fragt einmal um Erlaubnis. Abschaltbar unter Einstellungen → „Allgemein“.
+
+Verbessert
+- Fehlt das Postfach einer Regel, gilt sie für keine Mail mehr. Bisher galt sie dann für alle Mails (von der Vorschau abgefangen).
+- Einstellungen: mehr Rand links und rechts.
+
+Geprüft und nicht geprüft
+- Das automatische Löschen ist mit einem Gmail-Testkonto geprüft, nicht mit iCloud und anderen Anbietern. Dort gilt besonders: erst Time Machine, dann einschalten, und lieber mit der Einstellung „In den Papierkorb legen“ beginnen.
+- In einem von mehreren Testläufen blieben drei Mails, die kurz zuvor zurückgeholt worden waren, beim endgültigen Löschen im Papierkorb. Verloren ging nichts. Die Ursache ist nicht bekannt, und es ließ sich nicht wiederholen.
+- macOS 15, VoiceOver und ein echter Intel-Mac sind für diese Version nicht geprüft.
+
+Wichtig beim Update
+- Nach dem Update fragt die App, ob die Archive aktualisiert werden sollen (Archivformat 10). Es ändert sich nur die Formatnummer, die Mails bleiben unverändert. Danach können Version 21 und älter diese Archive nicht mehr öffnen. Eine Time-Machine-Sicherung vorher ist sinnvoll. Der Suchindex bleibt bei Version 5.
+- Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer, Apple Silicon und Intel. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/22)
+
 ## Version 21 – 29.11.2026
 
 Neu: auch für Intel-Macs

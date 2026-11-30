@@ -7,7 +7,7 @@ Es sichert und prüft zuerst alle Mails auf deinem Mac. Danach löschst du gezie
 Inbox Vault löscht nur Mails, die gesichert und geprüft sind, und vergleicht jede unmittelbar vorher noch einmal mit Datei und Server. Was nicht passt, bleibt auf dem Server. Im Standard werden die Mails zuerst in den Papierkorb verschoben und genau diese dann dort endgültig gelöscht; danach liegen sie nur noch im Archiv auf deinem Mac. Wer lieber den Papierkorb nutzt (30 Tage zurückholbar), stellt das unter Einstellungen → „Sicherung“ → „Gelöschte Mails“ um. Die gesicherten `.eml`-Dateien werden nie verändert. Sichere deinen Mac zusätzlich mit Time Machine, denn gelöschte Mails liegen danach nur noch im Archiv. Details: [Speicher freigeben](aufraeumen.md).
 
 ## Werden Mails automatisch gelöscht, wenn sie älter als X sind?
-Nein. Die Regel „Mails älter als N Jahre“ (Seitenleiste → „Speicher freigeben“) läuft nie automatisch, sondern nur, wenn du „Regel anwenden …“ klickst und die Vorschau bestätigst.
+Nur, wenn du es einschaltest (ab Version 22). Die Regel „Mails älter als …“ (Seitenleiste → „Speicher freigeben“) läuft sonst nur, wenn du „Regel anwenden …“ klickst und die Vorschau bestätigst. Mit „Automatisch löschen“ (standardmäßig aus, nur nach Vorschau und Bestätigung, nur bei automatisch gesicherten Konten) wendet die App die Regel je Konto von selbst und ohne weitere Rückfrage an, aber jedes Mal erst nach einer vollständigen, geprüften Sicherung mit Abgleich. Siehe [Automatisch löschen](aufraeumen.md#automatisch-löschen-ab-version-22).
 
 ## Wie finde ich in Gmail gelöschte Mails im Archiv?
 In Inbox Vault sind sie weiter les- und durchsuchbar. In der Liste und in der Mailansicht steht **„Nur noch im Archiv“** (Archiv-Symbol) bei Mails, die endgültig vom Server gelöscht sind, und **„Im Papierkorb des Servers“** (Papierkorb-Symbol) bei Mails, die noch im Papierkorb liegen. In der Analyse zeigt der Schalter „Nur Mails auf dem Server“, was noch bei Gmail liegt. Siehe [Mails lesen](lesen.md).
@@ -37,7 +37,7 @@ Auf deinem Mac unter `~/Library/Application Support/Inbox Vault/Konten/<Adresse>
 Ja. Jede Mail ist eine normale .eml-Datei. Außerdem kannst du als mbox exportieren (z. B. für Apple Mail oder Thunderbird): [Wiederherstellen und exportieren](wiederherstellen.md). Ein verschlüsseltes Archiv öffnest du per Doppelklick: [Verschlüsselung](verschluesselung.md).
 
 ## Löscht Inbox Vault Mails?
-Nur, wenn du selbst Speicher freigibst („Aus Gmail löschen …“), und nur gesicherte und geprüfte Mails, nach einer Vorschau. Im Standard (ab Version 14) werden sie auf dem Server endgültig gelöscht und liegen nur noch im Archiv; auf Wunsch legt die App sie stattdessen nur in den Papierkorb. Andere Mails im Papierkorb fasst sie nie an. Siehe [Speicher freigeben](aufraeumen.md).
+Nur, wenn du selbst Speicher freigibst („Aus Gmail löschen …“) oder ab Version 22 „Automatisch löschen“ für ein Konto eingeschaltet hast, und nur gesicherte und geprüfte Mails. Von Hand siehst du jedes Mal eine Vorschau, bei „Automatisch löschen“ nur beim Einschalten. Im Standard (ab Version 14) werden sie auf dem Server endgültig gelöscht und liegen nur noch im Archiv; auf Wunsch legt die App sie stattdessen nur in den Papierkorb. Andere Mails im Papierkorb fasst sie nie an. Siehe [Speicher freigeben](aufraeumen.md).
 
 ## Kann ich gelöschte Mails zurückholen?
 Ja, solange die Mail im Archiv liegt: Mit „Wiederherstellen“ legt die App sie ins Postfach zurück. Siehe [Wiederherstellen](wiederherstellen.md).
@@ -58,7 +58,10 @@ Wenn sich das Archivformat ändert, fragt die App beim ersten Start nach. Vorher
 Im Archiv bleiben sie immer erhalten. Ab Version 17 bemerkt die App das: Gelöschte Mails erscheinen unter „Extern gelöscht“, geänderte Labels werden nachgezogen. Verschwinden auffällig viele, gibt es einen Alarm. Bis Version 16 galten selbst gelöschte Mails weiter als „auf dem Server“. Siehe [Sichern](sichern.md).
 
 ## Sichert die App neue Mails von selbst?
-Ab Version 16 ja, solange sie läuft: standardmäßig täglich, einstellbar unter Einstellungen → „Sicherung“. Auf Wunsch läuft sie mit einem Symbol in der Menüleiste auch ohne Fenster. Bis Version 15 wird nur gesichert, wenn du auf „Jetzt sichern“ klickst. Siehe [Sichern](sichern.md).
+Ab Version 16 ja, solange sie läuft: standardmäßig täglich. Ab Version 22 stellst du das je Konto auf der Seite „Sicherung“ ein (in Version 16 bis 21 gemeinsam unter Einstellungen → „Sicherung“). Auf Wunsch läuft sie mit einem Symbol in der Menüleiste auch ohne Fenster. Bis Version 15 wird nur gesichert, wenn du auf „Jetzt sichern“ klickst. Siehe [Sichern](sichern.md).
+
+## Zeigt die App Mitteilungen?
+Ab Version 22 ja, bei wichtigen Ereignissen: Anmeldung abgelehnt, Sicherung veraltet oder nicht möglich, viele Mails vom Server verschwunden, Probleme im Archiv, automatisches Löschen angehalten. Sie entstehen nur auf deinem Mac und nennen nur den Anbieter, keine Adressen und keine Mails. macOS fragt einmal um Erlaubnis; abschaltbar unter Einstellungen → „Allgemein“. Siehe [Mitteilungen](sichern.md#mitteilungen-ab-version-22).
 
 ## Sichert die App über Hotspot oder Mobilfunk?
 Nein, dort wartet die Sicherung, bis eine normale Verbindung besteht. Mit „Trotzdem sichern“ startest du sie dennoch. Siehe [Sichern](sichern.md).

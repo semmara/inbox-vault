@@ -1,6 +1,6 @@
 # Free up storage (delete messages from Gmail)
 
-Since version 14, the feature is called **“Free Up Storage”** (up to version 12 “Clean Up”). With it, Inbox Vault deletes selected messages on the server so that storage is freed at your provider. Before that, the messages must be [backed up](back-up.md) and [verified](verify.md). The archive on your Mac stays complete.
+Since version 14, the feature is called **“Free Up Storage”** (up to version 12 “Clean Up”). With it, Inbox Vault deletes selected messages on the server so that storage is freed at your provider. Before that, the messages must be [backed up](back-up.md) and [verified](verify.md). The archive on your Mac stays complete. The app deletes automatically only if you turn that on yourself, since version 22 (see [Delete automatically](#delete-automatically-since-version-22)).
 
 Mainly want to free up Gmail storage? The guide [Free up Gmail storage](free-up-gmail-storage.md) takes you from backing up to the finished result.
 
@@ -8,7 +8,7 @@ Mainly want to free up Gmail storage? The guide [Free up Gmail storage](free-up-
 
 ## Before the first deletion: update the archive
 
-When you first start a new version, the app asks whether to update the archive if the archive format has changed. Before that, it makes a copy of the management data. Your messages stay unchanged. With version 14, archive format 8 applies: The search index is rebuilt once (this can take a while for large archives), and version 12 and earlier can no longer open these archives afterwards. With version 17, archive format 9 applies; version 16 and earlier can no longer open these archives afterwards. The old app tells you this and explains why. A Time Machine backup beforehand makes sense.
+When you first start a new version, the app asks whether to update the archive if the archive format has changed. Before that, it makes a copy of the management data. Your messages stay unchanged. With version 14, archive format 8 applies: The search index is rebuilt once (this can take a while for large archives), and version 12 and earlier can no longer open these archives afterwards. With version 17, archive format 9 applies; version 16 and earlier can no longer open these archives afterwards. With version 22, archive format 10 applies: Only the format number changes, and version 21 and earlier can no longer open these archives afterwards. The old app tells you this and explains why. A Time Machine backup beforehand makes sense.
 
 ## The “Deleted messages” setting
 
@@ -25,15 +25,15 @@ You have three ways:
 
 - **In the analysis:** Choose a row (sender, domain, mailbox, year, newsletter, large messages …) and click **“Delete from Gmail …”**. For large messages, the button is called **“Delete All … or Larger from Gmail …”**. See [Analysis](analysis.md).
 - **In a message list:** Choose one or more messages or conversations (several with ⌘-click or ⇧-click; chosen conversations always count with all their messages) and click the delete button in the toolbar or press **⌘⌫**. For a list that you opened from the analysis, there is also **“Delete All from Gmail …”**.
-- **With a rule:** In the sidebar, each account has the **“Free Up Storage”** item. There, set “Messages older than N years” and choose whether the rule applies to **“All Mail”** or to one mailbox. Then click **“Apply Rule …”**. The preview opens. The rule is saved but **never runs automatically**; it only runs when you trigger it.
+- **With a rule:** In the sidebar, each account has the **“Free Up Storage”** item. There, set “Messages older than …” and choose whether the rule applies to **“All Mail”** or to one mailbox. Since version 22, you enter the age in **days, weeks, months or years**, at least 30 days (up to version 21, in years only). Then click **“Apply Rule …”**. The preview opens. The rule is saved and runs **only when you trigger it**, unless you turn on [“Delete automatically”](#delete-automatically-since-version-22) (since version 22). If the rule’s mailbox is missing (since version 22), the rule applies to no message.
 
 For iCloud, the buttons are called “Delete from iCloud …”; for [custom IMAP servers](custom-imap-server.md), “Delete from the Mailbox …”.
 
-![“Free Up Storage” page with the rule “Messages older than N years” and the Deletion Log](../bilder/cleanup-page-en-light.png)
+![“Free Up Storage” page with the rule “Messages older than …” and the Deletion Log](../bilder/cleanup-page-en-light.png)
 
 ## Preview
 
-Before anything happens, Inbox Vault shows a preview with the title **“Delete from Gmail”**:
+Before anything happens when you delete by hand, Inbox Vault shows a preview with the title **“Delete from Gmail”**:
 
 - number and size of the messages,
 - the mailboxes affected,
@@ -57,7 +57,7 @@ Flagged messages are excluded by default. With the **“Include flagged messages
 - In Gmail, a message thereby leaves all its labels.
 - If an [alarm for unusual loss](back-up.md) is open (since version 17), deleting is blocked until you have answered.
 - Right before deleting, the app saves the current labels and flags (since version 17). If that fails, the message stays on the server.
-- For backing up, Inbox Vault still connects read-only. Only for deleting does the app open a connection of its own, which can only move the selected messages and delete exactly those messages in the Trash.
+- For backing up, Inbox Vault still connects read-only. Only for deleting does the app open a connection of its own, which can only move the selected messages (or those covered by the rule you turned on) and delete exactly those messages in the Trash.
 
 ## Stop during deletion
 
@@ -91,7 +91,50 @@ After the deletion, Inbox Vault shows:
 
 ## Deletion Log
 
-Every run is recorded in the archive, in the file `log/cleanup.jsonl` in the account folder. On the **“Free Up Storage”** page, you see the runs as an expandable list. Since version 19, each run shows how many messages were **permanently deleted** (only in the archive), **moved to the Trash**, or have an **unknown outcome** (connection interrupted). Up to version 18, it only said “deleted” and always named the Trash, even after permanent deletion. With **“Show in Finder”**, you open the folder.
+Every run is recorded in the archive, in the file `log/cleanup.jsonl` in the account folder. On the **“Free Up Storage”** page, you see the runs as an expandable list. Since version 19, each run shows how many messages were **permanently deleted** (only in the archive), **moved to the Trash**, or have an **unknown outcome** (connection interrupted). Up to version 18, it only said “deleted” and always named the Trash, even after permanent deletion. With **“Show in Finder”**, you open the folder. Since version 22, runs of the automatic deletion are marked **“Automatic”** in the log.
+
+## Delete automatically (since version 22)
+
+If you like, Inbox Vault applies the rule “Messages older than …” by itself for each account. This is **off by default**. You turn it on on the **“Free Up Storage”** page in the “Rule” section with **“Delete automatically”**.
+
+**Requirements and turning it on**
+
+- The account must be **backed up automatically** (“Backup” page, see [Back up](back-up.md)). Otherwise the switch is locked. If you later set “Back up automatically” to “Off”, the app asks and, with **“Turn Off Both”**, also turns off automatic deletion. You can turn it on again only here, after a new preview.
+- You can turn it on **only after a preview and a confirmation** (“Turn on automatic deletion?”). Your consent applies only to the rule you confirmed: **Any change to the rule turns the automatic deletion off** until you confirm again.
+- If the rule currently affects too many messages at once (see “Brake”), you can’t turn it on. Delete them first with “Apply Rule …”.
+
+**When it runs**
+
+- Under **“Frequency”**, choose **“After every backup”**, **“Hourly”**, **“Daily”** (default), **“Weekly”** or **“Monthly”**.
+- It runs only **while Inbox Vault is running**. Without a window, this works with the [menu bar icon](back-up.md#menu-bar-icon-since-version-16).
+- The first run follows shortly after you turn it on, with “After every backup” after the next backup. From then on, the app deletes **without asking again**.
+- **Every time: back up, verify and compare with the server first, then delete.** If the backup is not complete, the comparison failed, the archive could not be verified without errors, or your Mac’s date is more than 90 days after the newest message, the app skips the run and tries again later.
+
+**What is deleted**
+
+- The [“Deleted messages”](#the-deleted-messages-setting) setting **at the time of the run** applies: permanently right away (default) or Trash, exactly as with “Apply Rule …”. For iCloud and other providers that have not been tested (see below), it is best to start with **“Move to Trash”**.
+- The age counts from the **date received according to the server**.
+- **Never deleted automatically:** starred messages, drafts, messages you brought back or restored, and those that have been in the archive for less than 7 days or were in another place less than 30 days ago. On top of that come the same checks as for deleting by hand (backed up, verified, compared with the server).
+- Everything stays in the archive.
+
+**Counter**
+
+- While automatic deletion is off or paused, **“Currently affected”** shows how many messages the rule for automatic deletion applies to right now.
+- While it is on, **“In the next run”** shows how many messages will **probably** be deleted, and when. The actual number can differ, for example because new messages arrive or the comparison turns out differently.
+
+**Brake and pausing**
+
+- If it would be **more than 500 messages** at once or (from 50 messages) **more than 10% of the account**, the app deletes nothing and asks you.
+- It also pauses if an unusual number of messages disappeared from the server (see [Alarm for unusual loss](back-up.md#alarm-for-unusual-loss-since-version-17)), the rule’s mailbox is missing, a result is unclear, deleting failed, or the deletion log or restore log is incomplete.
+- You then see **“Automatic deletion paused”** with the reason. **“Review and Resume …”** opens the preview again; it continues only after you confirm.
+- **Skipped** runs (backup incomplete, comparison failed and the like) are different: The app doesn’t wait for you but tries again next time. The reason is shown on the page as “Skipped last time: …”.
+
+**Settings and archive**
+
+- The rule and the automatic deletion settings (also “Back up automatically” per account) are stored in the **settings on this Mac**, not in the archive. An archive copied to another Mac therefore **never deletes by itself**.
+- macOS shows a notification when deletion is paused, and after every run that deleted something. Both can be turned off (see [Notifications](back-up.md#notifications-since-version-22)).
+
+**Tested and not tested:** Automatic deletion was tested with a Gmail test account, **not** with iCloud or other providers. For those, first back up your Mac with **Time Machine** and start with “Move to Trash”. In one of several test runs, three messages that had been brought back shortly before stayed in the Trash during permanent deletion. Nothing was lost; the cause is unknown, and it could not be reproduced.
 
 ## Custom IMAP servers
 

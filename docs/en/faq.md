@@ -7,7 +7,7 @@ It first backs up and verifies all your messages on your Mac. Afterwards you del
 Inbox Vault only deletes messages that are backed up and verified, and compares each one against the file and the server once more right before. Anything that doesn't match stays on the server. By default, the messages are first moved to the Trash and then exactly those messages are permanently deleted there; afterwards they are only in the archive on your Mac. If you prefer to use the Trash (recoverable for 30 days), change this under Settings → “Backup” → “Deleted messages”. The backed-up `.eml` files are never modified. Also back up your Mac with Time Machine, because deleted messages are then only in the archive. Details: [Free up storage](free-up-storage.md).
 
 ## Are messages deleted automatically when they are older than X?
-No. The rule “Messages older than N years” (sidebar → “Free Up Storage”) never runs automatically, only when you click “Apply Rule …” and confirm the preview.
+Only if you turn it on (since version 22). Otherwise, the rule “Messages older than …” (sidebar → “Free Up Storage”) runs only when you click “Apply Rule …” and confirm the preview. With “Delete automatically” (off by default, only after a preview and confirmation, only for automatically backed-up accounts), the app applies the rule by itself for each account without asking again, but each time only after a complete, verified backup with a comparison. See [Delete automatically](free-up-storage.md#delete-automatically-since-version-22).
 
 ## How do I find messages deleted from Gmail in the archive?
 In Inbox Vault they stay readable and searchable. In the list and in the message view, **“Only in the archive”** (archive symbol) appears on messages that have been permanently deleted from the server, and **“In the server's Trash”** (Trash symbol) on messages that are still in the Trash. In the analysis, the switch “Only messages on the server” shows what is still in Gmail. See [Read messages](read.md).
@@ -37,7 +37,7 @@ On your Mac under `~/Library/Application Support/Inbox Vault/Konten/<address>/` 
 Yes. Every message is a normal .eml file. You can also export as mbox (e.g. for Apple Mail or Thunderbird): [Restore and export](restore.md). You open an encrypted archive by double-clicking it: [Encryption](encryption.md).
 
 ## Does Inbox Vault delete messages?
-Only when you free up storage yourself (“Delete from Gmail …”), and only backed-up and verified messages, after a preview. By default (since version 14) they are permanently deleted on the server and are only in the archive; if you prefer, the app moves them to the Trash only. It never touches other messages in the Trash. See [Free up storage](free-up-storage.md).
+Only when you free up storage yourself (“Delete from Gmail …”) or, since version 22, have turned on “Delete automatically” for an account, and only backed-up and verified messages. By hand, you see a preview every time; with “Delete automatically”, only when you turn it on. By default (since version 14) they are permanently deleted on the server and are only in the archive; if you prefer, the app moves them to the Trash only. It never touches other messages in the Trash. See [Free up storage](free-up-storage.md).
 
 ## Can I get deleted messages back?
 Yes, as long as the message is in the archive: With “Restore”, the app puts it back into the mailbox. See [Restore](restore.md).
@@ -58,7 +58,10 @@ If the archive format changes, the app asks on first launch. Before that, it mak
 They always stay in the archive. Since version 17, the app notices this: Deleted messages appear under “Deleted elsewhere”, and changed labels are brought up to date. If an unusually large number disappear, there is an alarm. Up to version 16, messages you deleted yourself still counted as “on the server”. See [Back up](back-up.md).
 
 ## Does the app back up new messages by itself?
-Since version 16, yes, as long as it is running: daily by default, adjustable under Settings → “Backup”. If you like, it also runs without a window, with an icon in the menu bar. Up to version 15, it only backs up when you click “Back Up Now”. See [Back up](back-up.md).
+Since version 16, yes, as long as it is running: daily by default. Since version 22, you set this for each account on the “Backup” page (in versions 16 to 21, one shared setting under Settings → “Backup”). If you like, it also runs without a window, with an icon in the menu bar. Up to version 15, it only backs up when you click “Back Up Now”. See [Back up](back-up.md).
+
+## Does the app show notifications?
+Since version 22, yes, for important events: sign-in rejected, backup out of date or not possible, many messages gone from the server, problems in the archive, automatic deletion paused. They are created only on your Mac and name only the provider, no addresses and no messages. macOS asks for permission once; you can turn them off under Settings → “General”. See [Notifications](back-up.md#notifications-since-version-22).
 
 ## Does the app back up over a hotspot or cellular?
 No, there the backup waits until a regular connection is available. With “Back Up Anyway” you can start it regardless. See [Back up](back-up.md).

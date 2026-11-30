@@ -46,4 +46,4 @@ Since version 12, you can also back up accounts at other providers, as long as t
 
 ## After an update
 
-If the archive format has changed, the app asks on first launch whether the archives should be updated (most recently with version 17, archive format 9). Older versions can no longer open them afterwards. macOS asks once per account about keychain access: **“Always Allow”**.
+If the archive format has changed, the app asks on first launch whether the archives should be updated (most recently with version 22, archive format 10). Older versions can no longer open them afterwards. macOS asks once per account about keychain access: **“Always Allow”**.

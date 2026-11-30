@@ -54,7 +54,7 @@ wide: true
 <div class="feature reverse">
   <div class="text">
     <h3>Delete from Gmail – safely, with a preview</h3>
-    <p>Only backed-up and verified messages, checked again against file and server right before. Afterwards they are only in the archive on your Mac – and can be put back at any time. Every run is logged; nothing happens automatically.</p>
+    <p>Only backed-up and verified messages, checked again against file and server right before. Afterwards they are only in the archive on your Mac – and can be put back at any time. Every run is logged. This happens automatically only if you turn it on: since version 22, by a rule (“Messages older than …”) that you confirm after a preview.</p>
     <p><a href="free-up-storage.html">Free up storage</a></p>
   </div>
   <img src="../bilder/cleanup-en-light.png" alt="Preview before deleting from Gmail">

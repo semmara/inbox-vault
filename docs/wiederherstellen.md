@@ -56,7 +56,7 @@ Liegt im Zielordner schon dieselbe Mail (gleiche Message-ID und Größe), wird s
 
 ### Mails, die noch im Papierkorb liegen
 
-Mails im Papierkorb des Anbieters werden **nicht zurückverschoben**, sondern als Kopie neu hinzugefügt. Die alte Fassung bleibt im Papierkorb, bis du ihn leerst (bei Gmail leert Google den Papierkorb nach 30 Tagen automatisch). Das Leeren löscht dann nur diese alte Fassung.
+Mails im Papierkorb des Anbieters werden **nicht zurückverschoben**, sondern als Kopie neu hinzugefügt. Bei Gmail verschwand in unseren Tests die alte Fassung aus dem Papierkorb, sobald dieselbe Mail zurückgelegt war (beobachtet mit einem Gmail-Testkonto). Bei anderen Anbietern kann sie dort bleiben, bis der Papierkorb geleert wird. Das Leeren löscht dann nur diese alte Fassung.
 
 ### Was ausgenommen wird
 

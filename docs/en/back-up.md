@@ -18,15 +18,35 @@ During the first backup, a note on the “Backup” page recommends turning on t
 
 ## Back up automatically (since version 16)
 
-While Inbox Vault is running, the app backs up new messages on its own. Under **Settings** (⌘,) → **“Backup”** → **“Back up automatically:”**, choose **“Off”**, **“When the app starts”**, **“Hourly”** or **“Daily”** (default).
+While Inbox Vault is running, the app backs up new messages on its own. Since version 22, you set **“Back up automatically:”** **for each account separately** on the **“Backup”** page. Choose **“Off”**, **“When the app starts”**, **“Hourly”** or **“Daily”** (default, also for new accounts). Your previous setting is carried over to all accounts. In versions 16 to 21, one shared setting applied, under **Settings** (⌘,) → **“Backup”**.
 
-- It is the same read-only backup as “Back Up Now”. Nothing is ever deleted.
+- It is the same read-only backup as “Back Up Now”. Nothing is deleted, unless you have turned on [“Delete automatically”](free-up-storage.md#delete-automatically-since-version-22) for this account (since version 22). “Off” turns off both: the app then asks and, with **“Turn Off Both”**, also turns off “Delete automatically”.
 - One account at a time, not over costly connections, and not while something else is running or a dialog is open.
 - If the connection fails, the app tries again after an hour. If the sign-in is rejected, it waits for you.
 - Locked [encrypted](encryption.md) accounts are skipped.
 - Up to version 15, a backup was made only when you clicked “Back Up Now”.
 
 **Warning:** If an account has not been backed up completely for 7 days, a note appears on the “Backup” page and the sidebar shows a warning symbol.
+
+## Notifications (since version 22)
+
+For important events, macOS shows a notification, even if Inbox Vault is running in the background:
+
+- sign-in rejected,
+- backup out of date or not possible,
+- many messages gone from the server,
+- problems in the archive,
+- automatic deletion paused,
+- after every automatic deletion that deleted something (can be turned off separately).
+
+How it works:
+
+- There is **one** notification per event. The app notifies you again only if it gets worse (an out-of-date backup weekly). Once the event is resolved, the notification disappears.
+- A click opens the matching page.
+- They exist only **while Inbox Vault is running**. They are created only on your Mac; there is no push service.
+- They name only the **provider**, no address and no message, because they can appear on the lock screen.
+- macOS asks for permission once. If you decline, the settings show a note with “Open System Settings …”.
+- To turn them off: **Settings** → **“General”** → **“Notifications for important events”**. Below it is **“Also after every automatic deletion”**. Both are on by default.
 
 ## Comparison with the server (since version 17)
 
@@ -76,7 +96,7 @@ Since version 4, Inbox Vault automatically verifies the newly backed-up messages
 
 Nothing. For the backup, Inbox Vault connects read-only. Nothing is moved or deleted, and the read status of your messages stays unchanged.
 
-Only when you **free up storage** yourself does the app move the messages you selected to the provider’s Trash and, since version 14 by default, delete them there permanently right away, over a separate connection and only after a preview. See [Free Up Storage](free-up-storage.md).
+Only when you **free up storage** yourself does the app move the messages you selected to the provider’s Trash and, since version 14 by default, delete them there permanently right away, over a separate connection and only after a preview. Since version 22, it also does this on its own, but only if you have confirmed [“Delete automatically”](free-up-storage.md#delete-automatically-since-version-22) with a rule for an account. See [Free Up Storage](free-up-storage.md).
 
 ## Where are the messages?
 

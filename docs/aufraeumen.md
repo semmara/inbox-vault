@@ -1,6 +1,6 @@
 # Speicher freigeben (Mails aus Gmail löschen)
 
-Ab Version 14 heißt die Funktion **„Speicher freigeben“** (bis Version 12 „Aufräumen“). Inbox Vault löscht damit ausgewählte Mails auf dem Server, damit beim Anbieter Speicher frei wird. Vorher müssen die Mails [gesichert](sichern.md) und [geprüft](pruefen.md) sein. Das Archiv auf deinem Mac bleibt dabei vollständig.
+Ab Version 14 heißt die Funktion **„Speicher freigeben“** (bis Version 12 „Aufräumen“). Inbox Vault löscht damit ausgewählte Mails auf dem Server, damit beim Anbieter Speicher frei wird. Vorher müssen die Mails [gesichert](sichern.md) und [geprüft](pruefen.md) sein. Das Archiv auf deinem Mac bleibt dabei vollständig. Automatisch löscht die App nur, wenn du das ab Version 22 selbst einschaltest (siehe [Automatisch löschen](#automatisch-löschen-ab-version-22)).
 
 Du willst vor allem Gmail-Speicher freigeben? Die Anleitung [Gmail-Speicher freigeben](gmail-speicher-freigeben.md) führt dich vom Sichern bis zum fertigen Ergebnis.
 
@@ -8,7 +8,7 @@ Du willst vor allem Gmail-Speicher freigeben? Die Anleitung [Gmail-Speicher frei
 
 ## Vor dem ersten Löschen: Archiv aktualisieren
 
-Beim ersten Start einer neuen Version fragt die App, ob das Archiv aktualisiert werden soll, wenn sich das Archivformat geändert hat. Vorher legt sie eine Kopie der Verwaltungsdaten an. Deine Mails bleiben unverändert. Mit Version 14 gilt Archivformat 8: Der Suchindex wird einmal neu aufgebaut (bei großen Archiven kann das etwas dauern), und Version 12 und älter können diese Archive danach nicht mehr öffnen. Mit Version 17 gilt Archivformat 9; Version 16 und älter können diese Archive danach nicht mehr öffnen. Die alte App sagt das mit Begründung. Eine Time-Machine-Sicherung vorher ist sinnvoll.
+Beim ersten Start einer neuen Version fragt die App, ob das Archiv aktualisiert werden soll, wenn sich das Archivformat geändert hat. Vorher legt sie eine Kopie der Verwaltungsdaten an. Deine Mails bleiben unverändert. Mit Version 14 gilt Archivformat 8: Der Suchindex wird einmal neu aufgebaut (bei großen Archiven kann das etwas dauern), und Version 12 und älter können diese Archive danach nicht mehr öffnen. Mit Version 17 gilt Archivformat 9; Version 16 und älter können diese Archive danach nicht mehr öffnen. Mit Version 22 gilt Archivformat 10: Es ändert sich nur die Formatnummer, und Version 21 und älter können diese Archive danach nicht mehr öffnen. Die alte App sagt das mit Begründung. Eine Time-Machine-Sicherung vorher ist sinnvoll.
 
 ## Einstellung „Gelöschte Mails“
 
@@ -25,15 +25,15 @@ Du hast drei Wege:
 
 - **In der Analyse:** Wähle eine Zeile (Absender, Domain, Postfach, Jahr, Newsletter, große Mails …) und klicke auf **„Aus Gmail löschen …“**. Bei großen Mails heißt der Knopf **„Alle ab … aus Gmail löschen …“**. Siehe [Analyse](analyse.md).
 - **In einer Mailliste:** Wähle eine oder mehrere Mails oder Konversationen (mehrere mit ⌘-Klick oder ⇧-Klick; gewählte Konversationen zählen immer mit allen Mails) und klicke in der Symbolleiste auf den Löschen-Knopf oder drücke **⌘⌫**. Bei einer Liste, die du aus der Analyse geöffnet hast, gibt es außerdem **„Alle aus Gmail löschen …“**.
-- **Mit einer Regel:** In der Seitenleiste gibt es je Konto den Eintrag **„Speicher freigeben“**. Stelle dort „Mails älter als N Jahre“ ein und wähle, ob die Regel für **„Alle Mails“** oder für ein Postfach gilt. Dann klicke auf **„Regel anwenden …“**. Es öffnet sich die Vorschau. Die Regel wird gespeichert, aber **nie automatisch ausgeführt**, sondern nur, wenn du es auslöst.
+- **Mit einer Regel:** In der Seitenleiste gibt es je Konto den Eintrag **„Speicher freigeben“**. Stelle dort „Mails älter als …“ ein und wähle, ob die Regel für **„Alle Mails“** oder für ein Postfach gilt. Ab Version 22 gibst du das Alter in **Tagen, Wochen, Monaten oder Jahren** an, mindestens 30 Tage (bis Version 21 nur in Jahren). Dann klicke auf **„Regel anwenden …“**. Es öffnet sich die Vorschau. Die Regel wird gespeichert und läuft **nur, wenn du es auslöst**, außer du schaltest ab Version 22 [„Automatisch löschen“](#automatisch-löschen-ab-version-22) ein. Fehlt das Postfach der Regel (ab Version 22), gilt sie für keine Mail.
 
 Bei iCloud heißen die Knöpfe „Aus iCloud löschen …“, bei [eigenen IMAP-Servern](eigener-imap-server.md) „Aus dem Postfach löschen …“.
 
-![Seite „Speicher freigeben“ mit Regel „Mails älter als N Jahre“ und Löschprotokoll](bilder/cleanup-page-de-light.png)
+![Seite „Speicher freigeben“ mit Regel „Mails älter als …“ und Löschprotokoll](bilder/cleanup-page-de-light.png)
 
 ## Vorschau
 
-Bevor etwas passiert, zeigt Inbox Vault eine Vorschau mit dem Titel **„Aus Gmail löschen“**:
+Bevor beim Löschen von Hand etwas passiert, zeigt Inbox Vault eine Vorschau mit dem Titel **„Aus Gmail löschen“**:
 
 - Anzahl und Größe der Mails,
 - die betroffenen Postfächer,
@@ -57,7 +57,7 @@ Mit Stern markierte Mails werden standardmäßig ausgenommen. Mit dem Schalter *
 - Bei Gmail verschwindet eine Mail damit aus allen Labels.
 - Ist ein [Alarm bei auffälligem Schwund](sichern.md) offen (ab Version 17), ist Löschen gesperrt, bis du geantwortet hast.
 - Unmittelbar vor dem Löschen sichert die App die aktuellen Labels und Markierungen (ab Version 17). Klappt das nicht, bleibt die Mail auf dem Server.
-- Für die Sicherung verbindet sich Inbox Vault weiterhin nur lesend. Nur beim Löschen öffnet die App eine eigene Verbindung, die ausschließlich die ausgewählten Mails verschieben und genau diese Mails im Papierkorb löschen kann.
+- Für die Sicherung verbindet sich Inbox Vault weiterhin nur lesend. Nur beim Löschen öffnet die App eine eigene Verbindung, die ausschließlich die ausgewählten Mails (bzw. die der eingeschalteten Regel) verschieben und genau diese Mails im Papierkorb löschen kann.
 
 ## Während des Löschens abbrechen
 
@@ -91,7 +91,50 @@ Nach dem Löschen zeigt Inbox Vault:
 
 ## Löschprotokoll
 
-Jeder Lauf wird im Archiv protokolliert, in der Datei `log/cleanup.jsonl` im Kontoordner. Auf der Seite **„Speicher freigeben“** siehst du die Läufe als aufklappbare Liste. Ab Version 19 steht bei jedem Lauf, wie viele Mails **endgültig gelöscht** (nur noch im Archiv), **in den Papierkorb gelegt** oder **offen** sind (Verbindung unterbrochen). Bis Version 18 stand dort nur „gelöscht“ und immer der Papierkorb, auch nach endgültigem Löschen. Mit **„Im Finder zeigen“** öffnest du den Ordner.
+Jeder Lauf wird im Archiv protokolliert, in der Datei `log/cleanup.jsonl` im Kontoordner. Auf der Seite **„Speicher freigeben“** siehst du die Läufe als aufklappbare Liste. Ab Version 19 steht bei jedem Lauf, wie viele Mails **endgültig gelöscht** (nur noch im Archiv), **in den Papierkorb gelegt** oder **offen** sind (Verbindung unterbrochen). Bis Version 18 stand dort nur „gelöscht“ und immer der Papierkorb, auch nach endgültigem Löschen. Mit **„Im Finder zeigen“** öffnest du den Ordner. Läufe der Automatik (ab Version 22) kennzeichnet das Protokoll mit **„Automatisch“**.
+
+## Automatisch löschen (ab Version 22)
+
+Auf Wunsch wendet Inbox Vault die Regel „Mails älter als …“ je Konto von selbst an. Das ist **standardmäßig aus**. Du schaltest es auf der Seite **„Speicher freigeben“** im Bereich „Regel“ mit **„Automatisch löschen“** ein.
+
+**Voraussetzungen und Einschalten**
+
+- Das Konto muss **automatisch gesichert** werden (Seite „Sicherung“, siehe [Sichern](sichern.md)). Sonst ist der Schalter gesperrt. Stellst du „Automatisch sichern“ später auf „Aus“, fragt die App nach und schaltet mit **„Beides ausschalten“** auch das automatische Löschen aus. Wieder einschalten kannst du es nur hier, nach einer neuen Vorschau.
+- Einschalten geht **nur nach Vorschau und Bestätigung** („Automatisch löschen einschalten?“). Die Zustimmung gilt nur für die bestätigte Regel: **Jede Änderung der Regel schaltet die Automatik aus**, bis du neu bestätigst.
+- Betrifft die Regel gerade zu viele Mails auf einmal (siehe „Bremse“), lässt sich die Automatik nicht einschalten. Lösche sie zuerst mit „Regel anwenden …“.
+
+**Wann es läuft**
+
+- Unter **„Häufigkeit“** wählst du **„Nach jeder Sicherung“**, **„Stündlich“**, **„Täglich“** (Standard), **„Wöchentlich“** oder **„Monatlich“**.
+- Es läuft nur, **solange Inbox Vault läuft**. Ohne Fenster geht das mit dem [Symbol in der Menüleiste](sichern.md#symbol-in-der-menüleiste-ab-version-16).
+- Der erste Lauf folgt kurz nach dem Einschalten, bei „Nach jeder Sicherung“ nach der nächsten Sicherung. Ab dann löscht die App **ohne weitere Rückfrage**.
+- **Jedes Mal erst sichern, prüfen und mit dem Server abgleichen, dann löschen.** Ist die Sicherung nicht vollständig, der Abgleich nicht gelungen, das Archiv nicht fehlerfrei prüfbar oder liegt das Datum deines Macs mehr als 90 Tage nach der neuesten Mail, lässt die App den Lauf aus und versucht es später erneut.
+
+**Was gelöscht wird**
+
+- Es gilt die Einstellung [„Gelöschte Mails“](#einstellung-gelöschte-mails) **zum Zeitpunkt des Laufs**: sofort endgültig (Standard) oder Papierkorb, genau wie bei „Regel anwenden …“. Gerade bei iCloud und anderen Anbietern, die nicht geprüft sind (siehe unten), beginnst du am besten mit **„In den Papierkorb legen“**.
+- Das Alter zählt vom **Empfangsdatum laut Server**.
+- **Nie automatisch gelöscht** werden: Mails mit Stern, Entwürfe, zurückgeholte oder wiederhergestellte Mails und solche, die erst seit weniger als 7 Tagen im Archiv oder vor weniger als 30 Tagen an einem anderen Ort waren. Dazu kommen die Prüfungen wie beim Löschen von Hand (gesichert, geprüft, Vergleich mit dem Server).
+- Im Archiv bleibt alles erhalten.
+
+**Zähler**
+
+- Solange die Automatik aus oder angehalten ist, zeigt **„Derzeit betroffen“**, auf wie viele Mails die Regel für die Automatik gerade zutrifft.
+- Ist sie an, zeigt **„Beim nächsten Lauf“**, wie viele Mails **voraussichtlich** gelöscht werden und wann. Der tatsächliche Wert kann abweichen, etwa weil neue Mails dazukommen oder der Abgleich anders ausfällt.
+
+**Bremse und Anhalten**
+
+- Wären es auf einmal **mehr als 500 Mails** oder (ab 50 Mails) **mehr als 10 % des Kontos**, löscht die App nichts und fragt dich.
+- Sie hält auch an, wenn auf dem Server auffällig viele Mails verschwunden sind (siehe [Alarm bei auffälligem Schwund](sichern.md#alarm-bei-auffälligem-schwund-ab-version-17)), das Postfach der Regel fehlt, ein Ergebnis unklar ist, das Löschen scheiterte oder das Lösch- bzw. Wiederherstellungsprotokoll unvollständig ist.
+- Dann steht **„Automatisches Löschen angehalten“** samt Grund da. **„Prüfen und fortsetzen …“** öffnet die Vorschau erneut; erst nach deiner Bestätigung geht es weiter.
+- Anders bei **ausgelassenen** Läufen (Sicherung unvollständig, Abgleich gescheitert und Ähnliches): Dort wartet die App nicht auf dich, sondern versucht es beim nächsten Mal erneut. Der Grund steht als „Zuletzt ausgelassen: …“ auf der Seite.
+
+**Einstellungen und Archiv**
+
+- Die Regel und die Einstellung der Automatik (auch „Automatisch sichern“ je Konto) stehen in den **Einstellungen dieses Macs**, nicht im Archiv. Ein auf einen anderen Mac kopiertes Archiv löscht deshalb **nie von selbst**.
+- macOS zeigt eine Mitteilung, wenn das Löschen angehalten wird, und nach jedem Lauf, der etwas gelöscht hat. Beides lässt sich abschalten (siehe [Mitteilungen](sichern.md#mitteilungen-ab-version-22)).
+
+**Geprüft und nicht geprüft:** Das automatische Löschen wurde mit einem Gmail-Testkonto geprüft, **nicht** mit iCloud und anderen Anbietern. Sichere deinen Mac dort besonders vorher mit **Time Machine** und beginne mit „In den Papierkorb legen“. In einem von mehreren Testläufen blieben drei kurz zuvor zurückgeholte Mails beim endgültigen Löschen im Papierkorb. Verloren ging nichts; die Ursache ist nicht bekannt, und es ließ sich nicht wiederholen.
 
 ## Eigene IMAP-Server
 

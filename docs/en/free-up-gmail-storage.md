@@ -44,7 +44,7 @@ The **“Only messages on the server”** switch hides messages that are only in
 
 ### 3. Delete from Gmail – with a preview
 
-In the analysis, choose a row and click **“Delete from Gmail …”**. Alternatively, choose messages in a list (⌘-click for several) or, under **“Free Up Storage”**, set a rule, for example “Messages older than 3 years”, and click **“Apply Rule …”**. Before every step, you see a preview with the number, size and destination. The default button is **“Cancel”**; the red button is called **“Delete N from Gmail”**. The rule never runs automatically.
+In the analysis, choose a row and click **“Delete from Gmail …”**. Alternatively, choose messages in a list (⌘-click for several) or, under **“Free Up Storage”**, set a rule, for example “Messages older than 3 years” (since version 22 also in days, weeks or months, at least 30 days), and click **“Apply Rule …”**. Before every step, you see a preview with the number, size and destination. The default button is **“Cancel”**; the red button is called **“Delete N from Gmail”**. The rule runs only when you trigger it – or, since version 22, if you turned on “Delete automatically” for the account (off by default, see [Delete automatically](free-up-storage.md#delete-automatically-since-version-22)).
 
 ![Preview before deleting from Gmail](../bilder/cleanup-en-light.png)
 
@@ -77,6 +77,6 @@ Deleted messages stay completely available in Inbox Vault:
 - Every run is recorded in the **Deletion Log** (“Free Up Storage” page).
 - The archive is in your user folder. **Time Machine** backs it up; this is especially important now because deleted messages are only there. If you like, the archive is [encrypted](encryption.md).
 
-**Tip:** Since version 16, Inbox Vault backs up new messages on its own while the app is running (daily by default, see [Back up](back-up.md)). In version 15 and earlier, you have to click “Back Up Now” for that. Afterwards, you can free up storage again later.
+**Tip:** Since version 16, Inbox Vault backs up new messages on its own while the app is running (daily by default; since version 22, you set this for each account on the “Backup” page, see [Back up](back-up.md)). In version 15 and earlier, you have to click “Back Up Now” for that. Afterwards, you can free up storage again later.
 
 See also: [FAQ](faq.md), [Privacy](privacy.md).

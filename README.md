@@ -42,7 +42,7 @@ Ausführlich: [Gmail-Speicher freigeben](docs/gmail-speicher-freigeben.md)
 ## Warum keine Mail verloren geht
 
 - ✅ **Nur Geprüftes.** Aufgeräumt wird nur, was gesichert und geprüft ist – unmittelbar vorher wird jede Mail noch einmal mit Datei und Server verglichen. Was nicht passt, bleibt unangetastet.
-- 🎯 **Nur das Gewählte.** Erst in den Papierkorb, dann genau diese Mails endgültig – andere Mails im Papierkorb bleiben unberührt. Jeder Lauf steht im Löschprotokoll; nichts passiert automatisch.
+- 🎯 **Nur das Gewählte.** Erst in den Papierkorb, dann genau diese Mails endgültig – andere Mails im Papierkorb bleiben unberührt. Jeder Lauf steht im Löschprotokoll. Automatisch nur, wenn du es einschaltest: ab Version 22 nach einer Regel („Mails älter als …“). Einschalten geht nur nach Vorschau und Bestätigung, danach löscht die App ohne Rückfrage, jedes Mal erst nach Sicherung und Prüfung.
 - 📂 **Offenes Format.** Standard-`.eml`-Dateien, die nie verändert werden und die jedes Mailprogramm öffnet. Time Machine sichert sie mit.
 - ↩️ **Jederzeit zurück.** Aufgeräumte Mails mit einem Klick wieder nach Gmail – mit Originaldatum, Labels und Markierungen.
 - 🏠 **Alles bleibt bei dir.** Keine Cloud, kein Konto, keine Telemetrie. Optional verschlüsselt (AES-256).
@@ -57,7 +57,7 @@ Ausführlich: [Gmail-Speicher freigeben](docs/gmail-speicher-freigeben.md)
 | <img src="docs/bilder/restore-de-light.png" alt="Wiederherstellen" width="420"> | **Wiederherstellen** – zurück ins Postfach oder in ein anderes Konto (z. B. Gmail → iCloud). [Mehr](docs/wiederherstellen.md) |
 | <img src="docs/bilder/setup-server-de-light.png" alt="Einrichtung" width="420"> | **Fast jeder Anbieter** – Gmail, iCloud und IMAP mit Vorlagen für GMX, WEB.DE, Telekom, STRATO, mailbox.org. [Mehr](docs/eigener-imap-server.md) |
 
-Außerdem: offline lesen und suchen (⌘F), Konversationen, Anhänge mit Quick Look, Drucken und „Als PDF sichern“, abgeschirmte HTML-Ansicht ohne Zählpixel, regelmäßige Prüfung, Designs System/Hell/Dunkel/Dunkel Pro.
+Außerdem: offline lesen und suchen (⌘F), Konversationen, Anhänge mit Quick Look, Drucken und „Als PDF sichern“, abgeschirmte HTML-Ansicht ohne Zählpixel, regelmäßige Prüfung, Designs System/Hell/Dunkel/Dunkel Pro. Ab Version 22: „Automatisch sichern“ je Konto und Mitteilungen von macOS bei wichtigen Ereignissen (nur lokal, nur mit Anbietername).
 
 ## Loslegen
 

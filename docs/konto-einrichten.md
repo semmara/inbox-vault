@@ -46,4 +46,4 @@ Ab Version 12 kannst du auch Konten bei anderen Anbietern sichern, sofern sie IM
 
 ## Nach einem Update
 
-Hat sich das Archivformat geändert, fragt die App beim ersten Start, ob die Archive aktualisiert werden (zuletzt mit Version 17, Archivformat 9). Ältere Versionen können sie danach nicht mehr öffnen. macOS fragt einmal je Konto nach dem Schlüsselbund-Zugriff: **„Immer erlauben“**.
+Hat sich das Archivformat geändert, fragt die App beim ersten Start, ob die Archive aktualisiert werden (zuletzt mit Version 22, Archivformat 10). Ältere Versionen können sie danach nicht mehr öffnen. macOS fragt einmal je Konto nach dem Schlüsselbund-Zugriff: **„Immer erlauben“**.
