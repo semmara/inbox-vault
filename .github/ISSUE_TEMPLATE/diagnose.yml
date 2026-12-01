@@ -1,0 +1,40 @@
+name: "Diagnoseprotokoll senden / Send a diagnostic log"
+description: "Anonymes Protokoll aus Inbox Vault (Hilfe → Diagnoseprotokoll, ab Version 24) / Anonymous log from Inbox Vault (Help → Diagnostic Log, since version 24)"
+title: "[Diagnose] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Öffentlich!** Auch die angehängte Datei kann jeder lesen. Das Protokoll ist anonym, schau es vor dem Absenden trotzdem durch. Bitte keine E-Mail-Adressen, Mailinhalte, Betreffzeilen, Passwörter oder Bildschirmfotos damit.
+        **Public!** Everyone can read the attached file, too. The log is anonymous; please look through it before submitting anyway. Please don't post email addresses, message contents, subjects, passwords, or screenshots showing them.
+  - type: textarea
+    id: description
+    attributes:
+      label: "Beschreibung / Description"
+      description: "Die Zusammenfassung füllt Inbox Vault aus. Ergänze, was passiert ist. / Inbox Vault fills in the summary. Add what happened."
+    validations:
+      required: true
+  - type: upload
+    id: log
+    attributes:
+      label: "Protokoll / Log"
+      description: "Die in Inbox Vault gesicherte Datei (.log) hierher ziehen / Drag the file saved in Inbox Vault (.log) here"
+    validations:
+      required: false
+      accept: ".log,.txt"
+  - type: input
+    id: environment
+    attributes:
+      label: Version
+      description: "App-Version und macOS-Version / App version and macOS version"
+      placeholder: "Inbox Vault 24 · macOS 26.1"
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Datenschutz / Privacy
+      options:
+        - label: "Ich habe keine persönlichen Daten angegeben. / I have not included any personal data."
+          required: true
