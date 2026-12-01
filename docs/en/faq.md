@@ -9,6 +9,9 @@ Inbox Vault only deletes messages that are backed up and verified, and compares 
 ## Deleting ended with an error. What now?
 Nothing is lost: The messages are in the archive. Since version 23, the app continues by itself after a server error. What an earlier run with “Delete permanently right away” left in the Trash is on the “Free Up Storage” page under “Left in the Trash”; there you can delete it permanently after a preview. See [Left in the Trash](free-up-storage.md#left-in-the-trash-since-version-23).
 
+## How do I report an error during backup or deletion?
+Since version 24 with the diagnostic log: Help → **“Diagnostic Log …”** (or the link of the same name next to the error message). Choose the run and look at the text; you can change and shorten it. **“Continue on GitHub …”** saves it as a file and opens a filled-in form in the browser. Drag the file into the “Log” field there and submit it. The log is anonymous, the issue is public. See [Privacy](privacy.md).
+
 ## Are messages deleted automatically when they are older than X?
 Only if you turn it on (since version 22). Otherwise, the rule “Messages older than …” (sidebar → “Free Up Storage”) runs only when you click “Apply Rule …” and confirm the preview. With “Delete automatically” (off by default, only after a preview and confirmation, only for automatically backed-up accounts), the app applies the rule by itself for each account without asking again, but each time only after a complete, verified backup with a comparison. See [Delete automatically](free-up-storage.md#delete-automatically-since-version-22).
 

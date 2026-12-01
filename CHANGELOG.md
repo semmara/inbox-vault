@@ -1,5 +1,26 @@
 # Änderungen
 
+## Version 24 – 01.12.2026
+
+Neu: Diagnoseprotokoll
+- Für jedes Sichern, Löschen und Wiederherstellen hält Inbox Vault jetzt fest, welche Befehle der Server ablehnte oder langsam beantwortete, welchen Fehlercode er nannte, wann die App wartete und neu verband und wie viele Mails betroffen waren. Damit lassen sich Fehler besser finden, vor allem beim Löschen vieler Mails.
+- **Anonym:** Das Protokoll kennt nur Zahlen und feste Begriffe. Adressen, Namen, Ordner, Labels, Betreffe, Inhalte, Prüfsummen, Kennungen und Dateipfade kann es nicht aufnehmen. Vom Text des Servers steht nur ein bekannter Anfang darin, sonst nur die ungefähre Länge. Zeiten zählen ab Beginn des Laufs, dazu kommt das Datum; Größen sind auf MB gerundet.
+- **Nur auf deinem Mac**, höchstens 30 Tage und 10 MB, in `~/Library/Logs/Inbox Vault/`. Es liegt nicht im Archiv. Abschaltbar unter Einstellungen → „Allgemein“.
+- **Ansehen und melden:** Hilfe → „Diagnoseprotokoll …“ oder der Link bei einer Fehlermeldung. Du siehst den Text und kannst ihn ändern und kürzen. „Weiter auf GitHub …“ sichert ihn als Datei und öffnet ein ausgefülltes Formular im Browser. Dort hängst du die Datei an und schickst es ab. **Die App sendet nichts. Auf GitHub ist das Protokoll öffentlich**, zusammen mit deinem GitHub-Namen.
+
+Geprüft und nicht geprüft
+- Diese Version ist nur mit einem nachgestellten Server geprüft, dort auch mit 25.000 erfundenen Mails und eingestreuten Fehlern. **Mit echtem Gmail ist sie noch nicht geprüft**, ebenso wenig mit iCloud und anderen Anbietern.
+- Am Löschen selbst wurde nichts geändert, die Aufzeichnung läuft aber bei jedem Befehl an den Server mit.
+- Nicht geprüft sind außerdem das dunkle Design des neuen Fensters, macOS 15, VoiceOver und ein echter Intel-Mac.
+
+Wichtig beim Update
+- Das Archivformat (10) und der Suchindex (5) ändern sich nicht.
+- Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer, Apple Silicon und Intel. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/24)
+
 ## Version 23 – 01.12.2026
 
 Verbessert: Speicher freigeben trotz Serverfehler

@@ -9,6 +9,9 @@ Inbox Vault löscht nur Mails, die gesichert und geprüft sind, und vergleicht j
 ## Das Löschen endete mit einem Fehler. Was nun?
 Verloren ist nichts: Die Mails sind im Archiv. Ab Version 23 macht die App nach einem Serverfehler selbst weiter. Was ein früherer Lauf mit „Sofort endgültig löschen“ im Papierkorb gelassen hat, steht auf der Seite „Speicher freigeben“ unter „Im Papierkorb verblieben“ und lässt sich dort nach einer Vorschau endgültig löschen. Siehe [Im Papierkorb verblieben](aufraeumen.md#im-papierkorb-verblieben-ab-version-23).
 
+## Wie melde ich einen Fehler beim Sichern oder Löschen?
+Ab Version 24 mit dem Diagnoseprotokoll: Hilfe → **„Diagnoseprotokoll …“** (oder der gleichnamige Link bei der Fehlermeldung). Wähle den Lauf und sieh dir den Text an, du kannst ihn ändern und kürzen. **„Weiter auf GitHub …“** sichert ihn als Datei und öffnet ein vorausgefülltes Formular im Browser. Ziehe die Datei dort in das Feld „Protokoll“ und schicke es ab. Das Protokoll ist anonym, das Issue ist öffentlich. Siehe [Datenschutz](datenschutz.md).
+
 ## Werden Mails automatisch gelöscht, wenn sie älter als X sind?
 Nur, wenn du es einschaltest (ab Version 22). Die Regel „Mails älter als …“ (Seitenleiste → „Speicher freigeben“) läuft sonst nur, wenn du „Regel anwenden …“ klickst und die Vorschau bestätigst. Mit „Automatisch löschen“ (standardmäßig aus, nur nach Vorschau und Bestätigung, nur bei automatisch gesicherten Konten) wendet die App die Regel je Konto von selbst und ohne weitere Rückfrage an, aber jedes Mal erst nach einer vollständigen, geprüften Sicherung mit Abgleich. Siehe [Automatisch löschen](aufraeumen.md#automatisch-löschen-ab-version-22).
 
