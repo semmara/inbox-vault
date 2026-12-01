@@ -23,7 +23,7 @@ wide: true
   <li><strong>Alles sichern.</strong> Jede Mail kommt byte-genau als normale .eml-Datei auf deinen Mac – auch große Postfächer, über mehrere Tage, wenn nötig.</li>
   <li><strong>Alles prüfen.</strong> Prüfsumme (SHA-256) und Größe jeder Mail werden kontrolliert. Nur Geprüftes gilt als gesichert.</li>
   <li><strong>Speicherfresser finden.</strong> Die Analyse zeigt große Mails, Anhänge, Newsletter, alte Jahrgänge und Absender – sortiert nach Größe.</li>
-  <li><strong>Aus Gmail löschen – mit Vorschau.</strong> Standard: sofort endgültig, der Speicher ist gleich frei. Wahlweise nur in den Papierkorb (30 Tage zurückholbar).</li>
+  <li><strong>Aus Gmail löschen – mit Vorschau.</strong> Im Standard sofort endgültig: Der Speicher ist gleich frei, die Mails liegen nur noch im Archiv auf deinem Mac. Wer möchte, stellt auf „nur in den Papierkorb“ um.</li>
 </ol>
 
 <p><a href="gmail-speicher-freigeben.html">Ausführliche Anleitung: Gmail-Speicher freigeben →</a></p>
@@ -32,9 +32,9 @@ wide: true
 
 <div class="grid">
   <div class="card"><h3>✅ Nur Geprüftes</h3><p>Gelöscht wird nur, was gesichert und geprüft ist. Unmittelbar vorher wird jede Mail noch einmal mit Datei und Server verglichen – was nicht passt, bleibt unangetastet.</p></div>
-  <div class="card"><h3>🎯 Nur das Gewählte</h3><p>Erst in den Papierkorb, dann genau diese Mails endgültig – andere Mails im Papierkorb bleiben unberührt. Wahlweise nur Papierkorb (30 Tage rückholbar). Jeder Lauf steht im Löschprotokoll.</p></div>
+  <div class="card"><h3>🎯 Nur das Gewählte</h3><p>Endgültig gelöscht werden genau die gewählten Mails, keine anderen – auch im Papierkorb nicht. Jeder Lauf steht im Löschprotokoll.</p></div>
   <div class="card"><h3>📂 Offenes Format</h3><p>Standard-.eml-Dateien, die nie verändert werden und die jedes Mailprogramm öffnet. Time Machine sichert sie mit; Export als mbox jederzeit.</p></div>
-  <div class="card"><h3>↩️ Jederzeit zurück</h3><p>Aufgeräumte Mails legst du mit einem Klick wieder nach Gmail – mit Originaldatum, Labels und Markierungen. Oder in ein anderes Konto.</p></div>
+  <div class="card"><h3>↩️ Jederzeit zurück</h3><p>Gelöschte Mails legst du mit einem Klick wieder nach Gmail – mit Originaldatum, Labels und Markierungen. Oder in ein anderes Konto.</p></div>
   <div class="card"><h3>🏠 Alles bleibt bei dir</h3><p>Keine Cloud, kein Konto, keine Telemetrie. Die App spricht nur mit deinem Mailserver – und fragt auf Wunsch einmal am Tag nach Updates.</p></div>
   <div class="card"><h3>🔑 Optional verschlüsselt</h3><p>Auf Wunsch liegt das Archiv in einem verschlüsselten Disk-Image (AES-256) – auch ohne App mit Passwort lesbar.</p></div>
 </div>

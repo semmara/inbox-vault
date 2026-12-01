@@ -4,18 +4,18 @@ Ab Version 14 heißt die Funktion **„Speicher freigeben“** (bis Version 12 �
 
 Du willst vor allem Gmail-Speicher freigeben? Die Anleitung [Gmail-Speicher freigeben](gmail-speicher-freigeben.md) führt dich vom Sichern bis zum fertigen Ergebnis.
 
-**Wichtig:** Im Standard (ab Version 14) werden die Mails auf dem Server **sofort endgültig gelöscht**. Danach liegen sie nur noch im Archiv auf deinem Mac und kommen nur über [„Wiederherstellen“](wiederherstellen.md) ins Postfach zurück. Sichere deinen Mac deshalb zusätzlich mit **Time Machine**. Wer lieber den Papierkorb nutzt, stellt das um (siehe „Gelöschte Mails“).
+**Wichtig:** Im Standard werden die Mails auf dem Server **sofort endgültig gelöscht**. Danach liegen sie nur noch im Archiv auf deinem Mac und kommen nur über [„Wiederherstellen“](wiederherstellen.md) ins Postfach zurück. Sichere deinen Mac deshalb zusätzlich mit **Time Machine**. Sollen die Mails stattdessen nur in den Papierkorb, stellst du das um (siehe „Gelöschte Mails“).
 
 ## Vor dem ersten Löschen: Archiv aktualisieren
 
-Beim ersten Start einer neuen Version fragt die App, ob das Archiv aktualisiert werden soll, wenn sich das Archivformat geändert hat. Vorher legt sie eine Kopie der Verwaltungsdaten an. Deine Mails bleiben unverändert. Mit Version 14 gilt Archivformat 8: Der Suchindex wird einmal neu aufgebaut (bei großen Archiven kann das etwas dauern), und Version 12 und älter können diese Archive danach nicht mehr öffnen. Mit Version 17 gilt Archivformat 9; Version 16 und älter können diese Archive danach nicht mehr öffnen. Mit Version 22 gilt Archivformat 10: Es ändert sich nur die Formatnummer, und Version 21 und älter können diese Archive danach nicht mehr öffnen. Die alte App sagt das mit Begründung. Eine Time-Machine-Sicherung vorher ist sinnvoll.
+Hat sich mit einer neuen Version das Archivformat geändert, fragt die App beim ersten Start, ob das Archiv aktualisiert werden soll. Vorher legt sie eine Kopie der Verwaltungsdaten an. Deine Mails bleiben unverändert. Zuletzt war das mit Version 22 so (Archivformat 10): Version 21 und älter können diese Archive danach nicht mehr öffnen und sagen das mit Begründung. Eine Time-Machine-Sicherung vorher ist sinnvoll.
 
 ## Einstellung „Gelöschte Mails“
 
 **Einstellungen** (⌘,) → Reiter **„Sicherung“** → **„Gelöschte Mails:“**
 
-- **„Sofort endgültig löschen (Speicher gleich frei)“** – Standard ab Version 14. Inbox Vault legt die Mails in den Papierkorb des Anbieters und löscht genau diese Mails dort sofort endgültig. Das geschieht nur, wenn sie gesichert und unmittelbar vorher geprüft sind. Andere Mails im Papierkorb werden nie angefasst. Danach liegen die Mails nur noch im Archiv.
-- **„In den Papierkorb legen (30 Tage zurückholbar)“** – so lief es bis Version 12. Der Speicher wird erst frei, wenn du den Papierkorb leerst oder nach 30 Tagen. Nach dem Löschen zeigt die App einen Hinweis und den Knopf **„Papierkorb im Browser öffnen“**.
+- **„Sofort endgültig löschen (Speicher gleich frei)“** – Standard. Inbox Vault löscht die Mails auf dem Server endgültig, der Speicher ist gleich frei. Das geschieht nur, wenn sie gesichert und unmittelbar vorher geprüft sind. Danach liegen die Mails nur noch im Archiv.
+- **„In den Papierkorb legen (30 Tage zurückholbar)“** – auf Wunsch. Die Mails bleiben im Papierkorb des Anbieters. Der Speicher wird erst frei, wenn du den Papierkorb leerst oder nach 30 Tagen. Nach dem Löschen zeigt die App einen Hinweis und den Knopf **„Papierkorb im Browser öffnen“**.
 
 Die Vorschau zeigt, welcher Modus gilt: **„Ziel: Endgültig – danach nur noch im Archiv“** bzw. **„Ziel: Papierkorb von Gmail (30 Tage zurückholbar)“**.
 
@@ -37,7 +37,7 @@ Bevor beim Löschen von Hand etwas passiert, zeigt Inbox Vault eine Vorschau mit
 
 - Anzahl und Größe der Mails,
 - die betroffenen Postfächer,
-- das Ziel (Endgültig oder Papierkorb, siehe oben),
+- das Ziel (endgültig oder Papierkorb, siehe oben),
 - was **ausgenommen** wird, zum Beispiel Mails, die noch nicht geprüft sind, Mails, die nur noch im Archiv liegen, oder Mails mit Stern.
 
 Mit Stern markierte Mails werden standardmäßig ausgenommen. Mit dem Schalter **„Mit Stern markierte Mails einschließen“** nimmst du sie dazu.
@@ -52,23 +52,33 @@ Mit Stern markierte Mails werden standardmäßig ausgenommen. Mit dem Schalter *
 - Unmittelbar davor prüft Inbox Vault jede Mail-Datei noch einmal (Prüfsumme SHA-256 und Größe).
 - Außerdem vergleicht es die Mail mit dem Server: Größe, Eingangsdatum und Anfang der Mail, bei Gmail zusätzlich die Gmail-Kennung.
 - **Was nicht passt, bleibt unangetastet.** Im Ergebnis steht dann, warum.
-- Mails gehen **immer zuerst in den Papierkorb des Anbieters**. Im Standard löscht Inbox Vault danach genau diese Mails dort endgültig, aber nur, wenn der Server die Kennung der verschobenen Mail meldet und die Gegenprobe im Papierkorb passt. Sonst bleibt die Mail im Papierkorb; das Ergebnis sagt, wie viele.
-- Andere Mails im Papierkorb fasst Inbox Vault nie an. Das wurde live gegen ein Gmail-Testkonto geprüft: Nur die eigenen Mails verschwanden aus dem Papierkorb, vorher dort liegende blieben.
+- **Gelöscht werden nur genau die gewählten Mails**, auch im Papierkorb nie andere. Das wurde live gegen ein Gmail-Testkonto geprüft: Nur die eigenen Mails verschwanden, vorher im Papierkorb liegende blieben. Mit iCloud und anderen Anbietern ist das Löschen nur gegen einen nachgestellten Server geprüft.
 - Bei Gmail verschwindet eine Mail damit aus allen Labels.
 - Ist ein [Alarm bei auffälligem Schwund](sichern.md) offen (ab Version 17), ist Löschen gesperrt, bis du geantwortet hast.
 - Unmittelbar vor dem Löschen sichert die App die aktuellen Labels und Markierungen (ab Version 17). Klappt das nicht, bleibt die Mail auf dem Server.
-- Für die Sicherung verbindet sich Inbox Vault weiterhin nur lesend. Nur beim Löschen öffnet die App eine eigene Verbindung, die ausschließlich die ausgewählten Mails (bzw. die der eingeschalteten Regel) verschieben und genau diese Mails im Papierkorb löschen kann.
+- Für die Sicherung verbindet sich Inbox Vault weiterhin nur lesend. Nur beim Löschen öffnet die App eine eigene Verbindung, die ausschließlich die ausgewählten Mails (bzw. die der eingeschalteten Regel) löschen kann.
+
+### So läuft das endgültige Löschen ab
+
+Im Standard arbeitet Inbox Vault in Blöcken von höchstens 100 Mails. Jeder Block wird gleich ganz erledigt:
+
+1. Die Mails kommen für einen Moment in den Papierkorb des Anbieters. Der Server meldet dabei, welche Kennung jede Mail dort hat.
+2. Inbox Vault vergleicht jede dieser Mails noch einmal mit der Datei im Archiv.
+3. Genau die Mails, die passen, werden endgültig gelöscht. Danach sieht die App nach, ob sie wirklich weg sind.
+
+Der Papierkorb ist also nur eine Zwischenstation. Liegen bleibt eine Mail dort nur, wenn der Server keine Kennung meldet, der Vergleich nicht passt, der Server einen Fehler meldet, die Verbindung abbricht oder die App mittendrin endet. Das Ergebnis nennt die Zahl.
 
 ## Wenn der Server einen Fehler meldet (ab Version 23)
 
 - Lehnt der Server beim Löschen einen Befehl ab oder bricht die Verbindung ab, **wartet** die App (10, 30, dann 120 Sekunden) und verbindet sich neu. Sie sieht am Server nach, was schon geschehen ist, und macht in kleineren Schritten weiter. Bis dahin steht im Fenster „Der Server hat einen Befehl abgelehnt oder die Verbindung brach ab. Gleich geht es weiter …“.
 - Ohne Fortschritt hört sie nach drei Versuchen auf, insgesamt nach zehn. Wird die Anmeldung abgelehnt, versucht sie es nicht noch einmal.
-- Mit „Sofort endgültig löschen“ wird jeder Block verschoben **und gleich** endgültig gelöscht. Bis Version 22 legte die App erst alle Mails in den Papierkorb. Endete der Lauf vorher, blieben sie dort liegen.
+- Führt der Server einen Befehl aus, meldet aber trotzdem einen Fehler, fehlt der App die Kennung der verschobenen Mails. Sie löscht diese dann **nicht** endgültig, denn sie könnte sie nicht sicher bestimmen: je Fehler höchstens einen Block (100 Mails, nach dem ersten Fehler 25). Diese Mails löscht der Anbieter mit seinem Papierkorb. Im Archiv sind sie in jedem Fall.
+- Bis Version 22 legte die App erst alle Mails in den Papierkorb und löschte sie danach. Endete der Lauf vorher, blieben sie dort liegen.
 - **Geprüft und nicht geprüft:** Bei den Tests mit einem Gmail-Testkonto trat kein Serverfehler auf. Das Weitermachen ist deshalb nur mit einem nachgestellten Server geprüft.
 
 ## Im Papierkorb verblieben (ab Version 23)
 
-Hat ein früherer Lauf mit „Sofort endgültig löschen“ Mails nur noch in den Papierkorb gelegt, zeigt die Seite **„Speicher freigeben“** den Abschnitt **„Im Papierkorb verblieben“**. Das gilt auch für Läufe aus älteren Versionen (ab Version 14).
+Hat ein früherer Lauf mit „Sofort endgültig löschen“ Mails nur noch in den Papierkorb gelegt und ihre Kennung erhalten, zeigt die Seite **„Speicher freigeben“** den Abschnitt **„Im Papierkorb verblieben“**. Das gilt auch für Läufe aus älteren Versionen (ab Version 14).
 
 - **„Endgültig löschen …“** zeigt zuerst eine Vorschau. Gelöscht wird nur nach deiner Bestätigung, **nie automatisch**.
 - Gelöscht werden nur Mails, die Inbox Vault selbst in den Papierkorb gelegt hat und deren Kennung im Löschprotokoll steht. Jede wird vorher erneut geprüft und mit dem Papierkorb verglichen. Verschieben kann diese Verbindung nichts.
@@ -107,11 +117,11 @@ Nach dem Löschen zeigt Inbox Vault:
 ## Rückgängig machen
 
 - **Mails, die nur noch im Archiv liegen:** Inbox Vault legt sie selbst zurück: Seitenleiste → **„Wiederherstellen“** → **„Alle Mails, die nur noch im Archiv liegen“**. Siehe [Wiederherstellen und exportieren](wiederherstellen.md).
-- **Mails, die noch im Papierkorb liegen:** Hole sie im Webmail (oder in der Mail-App) zurück, solange sie dort noch liegen. Nach der nächsten [Sicherung](sichern.md) gilt sie in Inbox Vault wieder als auf dem Server.
+- **Mails, die noch im Papierkorb liegen:** Hole sie im Webmail (oder in der Mail-App) zurück, solange sie dort noch liegen. Nach der nächsten [Sicherung](sichern.md) gelten sie in Inbox Vault wieder als auf dem Server.
 
 ## Löschprotokoll
 
-Jeder Lauf wird im Archiv protokolliert, in der Datei `log/cleanup.jsonl` im Kontoordner. Auf der Seite **„Speicher freigeben“** siehst du die Läufe als aufklappbare Liste. Ab Version 19 steht bei jedem Lauf, wie viele Mails **endgültig gelöscht** (nur noch im Archiv), **in den Papierkorb gelegt** oder **offen** sind (Serverfehler oder Verbindung unterbrochen). Bis Version 18 stand dort nur „gelöscht“ und immer der Papierkorb, auch nach endgültigem Löschen. Mit **„Im Finder zeigen“** öffnest du den Ordner. Läufe der Automatik (ab Version 22) kennzeichnet das Protokoll mit **„Automatisch“**.
+Jeder Lauf wird im Archiv protokolliert, in der Datei `log/cleanup.jsonl` im Kontoordner. Auf der Seite **„Speicher freigeben“** siehst du die Läufe als aufklappbare Liste. Bei jedem Lauf steht, wie viele Mails **endgültig gelöscht** (nur noch im Archiv), **in den Papierkorb gelegt** oder **offen** sind (Serverfehler oder Verbindung unterbrochen). Mit **„Im Finder zeigen“** öffnest du den Ordner. Läufe der Automatik (ab Version 22) kennzeichnet das Protokoll mit **„Automatisch“**.
 
 ## Automatisch löschen (ab Version 22)
 

@@ -14,8 +14,8 @@ Source: [Google – How your Google storage works](https://support.google.com/ma
 1. **Back up:** All messages are saved to your Mac as standard `.eml` files, exactly as Gmail delivers them, byte for byte.
 2. **Verify:** Inbox Vault checks every backed-up message with a checksum (SHA-256) and its size. Only verified messages count as backed up.
 3. **Choose:** The analysis shows where the storage goes: large messages, attachments, newsletters, old years, individual senders.
-4. **Delete from Gmail:** Inbox Vault moves the selected messages to Gmail's Trash and deletes exactly those messages there permanently right away (default since version 14). The storage is free immediately.
-5. **Alternative:** If you prefer to use the Trash, change the setting. Then the storage is only freed when you empty the Trash or after 30 days.
+4. **Delete from Gmail:** Inbox Vault deletes the selected messages permanently right away (default). The storage is free immediately, and the messages are only in the archive on your Mac.
+5. **If you prefer:** You can set the app to only move the messages to Gmail's Trash. Then the storage is only freed when you empty it or after 30 days.
 
 ## Step by step
 
@@ -50,11 +50,11 @@ In the analysis, choose a row and click **“Delete from Gmail …”**. Alterna
 
 Flagged messages are left alone by default. Details: [Free up storage](free-up-storage.md).
 
-### 4. Default: permanently right away – or Trash
+### 4. Permanently right away (default) or Trash only
 
 What happens after you confirm is set under **Settings** (⌘,) → **“Backup”** → **“Deleted messages:”**:
 
-- **“Delete permanently right away (storage freed immediately)”** (default): Afterwards, the messages are only in the archive on your Mac. You can put them back into Gmail with [“Restore”](restore.md).
+- **“Delete permanently right away (storage freed immediately)”** (default): The storage is free immediately. Afterwards, the messages are only in the archive on your Mac. You can put them back into Gmail with [“Restore”](restore.md).
 - **“Move to Trash (recoverable for 30 days)”:** The messages are in Gmail's Trash and still use storage there. The storage is freed when you empty the Trash in Gmail (in the browser: “Trash” on the left → “Empty Trash now”) or when Gmail deletes the messages permanently on its own after **30 days**. For this, the app shows the **“Open Trash in Browser”** button. Until then, you can still undo your decision in Gmail.
 
 Source: [Google – Delete messages in Gmail](https://support.google.com/mail/answer/7401?hl=en).
@@ -71,9 +71,9 @@ Deleted messages stay completely available in Inbox Vault:
 
 - **Only what is backed up and verified** is deleted.
 - **Right before,** Inbox Vault checks every message file once more and compares the message with the server: size, date received, beginning of the message and Gmail identifier. **Anything that doesn't match stays untouched.**
-- Messages **always go to the Trash first.** They are only deleted permanently if Gmail reports the identifier of the moved message and the check in the Trash matches; otherwise the message stays in the Trash.
-- If Gmail reports an error along the way, the app waits, looks and continues (since version 23). What stays in the Trash then is shown under [“Left in the Trash”](free-up-storage.md#left-in-the-trash-since-version-23).
-- In the Trash, Inbox Vault deletes **only exactly its own messages**, never others. This was tested live against a Gmail test account.
+- A message is **deleted permanently** only if Gmail confirms it unambiguously. How that works is described under [How permanent deletion works](free-up-storage.md#how-permanent-deletion-works). If something doesn't match, the app does not delete it permanently and says how many there are.
+- If Gmail reports an error along the way, the app waits, looks and continues (since version 23). What can be left then is described under [If the server reports an error](free-up-storage.md#if-the-server-reports-an-error-since-version-23).
+- Inbox Vault deletes **only exactly the messages you chose**, never others, not in the Trash either. This was tested live against a Gmail test account.
 - The `.eml` files on your Mac are **never modified.** They are standard files that any mail app can open, even without Inbox Vault.
 - Every run is recorded in the **Deletion Log** (“Free Up Storage” page).
 - The archive is in your user folder. **Time Machine** backs it up; this is especially important now because deleted messages are only there. If you like, the archive is [encrypted](encryption.md).

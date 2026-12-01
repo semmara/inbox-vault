@@ -40,7 +40,7 @@ Alle Ordner **außer Papierkorb und Spam**, wie bei iCloud. Sonderordner (Papier
 
 Beides funktioniert wie bei iCloud:
 
-- **[Speicher freigeben](aufraeumen.md)** („Aus dem Postfach löschen …“) legt Mails in den Papierkorb und löscht sie dort je nach Einstellung „Gelöschte Mails“ sofort endgültig. Das geht nur, wenn die App **genau einen Papierkorb** erkennt. Sonst bleibt es für dieses Konto gesperrt.
+- **[Speicher freigeben](aufraeumen.md)** („Aus dem Postfach löschen …“) löscht Mails je nach Einstellung „Gelöschte Mails“ sofort endgültig (Standard) oder legt sie nur in den Papierkorb. Das geht nur, wenn die App **genau einen Papierkorb** erkennt. Sonst bleibt es für dieses Konto gesperrt.
 - **[Wiederherstellen](wiederherstellen.md)** fügt Mails nur hinzu, am liebsten in den ursprünglichen Ordner.
 
 Anders als bei Gmail gibt es keine Labels, sondern Ordner. Ablauf und Sicherheitsregeln sind sonst gleich.

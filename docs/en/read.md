@@ -31,7 +31,7 @@ The list is on the left, the chosen message on the right. The newest messages ar
 - a **flag**: flagged,
 - a **paperclip**: the message has attachments,
 - an **archive symbol** (since version 14): **“Only in the archive”**, the message was permanently deleted from the server. Here it stays readable and searchable.
-- a **trash symbol**: **“In the server's Trash”**, the message is still in the provider’s Trash (versions 7 to 12 marked all deleted messages with it).
+- a **trash symbol**: **“In the server's Trash”**, the message is still in the provider’s Trash.
 - an **envelope symbol with a shield** (since version 17): **“Deleted elsewhere”**, the message is no longer on the server, and Inbox Vault did not delete it.
 
 **“Read” and “Flagged” show the state of the last backup.** While you read, Inbox Vault changes nothing in the mailbox. So when you open a message in Inbox Vault, it is not marked as read in the mailbox.
@@ -116,7 +116,7 @@ Attachments are never opened or run directly. Preview files are only temporarily
 
 ## Search index
 
-The search uses the search index in the archive (folder `index/`). When version 5 starts for the first time, the app rebuilds it automatically because the index format changed. This can take a while for large archives. Your messages stay unchanged while this happens, and the archive format stays 3. So you do not need to update the archive. Version 4 can still open the archive but reports that the search index comes from a newer version.
+The search uses the search index in the archive (folder `index/`). If a new version changes the index format, the app rebuilds it automatically. This can take a while for large archives. Your messages stay unchanged while this happens.
 
 ## See also
 

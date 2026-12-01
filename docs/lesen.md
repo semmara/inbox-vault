@@ -31,7 +31,7 @@ Links steht die Liste, rechts die gewählte Mail. Die neuesten Mails stehen oben
 - ein **Fähnchen**: markiert,
 - eine **Büroklammer**: die Mail hat Anhänge,
 - ein **Archiv-Symbol** (ab Version 14): **„Nur noch im Archiv“**, die Mail wurde endgültig vom Server gelöscht. Hier bleibt sie les- und durchsuchbar.
-- ein **Papierkorb-Symbol**: **„Im Papierkorb des Servers“**, die Mail liegt beim Anbieter noch im Papierkorb (Version 7 bis 12 kennzeichnete es alle gelöschten Mails).
+- ein **Papierkorb-Symbol**: **„Im Papierkorb des Servers“**, die Mail liegt beim Anbieter noch im Papierkorb.
 - ein **Brief-Symbol mit Schild** (ab Version 17): **„Extern gelöscht“**, die Mail liegt nicht mehr auf dem Server, Inbox Vault hat sie nicht gelöscht.
 
 **„Gelesen“ und „Markiert“ zeigen den Stand der letzten Sicherung.** Beim Lesen ändert Inbox Vault am Postfach nichts. Wenn du eine Mail in Inbox Vault öffnest, wird sie also nicht im Postfach als gelesen markiert.
@@ -116,7 +116,7 @@ Anhänge werden nie direkt geöffnet oder ausgeführt. Vorschaudateien liegen nu
 
 ## Suchindex
 
-Die Suche nutzt den Suchindex im Archiv (Ordner `index/`). Beim ersten Start von Version 5 baut die App ihn automatisch neu auf, weil sich das Indexformat geändert hat. Das kann bei großen Archiven etwas dauern. Deine Mails bleiben dabei unverändert, und das Archivformat bleibt 3. Du musst das Archiv also nicht aktualisieren. Version 4 kann das Archiv weiterhin öffnen, meldet aber, dass der Suchindex von einer neueren Version stammt.
+Die Suche nutzt den Suchindex im Archiv (Ordner `index/`). Ändert sich mit einer neuen Version das Indexformat, baut die App ihn automatisch neu auf. Das kann bei großen Archiven etwas dauern. Deine Mails bleiben dabei unverändert.
 
 ## Siehe auch
 

@@ -24,7 +24,7 @@ wide: true
   <li><strong>Back up everything.</strong> Every message is saved byte for byte as a standard .eml file on your Mac – large mailboxes over several days if needed.</li>
   <li><strong>Verify everything.</strong> Checksum (SHA-256) and size of every message are checked. Only verified messages count as backed up.</li>
   <li><strong>Find what takes up space.</strong> The analysis shows large messages, attachments, newsletters, old years and senders – sorted by size.</li>
-  <li><strong>Delete from Gmail – with a preview.</strong> By default permanently right away, so the space is free immediately. Optionally to the Trash only (recoverable for 30 days).</li>
+  <li><strong>Delete from Gmail – with a preview.</strong> By default permanently right away: the space is free immediately, and the messages are only in the archive on your Mac. If you prefer, switch to “Trash only”.</li>
 </ol>
 
 <p><a href="free-up-gmail-storage.html">Detailed guide: Free up Gmail storage →</a></p>
@@ -33,7 +33,7 @@ wide: true
 
 <div class="grid">
   <div class="card"><h3>✅ Verified only</h3><p>Only backed-up and verified messages are deleted – each one checked again against file and server right before. Anything that doesn't match stays untouched.</p></div>
-  <div class="card"><h3>🎯 Only what you chose</h3><p>First to the Trash, then exactly those messages permanently – other messages in the Trash stay untouched. Optionally Trash only (recoverable for 30 days). Every run is logged.</p></div>
+  <div class="card"><h3>🎯 Only what you chose</h3><p>Exactly the messages you chose are deleted permanently, no others – not in the Trash either. Every run is logged.</p></div>
   <div class="card"><h3>📂 Open format</h3><p>Standard .eml files that are never modified and that any mail app can open. Time Machine backs them up; mbox export at any time.</p></div>
   <div class="card"><h3>↩️ Put it back anytime</h3><p>Restore deleted messages to Gmail with one click – with original date, labels and flags. Or to another account.</p></div>
   <div class="card"><h3>🏠 Everything stays with you</h3><p>No cloud, no account, no telemetry. The app only talks to your mail server – and, if you like, checks for updates once a day.</p></div>

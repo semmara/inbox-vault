@@ -14,8 +14,8 @@ Quelle: [Google – So funktioniert dein Google-Speicher](https://support.google
 1. **Sichern:** Alle Mails kommen als normale `.eml`-Dateien auf deinen Mac, so wie Gmail sie liefert, byte-genau.
 2. **Prüfen:** Inbox Vault prüft jede gesicherte Mail mit Prüfsumme (SHA-256) und Größe. Nur geprüfte Mails gelten als gesichert.
 3. **Aussuchen:** Die Analyse zeigt, wo der Speicher steckt: große Mails, Anhänge, Newsletter, alte Jahrgänge, einzelne Absender.
-4. **Aus Gmail löschen:** Inbox Vault legt die ausgewählten Mails in den Papierkorb von Gmail und löscht genau diese Mails dort sofort endgültig (Standard ab Version 14). Der Speicher ist gleich frei.
-5. **Alternativ:** Wer lieber den Papierkorb nutzt, stellt das um. Dann wird der Speicher erst frei, wenn du den Papierkorb leerst oder nach 30 Tagen.
+4. **Aus Gmail löschen:** Inbox Vault löscht die ausgewählten Mails sofort endgültig (Standard). Der Speicher ist gleich frei, und die Mails liegen nur noch im Archiv auf deinem Mac.
+5. **Auf Wunsch anders:** Du kannst einstellen, dass die Mails nur in den Papierkorb von Gmail kommen. Dann wird der Speicher erst frei, wenn du ihn leerst oder nach 30 Tagen.
 
 ## Schritt für Schritt
 
@@ -50,11 +50,11 @@ Wähle in der Analyse eine Zeile und klicke auf **„Aus Gmail löschen …“**
 
 Mit Stern markierte Mails bleiben standardmäßig verschont. Details: [Speicher freigeben](aufraeumen.md).
 
-### 4. Standard: sofort endgültig – oder Papierkorb
+### 4. Sofort endgültig (Standard) oder nur Papierkorb
 
 Was nach dem Bestätigen passiert, stellst du unter **Einstellungen** (⌘,) → **„Sicherung“** → **„Gelöschte Mails:“** ein:
 
-- **„Sofort endgültig löschen (Speicher gleich frei)“** (Standard): Die Mails liegen danach nur noch im Archiv auf deinem Mac. Zurück nach Gmail kommen sie über [„Wiederherstellen“](wiederherstellen.md).
+- **„Sofort endgültig löschen (Speicher gleich frei)“** (Standard): Der Speicher ist gleich frei. Die Mails liegen danach nur noch im Archiv auf deinem Mac. Zurück nach Gmail kommen sie über [„Wiederherstellen“](wiederherstellen.md).
 - **„In den Papierkorb legen (30 Tage zurückholbar)“:** Die Mails liegen im Papierkorb von Gmail und belegen dort weiter Speicher. Frei wird er, wenn du den Papierkorb in Gmail leerst (im Browser: links „Papierkorb“ → „Papierkorb jetzt leeren“) oder Gmail die Mails nach **30 Tagen** von selbst endgültig löscht. Die App zeigt dazu den Knopf **„Papierkorb im Browser öffnen“**. Bis dahin kannst du deine Entscheidung in Gmail noch rückgängig machen.
 
 Quelle: [Google – Nachrichten löschen oder wiederherstellen](https://support.google.com/mail/answer/7401).
@@ -71,9 +71,9 @@ Gelöschte Mails bleiben in Inbox Vault vollständig erhalten:
 
 - Gelöscht wird **nur, was gesichert und geprüft ist.**
 - **Unmittelbar vorher** prüft Inbox Vault jede Mail-Datei noch einmal und vergleicht die Mail mit dem Server: Größe, Eingangsdatum, Anfang der Mail und Gmail-Kennung. **Was nicht passt, bleibt unangetastet.**
-- Mails gehen **immer zuerst in den Papierkorb**. Endgültig gelöscht wird nur, wenn Gmail die Kennung der verschobenen Mail meldet und die Gegenprobe im Papierkorb passt; sonst bleibt die Mail im Papierkorb.
-- Meldet Gmail unterwegs einen Fehler, wartet die App ab Version 23, sieht nach und macht weiter. Was dabei im Papierkorb liegen bleibt, zeigt sie unter [„Im Papierkorb verblieben“](aufraeumen.md#im-papierkorb-verblieben-ab-version-23).
-- Inbox Vault löscht im Papierkorb **nur genau die eigenen Mails**, nie andere. Das wurde live gegen ein Gmail-Testkonto geprüft.
+- **Endgültig gelöscht** wird eine Mail nur, wenn Gmail sie eindeutig bestätigt. Wie das geht, steht unter [So läuft das endgültige Löschen ab](aufraeumen.md#so-läuft-das-endgültige-löschen-ab). Passt etwas nicht, löscht die App sie nicht endgültig und sagt, wie viele es sind.
+- Meldet Gmail unterwegs einen Fehler, wartet die App ab Version 23, sieht nach und macht weiter. Was dabei übrig bleiben kann, steht unter [Wenn der Server einen Fehler meldet](aufraeumen.md#wenn-der-server-einen-fehler-meldet-ab-version-23).
+- Inbox Vault löscht **nur genau die gewählten Mails**, nie andere, auch nicht im Papierkorb. Das wurde live gegen ein Gmail-Testkonto geprüft.
 - Die `.eml`-Dateien auf deinem Mac werden **nie verändert**. Sie sind Standarddateien, die auch ohne Inbox Vault jedes Mailprogramm öffnet.
 - Jeder Lauf steht im **Löschprotokoll** (Seite „Speicher freigeben“).
 - Das Archiv liegt in deinem Benutzerordner. **Time Machine** sichert es mit; das ist jetzt besonders wichtig, weil gelöschte Mails nur noch dort liegen. Auf Wunsch ist das Archiv [verschlüsselt](verschluesselung.md).

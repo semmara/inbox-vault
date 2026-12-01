@@ -96,7 +96,7 @@ Since version 4, Inbox Vault automatically verifies the newly backed-up messages
 
 Nothing. For the backup, Inbox Vault connects read-only. Nothing is moved or deleted, and the read status of your messages stays unchanged.
 
-Only when you **free up storage** yourself does the app move the messages you selected to the provider’s Trash and, since version 14 by default, delete them there permanently right away, over a separate connection and only after a preview. Since version 22, it also does this on its own, but only if you have confirmed [“Delete automatically”](free-up-storage.md#delete-automatically-since-version-22) with a rule for an account. See [Free Up Storage](free-up-storage.md).
+Only when you **free up storage** yourself does the app delete the messages you selected on the server, by default permanently right away, over a separate connection and only after a preview. Since version 22, it also does this on its own, but only if you have confirmed [“Delete automatically”](free-up-storage.md#delete-automatically-since-version-22) with a rule for an account. See [Free Up Storage](free-up-storage.md). And only when you [restore](restore.md) does it add messages.
 
 ## Where are the messages?
 

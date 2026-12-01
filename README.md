@@ -35,16 +35,16 @@ Jedes Google-Konto hat 15 GB kostenlosen Speicher für Gmail, Drive und Fotos zu
 1. **Alles sichern** – jede Mail byte-genau als normale `.eml`-Datei auf deinem Mac.
 2. **Alles prüfen** – Prüfsumme (SHA-256) und Größe jeder Mail. Nur Geprüftes gilt als gesichert.
 3. **Speicherfresser finden** – große Mails, Anhänge, Newsletter, alte Jahrgänge, Absender.
-4. **Aus Gmail löschen mit Vorschau** – Standard: sofort endgültig, der Speicher ist gleich frei. Wahlweise nur in den Papierkorb (30 Tage zurückholbar).
+4. **Aus Gmail löschen mit Vorschau** – im Standard sofort endgültig: Der Speicher ist gleich frei, die Mails liegen nur noch im Archiv auf deinem Mac. Wer möchte, stellt auf „nur in den Papierkorb“ um.
 
 Ausführlich: [Gmail-Speicher freigeben](docs/gmail-speicher-freigeben.md)
 
 ## Warum keine Mail verloren geht
 
-- ✅ **Nur Geprüftes.** Aufgeräumt wird nur, was gesichert und geprüft ist – unmittelbar vorher wird jede Mail noch einmal mit Datei und Server verglichen. Was nicht passt, bleibt unangetastet.
-- 🎯 **Nur das Gewählte.** Erst in den Papierkorb, dann genau diese Mails endgültig – andere Mails im Papierkorb bleiben unberührt. Jeder Lauf steht im Löschprotokoll. Automatisch nur, wenn du es einschaltest: ab Version 22 nach einer Regel („Mails älter als …“). Einschalten geht nur nach Vorschau und Bestätigung, danach löscht die App ohne Rückfrage, jedes Mal erst nach Sicherung und Prüfung.
+- ✅ **Nur Geprüftes.** Gelöscht wird nur, was gesichert und geprüft ist – unmittelbar vorher wird jede Mail noch einmal mit Datei und Server verglichen. Was nicht passt, bleibt unangetastet.
+- 🎯 **Nur das Gewählte.** Endgültig gelöscht werden genau die gewählten Mails, keine anderen – auch im Papierkorb nicht. Jeder Lauf steht im Löschprotokoll. Automatisch nur, wenn du es einschaltest: ab Version 22 nach einer Regel („Mails älter als …“). Einschalten geht nur nach Vorschau und Bestätigung, danach löscht die App ohne Rückfrage, jedes Mal erst nach Sicherung und Prüfung.
 - 📂 **Offenes Format.** Standard-`.eml`-Dateien, die nie verändert werden und die jedes Mailprogramm öffnet. Time Machine sichert sie mit.
-- ↩️ **Jederzeit zurück.** Aufgeräumte Mails mit einem Klick wieder nach Gmail – mit Originaldatum, Labels und Markierungen.
+- ↩️ **Jederzeit zurück.** Gelöschte Mails mit einem Klick wieder nach Gmail – mit Originaldatum, Labels und Markierungen.
 - 🏠 **Alles bleibt bei dir.** Keine Cloud, kein Konto, keine Telemetrie. Optional verschlüsselt (AES-256).
 
 ## Was es kann
@@ -81,7 +81,7 @@ Keine Telemetrie, keine Werbung, keine Konten. Passwörter liegen nur im Schlüs
 
 ## English
 
-**Gmail storage full? Free up space without losing a single email.** Inbox Vault backs up and verifies all your email on your Mac (Gmail, iCloud and other IMAP providers), then deletes what you choose from Gmail – the messages stay readable, searchable and restorable on your Mac. Free, no account, no tracking. The app is available in English and German; the detailed guides are in German. [Website (English)](https://semmara.github.io/inbox-vault/en/)
+**Gmail storage full? Free up space without losing a single email.** Inbox Vault backs up and verifies all your email on your Mac (Gmail, iCloud and other IMAP providers), then deletes what you choose from Gmail – the messages stay readable, searchable and restorable on your Mac. Free, no account, no tracking. The app and all guides are available in English and German. [Website (English)](https://semmara.github.io/inbox-vault/en/)
 
 <a href="https://github.com/semmara/inbox-vault/releases/latest"><img alt="Download the latest version (macOS)" src="docs/bilder/laden-en.svg" width="300" height="56"></a>
 

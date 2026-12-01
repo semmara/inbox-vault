@@ -40,7 +40,7 @@ All folders **except Trash and Junk**, as with iCloud. The app recognizes specia
 
 Both work as with iCloud:
 
-- **[Free up storage](free-up-storage.md)** (“Delete from the Mailbox …”) moves messages to the Trash and, depending on the “Deleted messages” setting, deletes them there permanently right away. This only works if the app recognizes **exactly one Trash**. Otherwise it stays blocked for this account.
+- **[Free up storage](free-up-storage.md)** (“Delete from the Mailbox …”) deletes messages permanently right away (default) or only moves them to the Trash, depending on the “Deleted messages” setting. This only works if the app recognizes **exactly one Trash**. Otherwise it stays blocked for this account.
 - **[Restore](restore.md)** only adds messages, preferably to the original folder.
 
 Unlike Gmail, there are no labels, but folders. Otherwise, the process and the safety rules are the same.

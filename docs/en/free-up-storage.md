@@ -4,18 +4,18 @@ Since version 14, the feature is called **“Free Up Storage”** (up to version
 
 Mainly want to free up Gmail storage? The guide [Free up Gmail storage](free-up-gmail-storage.md) takes you from backing up to the finished result.
 
-**Important:** By default (since version 14), the messages on the server are **deleted permanently right away**. Afterwards, they are only in the archive on your Mac and can only be put back into the mailbox with [“Restore”](restore.md). So also back up your Mac with **Time Machine**. If you prefer to use the Trash, change the setting (see “Deleted messages”).
+**Important:** By default, the messages on the server are **deleted permanently right away**. Afterwards, they are only in the archive on your Mac and can only be put back into the mailbox with [“Restore”](restore.md). So also back up your Mac with **Time Machine**. If you want them moved to the Trash only, change the setting (see “Deleted messages”).
 
 ## Before the first deletion: update the archive
 
-When you first start a new version, the app asks whether to update the archive if the archive format has changed. Before that, it makes a copy of the management data. Your messages stay unchanged. With version 14, archive format 8 applies: The search index is rebuilt once (this can take a while for large archives), and version 12 and earlier can no longer open these archives afterwards. With version 17, archive format 9 applies; version 16 and earlier can no longer open these archives afterwards. With version 22, archive format 10 applies: Only the format number changes, and version 21 and earlier can no longer open these archives afterwards. The old app tells you this and explains why. A Time Machine backup beforehand makes sense.
+If a new version has changed the archive format, the app asks on first start whether to update the archive. Before that, it makes a copy of the management data. Your messages stay unchanged. This last happened with version 22 (archive format 10): Version 21 and earlier can no longer open these archives afterwards and explain why. A Time Machine backup beforehand makes sense.
 
 ## The “Deleted messages” setting
 
 **Settings** (⌘,) → **“Backup”** tab → **“Deleted messages:”**
 
-- **“Delete permanently right away (storage freed immediately)”** – default since version 14. Inbox Vault moves the messages to the provider's Trash and deletes exactly those messages there permanently right away. This only happens if they are backed up and verified right before. Other messages in the Trash are never touched. Afterwards, the messages are only in the archive.
-- **“Move to Trash (recoverable for 30 days)”** – this is how it worked up to version 12. The storage is only freed when you empty the Trash or after 30 days. After the deletion, the app shows a note and the **“Open Trash in Browser”** button.
+- **“Delete permanently right away (storage freed immediately)”** – default. Inbox Vault deletes the messages on the server permanently, and the storage is free immediately. This only happens if they are backed up and verified right before. Afterwards, the messages are only in the archive.
+- **“Move to Trash (recoverable for 30 days)”** – if you prefer. The messages stay in the provider's Trash. The storage is only freed when you empty the Trash or after 30 days. After the deletion, the app shows a note and the **“Open Trash in Browser”** button.
 
 The preview shows which mode applies: **“Destination: Permanently – afterwards only in the archive”** or **“Destination: Gmail Trash (recoverable for 30 days)”**.
 
@@ -52,23 +52,33 @@ Flagged messages are excluded by default. With the **“Include flagged messages
 - Right before, Inbox Vault checks every message file once more (SHA-256 checksum and size).
 - It also compares the message with the server: size, date received and beginning of the message, and for Gmail also the Gmail identifier.
 - **Anything that doesn't match stays untouched.** The result then says why.
-- Messages **always go to the provider's Trash first.** By default, Inbox Vault then permanently deletes exactly those messages there, but only if the server reports the identifier of the moved message and the check in the Trash matches. Otherwise the message stays in the Trash; the result says how many.
-- Inbox Vault never touches other messages in the Trash. This was tested live against a Gmail test account: Only the app's own messages disappeared from the Trash; messages that had been there before stayed.
+- **Only exactly the messages you chose are deleted**, never others, not in the Trash either. This was tested live against a Gmail test account: Only the app's own messages disappeared; messages that had been in the Trash before stayed. With iCloud and other providers, deleting has only been tested against a simulated server.
 - In Gmail, a message thereby leaves all its labels.
 - If an [alarm for unusual loss](back-up.md) is open (since version 17), deleting is blocked until you have answered.
 - Right before deleting, the app saves the current labels and flags (since version 17). If that fails, the message stays on the server.
-- For backing up, Inbox Vault still connects read-only. Only for deleting does the app open a connection of its own, which can only move the selected messages (or those covered by the rule you turned on) and delete exactly those messages in the Trash.
+- For backing up, Inbox Vault still connects read-only. Only for deleting does the app open a connection of its own, which can only delete the selected messages (or those covered by the rule you turned on).
+
+### How permanent deletion works
+
+By default, Inbox Vault works in batches of at most 100 messages. Each batch is completed right away:
+
+1. The messages go to the provider's Trash for a moment. The server reports which identifier each message has there.
+2. Inbox Vault compares each of these messages with the file in the archive once more.
+3. Exactly the messages that match are deleted permanently. Afterwards, the app checks that they are really gone.
+
+So the Trash is only a stopover. A message stays there only if the server reports no identifier, the comparison doesn't match, the server reports an error, the connection is lost, or the app ends in the middle. The result gives the number.
 
 ## If the server reports an error (since version 23)
 
 - If the server rejects a command during deletion or the connection is lost, the app **waits** (10, 30, then 120 seconds) and reconnects. It looks on the server for what has already happened and continues in smaller steps. Until then, the window says “The server rejected a command or the connection was lost. Continuing shortly …”.
 - Without progress, it stops after three attempts, and after ten in total. If the sign-in is rejected, it does not try again.
-- With “Delete permanently right away”, each batch is moved **and right away** deleted permanently. Up to version 22, the app first moved all messages to the Trash. If the run ended before, they stayed there.
+- If the server carries out a command but reports an error anyway, the app lacks the identifiers of the moved messages. It then does **not** delete them permanently because it could not identify them safely: at most one batch per error (100 messages, 25 after the first error). The provider deletes these messages along with its Trash. They are in the archive in any case.
+- Up to version 22, the app first moved all messages to the Trash and deleted them afterwards. If the run ended before, they stayed there.
 - **Tested and not tested:** No server error occurred in the tests with a Gmail test account. Continuing has therefore only been tested with a simulated server.
 
 ## Left in the Trash (since version 23)
 
-If an earlier run with “Delete permanently right away” only got as far as moving messages to the Trash, the **“Free Up Storage”** page shows the section **“Left in the Trash”**. This also applies to runs from older versions (since version 14).
+If an earlier run with “Delete permanently right away” only got as far as moving messages to the Trash and received their identifiers, the **“Free Up Storage”** page shows the section **“Left in the Trash”**. This also applies to runs from older versions (since version 14).
 
 - **“Delete Permanently …”** first shows a preview. Deletion only happens after you confirm, **never automatically**.
 - Only messages that Inbox Vault itself moved to the Trash and whose identifier is in the deletion log are deleted. Each one is verified again and compared with the Trash first. This connection cannot move anything.
@@ -111,7 +121,7 @@ After the deletion, Inbox Vault shows:
 
 ## Deletion Log
 
-Every run is recorded in the archive, in the file `log/cleanup.jsonl` in the account folder. On the **“Free Up Storage”** page, you see the runs as an expandable list. Since version 19, each run shows how many messages were **permanently deleted** (only in the archive), **moved to the Trash**, or have an **unknown outcome** (server error or connection interrupted). Up to version 18, it only said “deleted” and always named the Trash, even after permanent deletion. With **“Show in Finder”**, you open the folder. Since version 22, runs of the automatic deletion are marked **“Automatic”** in the log.
+Every run is recorded in the archive, in the file `log/cleanup.jsonl` in the account folder. On the **“Free Up Storage”** page, you see the runs as an expandable list. Each run shows how many messages were **permanently deleted** (only in the archive), **moved to the Trash**, or have an **unknown outcome** (server error or connection interrupted). With **“Show in Finder”**, you open the folder. Since version 22, runs of the automatic deletion are marked **“Automatic”** in the log.
 
 ## Delete automatically (since version 22)
 

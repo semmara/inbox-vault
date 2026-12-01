@@ -96,7 +96,7 @@ Ab Version 4 prüft Inbox Vault die neu gesicherten Mails automatisch (Prüfsumm
 
 Nichts. Für die Sicherung verbindet sich Inbox Vault nur lesend. Es wird nichts verschoben oder gelöscht, und auch der Gelesen-Status deiner Mails bleibt unverändert.
 
-Nur wenn du selbst **Speicher freigibst**, verschiebt die App die von dir ausgewählten Mails in den Papierkorb des Anbieters und löscht sie ab Version 14 im Standard dort sofort endgültig, über eine eigene Verbindung und erst nach einer Vorschau. Ab Version 22 tut sie das auch von selbst, aber nur, wenn du für ein Konto [„Automatisch löschen“](aufraeumen.md#automatisch-löschen-ab-version-22) mit einer Regel bestätigt hast. Siehe [Speicher freigeben](aufraeumen.md).
+Nur wenn du selbst **Speicher freigibst**, löscht die App die von dir ausgewählten Mails auf dem Server, im Standard sofort endgültig, über eine eigene Verbindung und erst nach einer Vorschau. Ab Version 22 tut sie das auch von selbst, aber nur, wenn du für ein Konto [„Automatisch löschen“](aufraeumen.md#automatisch-löschen-ab-version-22) mit einer Regel bestätigt hast. Siehe [Speicher freigeben](aufraeumen.md). Und nur wenn du [wiederherstellst](wiederherstellen.md), fügt sie Mails hinzu.
 
 ## Wo liegen die Mails?
 
