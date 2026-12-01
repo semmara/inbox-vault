@@ -75,7 +75,7 @@ wide: true
     <p>Invoices and receipts from all years in one place – found by subject and file names, locally. “Save Documents …” puts the PDFs into a folder.</p>
     <p><a href="invoices.html">Invoices</a> · <a href="export.html">Export</a></p>
   </div>
-  <img src="../bilder/invoices-en-light.png" alt="Invoices page with matching messages">
+  <img src="../bilder/invoices-en-light.png" alt="Message list with the filter “Invoices and receipts”">
 </div>
 
 <div class="feature">

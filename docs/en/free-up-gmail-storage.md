@@ -72,6 +72,7 @@ Deleted messages stay completely available in Inbox Vault:
 - **Only what is backed up and verified** is deleted.
 - **Right before,** Inbox Vault checks every message file once more and compares the message with the server: size, date received, beginning of the message and Gmail identifier. **Anything that doesn't match stays untouched.**
 - Messages **always go to the Trash first.** They are only deleted permanently if Gmail reports the identifier of the moved message and the check in the Trash matches; otherwise the message stays in the Trash.
+- If Gmail reports an error along the way, the app waits, looks and continues (since version 23). What stays in the Trash then is shown under [“Left in the Trash”](free-up-storage.md#left-in-the-trash-since-version-23).
 - In the Trash, Inbox Vault deletes **only exactly its own messages**, never others. This was tested live against a Gmail test account.
 - The `.eml` files on your Mac are **never modified.** They are standard files that any mail app can open, even without Inbox Vault.
 - Every run is recorded in the **Deletion Log** (“Free Up Storage” page).

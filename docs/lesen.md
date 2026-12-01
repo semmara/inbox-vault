@@ -8,7 +8,6 @@ Für jedes Konto gibt es einen Abschnitt mit der Kontoadresse als Überschrift. 
 
 - **„Sicherung“**: die [Sicherungsansicht](sichern.md),
 - **„Analyse“**: zeigt, wo der Speicher steckt ([Anleitung](analyse.md)),
-- **„Rechnungen“**: findet Rechnungen und Belege ([Anleitung](rechnungen.md)),
 - **„Speicher freigeben“** (bis Version 12 „Aufräumen“): Mails aus dem Postfach löschen, damit beim Anbieter Speicher frei wird ([Anleitung](aufraeumen.md)),
 - **„Wiederherstellen“**: Mails zurück ins Postfach legen oder exportieren ([Anleitung](wiederherstellen.md)).
 
@@ -18,7 +17,7 @@ Darunter folgt die Zwischenüberschrift **„Postfächer“** (bei Gmail **„La
 - **„Extern gelöscht“** (ab Version 17, nur wenn es solche Mails gibt): Mails, die nicht mehr auf dem Server liegen und nicht von Inbox Vault gelöscht wurden,
 - den **Ordnern** bzw. bei Gmail den **Labels**. Die Systemlabels von Gmail heißen „Posteingang“, „Markiert“, „Wichtig“, „Gesendet“ und „Entwürfe“.
 
-(Bis Version 11 standen „Sicherung“ und „Alle Mails“ oben, die Funktionen „Analyse“, „Aufräumen“ (heute „Speicher freigeben“) und „Wiederherstellen“ unter den Postfächern.)
+(In Version 12 bis 22 gab es hier auch den Eintrag „Rechnungen“. Ab Version 23 ist das ein [Filter](#filtern-ab-version-19). Bis Version 11 standen „Sicherung“ und „Alle Mails“ oben, die Funktionen „Analyse“, „Aufräumen“ (heute „Speicher freigeben“) und „Wiederherstellen“ unter den Postfächern.)
 
 Die Zahl der ungelesenen Mails steht als Kennzeichen daneben.
 
@@ -45,24 +44,29 @@ Neue Mails erscheinen laufend. Solange du eine Mail gewählt oder die Liste gesc
 
 Mit **⌘-Klick** wählst du einzelne Mails dazu, mit **⇧-Klick** einen ganzen Bereich. [Speicher freigeben](aufraeumen.md), [Wiederherstellen](wiederherstellen.md) und [Exportieren](exportieren.md) wirken dann auf alle gewählten Mails. Gewählte Konversationen zählen immer mit allen Mails.
 
+### Leiste über der Liste (ab Version 23)
+
+Direkt über der Liste steht eine Leiste. Links nennt sie die geltende Reihenfolge, zum Beispiel „Neueste zuerst“, rechts stehen „Filtern“ und „Nach Konversationen ordnen“. Bis Version 22 lagen diese drei in der Symbolleiste. Dort sind jetzt nur noch Löschen, „Aktionen“ und die Suche.
+
 ### Sortieren (ab Version 19)
 
-Das Menü **„Sortieren“** (Kreis mit zwei Pfeilen in der Symbolleiste) ordnet die Liste nach **Datum**, **Absender**, **Betreff** oder **Größe**, jeweils in beiden Richtungen. Standard ist Datum, neueste zuerst. Beim Betreff stehen Antworten („Re:“, „AW:“) beim ursprünglichen Betreff, und Zahlen werden nach ihrem Wert sortiert. Die Reihenfolge gilt für alle Postfächer und bleibt erhalten. Beim Sortieren nach Größe zeigt die Liste einzelne Mails.
+Ein Klick auf die Reihenfolge in der Leiste öffnet das Menü zum Sortieren. Es ordnet die Liste nach **Datum**, **Absender**, **Betreff** oder **Größe**, jeweils in beiden Richtungen. Standard ist Datum, neueste zuerst. Beim Betreff stehen Antworten („Re:“, „AW:“) beim ursprünglichen Betreff, und Zahlen werden nach ihrem Wert sortiert. Die Reihenfolge gilt für alle Postfächer und bleibt erhalten. Beim Sortieren nach Größe zeigt die Liste einzelne Mails.
 
 ### Filtern (ab Version 19)
 
 Das Menü **„Filtern“** (Kreis mit drei Linien) zeigt nur bestimmte Mails:
 
 - **„Ungelesen“**, **„Markiert“**, **„Mit Anhang“**,
+- **„Rechnungen und Belege“** (ab Version 23, siehe [Rechnungen](rechnungen.md)),
 - **„Ort“**: auf dem Server, im Papierkorb des Servers, nur noch im Archiv oder extern gelöscht,
 - **„Zeitraum“**: letzte 7 Tage, letzte 30 Tage, letzte 12 Monate oder älter als 1 Jahr,
 - **„Größe“**: ab 1, 5, 10 oder 25 MB.
 
-Mehrere Bedingungen müssen zusammen zutreffen. Solange ein Filter wirkt, ist das Symbol ausgefüllt, und eine Leiste über der Liste zeigt die Bedingungen und die Zahl der sichtbaren Mails. **„Zurücksetzen“** hebt ihn auf. Er gilt nur für das gerade gewählte Postfach, auch zusammen mit der Suche. Die Liste zeigt dann einzelne Mails, und Löschen, Wiederherstellen und Exportieren wirken nur auf die sichtbaren.
+Mehrere Bedingungen müssen zusammen zutreffen. Solange ein Filter wirkt, ist das Symbol ausgefüllt, und eine Zeile darunter zeigt die Bedingungen und die Zahl der sichtbaren Mails. **„Zurücksetzen“** hebt ihn auf. Er gilt nur für das gerade gewählte Postfach, auch zusammen mit der Suche. Die Liste zeigt dann einzelne Mails, und Löschen, Wiederherstellen und Exportieren wirken nur auf die sichtbaren.
 
 ### Nach Konversationen ordnen
 
-Standardmäßig sind die Mails nach Konversationen geordnet. Neben dem Absender steht dann die Zahl der Mails der Konversation. Wählst du eine Konversation, stehen ihre Mails oben, und die neueste ist ausgewählt. Mit dem Knopf **„Nach Konversationen ordnen“** in der Symbolleiste schaltest du die Ordnung ein und aus.
+Standardmäßig sind die Mails nach Konversationen geordnet. Neben dem Absender steht dann die Zahl der Mails der Konversation. Wählst du eine Konversation, stehen ihre Mails oben, und die neueste ist ausgewählt. Mit dem Knopf **„Nach Konversationen ordnen“** in der Leiste über der Liste schaltest du die Ordnung ein und aus.
 
 ## Mailansicht
 

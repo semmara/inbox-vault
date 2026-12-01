@@ -20,6 +20,8 @@ Ab Version 11 kannst du in der Übersicht den Schalter **„Archiv verschlüssel
 
 Danach erscheint das Konto in der Seitenleiste. Wie du die erste Sicherung startest, steht unter [Sichern](sichern.md).
 
+**Schreibweise der Adresse:** Inbox Vault speichert die Adresse immer in Kleinbuchstaben. Wurde ein Konto früher mit Großbuchstaben eingerichtet, berichtigt Version 23 das beim ersten Start einmalig, auch im Namen des Kontoordners. Die Mails bleiben unverändert. Klappt es dabei nicht, versucht die App es beim nächsten Start wieder. Bei einem verschlüsselten Konto wird der Ordner nur umbenannt, wenn das Archiv dabei nicht geöffnet ist. Time Machine sichert einen umbenannten Ordner möglicherweise einmal vollständig neu.
+
 ## Das Passwort
 
 Das Passwort wird nur im macOS-Schlüsselbund dieses Macs gespeichert, nicht im Archiv und nicht in Dateien.

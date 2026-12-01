@@ -1,6 +1,16 @@
 # Rechnungen finden und sichern
 
-Ab Version 12 gibt es je Konto in der Seitenleiste den Eintrag **„Rechnungen“**. Er hilft dir, Rechnungen und Belege aus dem Archiv zusammenzusuchen, zum Beispiel für die Steuer.
+Mit dem Filter **„Rechnungen und Belege“** suchst du Rechnungen und Belege aus dem Archiv zusammen, zum Beispiel für die Steuer.
+
+1. Wähle in der Seitenleiste ein Postfach, zum Beispiel **„Alle Mails“**.
+2. Klicke in der Leiste über der Liste auf **„Filtern“** (Kreis mit drei Linien).
+3. Wähle **„Rechnungen und Belege“**.
+
+Der Filter lässt sich mit anderen Filtern verbinden, zum Beispiel mit „Zeitraum“. Mit **„Zurücksetzen“** siehst du wieder alle Mails.
+
+So ist es ab Version 23. In Version 12 bis 22 gab es dafür je Konto den Eintrag „Rechnungen“ in der Seitenleiste.
+
+![Mailliste mit dem Filter „Rechnungen und Belege“ und „Belege sichern …“](bilder/invoices-de-light.png)
 
 ## Wie wird gesucht?
 
@@ -17,7 +27,7 @@ Prüfe das Ergebnis deshalb selbst. Die normale [Suche](lesen.md) (⌘F) und die
 
 ## Belege sichern
 
-Unten steht **„Belege sichern …“**. Du wählst einen Ort, und die App legt dort einen **neuen Ordner** an. Darin liegen die **PDFs und Anhänge mit passendem Namen** der gefundenen Mails (keine Logos und eingebetteten Bilder). Jede Mail wird vorher geprüft. Das Archiv bleibt unverändert, vorhandene Dateien werden nicht überschrieben.
+Solange der Filter eingeschaltet ist und die Liste Treffer hat, steht unter der Liste **„Belege sichern …“**. Es wirkt auf die sichtbaren Mails. Bei einer Suche mit 2000 oder mehr Treffern fehlt es, grenze sie dann ein. Du wählst einen Ort, und die App legt dort einen **neuen Ordner** an. Darin liegen die **PDFs und Anhänge mit passendem Namen** der gefundenen Mails (keine Logos und eingebetteten Bilder). Jede Mail wird vorher geprüft. Das Archiv bleibt unverändert, vorhandene Dateien werden nicht überschrieben.
 
 Weitere Möglichkeiten, Mails und Anhänge herauszubekommen, stehen unter [Exportieren](exportieren.md).
 

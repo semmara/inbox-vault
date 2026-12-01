@@ -74,7 +74,7 @@ wide: true
     <p>Rechnungen und Belege aus allen Jahren an einer Stelle – gefunden über Betreff und Dateinamen, nur lokal. „Belege sichern …“ legt die PDFs in einen Ordner.</p>
     <p><a href="rechnungen.html">Rechnungen</a> · <a href="exportieren.html">Exportieren</a></p>
   </div>
-  <img src="bilder/invoices-de-light.png" alt="Seite Rechnungen mit gefundenen Mails">
+  <img src="bilder/invoices-de-light.png" alt="Mailliste mit dem Filter „Rechnungen und Belege“">
 </div>
 
 <div class="feature">

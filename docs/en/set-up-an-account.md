@@ -20,6 +20,8 @@ Since version 11, you can turn on the **“Encrypt archive”** switch in the ov
 
 After that, the account appears in the sidebar. How to start the first backup is explained in [Back up](back-up.md).
 
+**Spelling of the address:** Inbox Vault always stores the address in lower case. If an account was set up with capital letters earlier, version 23 corrects this once at the first start, also in the name of the account folder. The messages stay unchanged. If it does not work then, the app tries again at the next start. For an encrypted account, the folder is only renamed if the archive is not open at that time. Time Machine may back up a renamed folder completely again once.
+
 ## The password
 
 The password is stored only in the macOS keychain of this Mac, not in the archive and not in files.

@@ -8,7 +8,6 @@ Each account has a section with the account address as its heading. Since versio
 
 - **“Backup”**: the [backup view](back-up.md),
 - **“Analysis”**: shows where the storage goes ([guide](analysis.md)),
-- **“Invoices”**: finds invoices and receipts ([guide](invoices.md)),
 - **“Free Up Storage”** (called “Clean Up” up to version 12): delete messages from the mailbox so that storage is freed at the provider ([guide](free-up-storage.md)),
 - **“Restore”**: put messages back into the mailbox or export them ([guide](restore.md)).
 
@@ -18,7 +17,7 @@ Below that comes the subheading **“Mailboxes”** (with Gmail **“Labels”**
 - **“Deleted elsewhere”** (since version 17, only if there are such messages): messages that are no longer on the server and were not deleted by Inbox Vault,
 - the **folders** or, with Gmail, the **labels**. The system labels of Gmail are called “Inbox”, “Starred”, “Important”, “Sent” and “Drafts”.
 
-(Up to version 11, “Backup” and “All Mail” were at the top, and the functions “Analysis”, “Clean Up” (now “Free Up Storage”) and “Restore” were below the mailboxes.)
+(In versions 12 to 22, there was also the item “Invoices” here. Since version 23, it is a [filter](#filter-since-version-19). Up to version 11, “Backup” and “All Mail” were at the top, and the functions “Analysis”, “Clean Up” (now “Free Up Storage”) and “Restore” were below the mailboxes.)
 
 The number of unread messages appears as a badge next to it.
 
@@ -45,24 +44,29 @@ New messages keep appearing. As long as you have chosen a message or scrolled th
 
 With **⌘-click** you add single messages, with **⇧-click** a whole range. [Free Up Storage](free-up-storage.md), [Restore](restore.md) and [Export](export.md) then apply to all chosen messages. Chosen conversations always count with all their messages.
 
+### Bar above the list (since version 23)
+
+There is a bar directly above the list. On the left, it names the current order, for example “Newest First”; on the right are “Filter” and “Organize by Conversation”. Up to version 22, these three were in the toolbar. Now only deleting, “Actions” and the search are there.
+
 ### Sort (since version 19)
 
-The **“Sort”** menu (circle with two arrows in the toolbar) orders the list by **Date**, **Sender**, **Subject** or **Size**, in either direction. The default is date, newest first. For subjects, replies (“Re:”, “AW:”) are placed with the original subject, and numbers are sorted by value. The order applies to all mailboxes and is kept. When sorting by size, the list shows single messages.
+A click on the order in the bar opens the menu for sorting. It orders the list by **Date**, **Sender**, **Subject** or **Size**, in either direction. The default is date, newest first. For subjects, replies (“Re:”, “AW:”) are placed with the original subject, and numbers are sorted by value. The order applies to all mailboxes and is kept. When sorting by size, the list shows single messages.
 
 ### Filter (since version 19)
 
 The **“Filter”** menu (circle with three lines) shows only certain messages:
 
 - **“Unread”**, **“Flagged”**, **“With Attachments”**,
+- **“Invoices and receipts”** (since version 23, see [Invoices](invoices.md)),
 - **“Location”**: on the server, in the server’s Trash, only in the archive, or deleted elsewhere,
 - **“Period”**: last 7 days, last 30 days, last 12 months, or older than 1 year,
 - **“Size”**: 1, 5, 10 or 25 MB or larger.
 
-Several conditions must all apply. While a filter is on, the symbol is filled, and a bar above the list shows the conditions and the number of visible messages. **“Reset”** removes it. It applies only to the mailbox you are viewing, also together with search. The list then shows single messages, and deleting, restoring and exporting apply only to the visible ones.
+Several conditions must all apply. While a filter is on, the symbol is filled, and a line below it shows the conditions and the number of visible messages. **“Reset”** removes it. It applies only to the mailbox you are viewing, also together with search. The list then shows single messages, and deleting, restoring and exporting apply only to the visible ones.
 
 ### Organize by conversation
 
-By default, messages are organized by conversation. Next to the sender, the number of messages in the conversation is shown. If you choose a conversation, its messages are at the top, and the newest one is selected. With the **“Organize by Conversation”** button in the toolbar, you turn the organization on and off.
+By default, messages are organized by conversation. Next to the sender, the number of messages in the conversation is shown. If you choose a conversation, its messages are at the top, and the newest one is selected. With the **“Organize by Conversation”** button in the bar above the list, you turn the organization on and off.
 
 ## Message view
 

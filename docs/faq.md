@@ -6,6 +6,9 @@ Es sichert und prüft zuerst alle Mails auf deinem Mac. Danach löschst du gezie
 ## Kann dabei eine Mail verloren gehen?
 Inbox Vault löscht nur Mails, die gesichert und geprüft sind, und vergleicht jede unmittelbar vorher noch einmal mit Datei und Server. Was nicht passt, bleibt auf dem Server. Im Standard werden die Mails zuerst in den Papierkorb verschoben und genau diese dann dort endgültig gelöscht; danach liegen sie nur noch im Archiv auf deinem Mac. Wer lieber den Papierkorb nutzt (30 Tage zurückholbar), stellt das unter Einstellungen → „Sicherung“ → „Gelöschte Mails“ um. Die gesicherten `.eml`-Dateien werden nie verändert. Sichere deinen Mac zusätzlich mit Time Machine, denn gelöschte Mails liegen danach nur noch im Archiv. Details: [Speicher freigeben](aufraeumen.md).
 
+## Das Löschen endete mit einem Fehler. Was nun?
+Verloren ist nichts: Die Mails sind im Archiv. Ab Version 23 macht die App nach einem Serverfehler selbst weiter. Was ein früherer Lauf mit „Sofort endgültig löschen“ im Papierkorb gelassen hat, steht auf der Seite „Speicher freigeben“ unter „Im Papierkorb verblieben“ und lässt sich dort nach einer Vorschau endgültig löschen. Siehe [Im Papierkorb verblieben](aufraeumen.md#im-papierkorb-verblieben-ab-version-23).
+
 ## Werden Mails automatisch gelöscht, wenn sie älter als X sind?
 Nur, wenn du es einschaltest (ab Version 22). Die Regel „Mails älter als …“ (Seitenleiste → „Speicher freigeben“) läuft sonst nur, wenn du „Regel anwenden …“ klickst und die Vorschau bestätigst. Mit „Automatisch löschen“ (standardmäßig aus, nur nach Vorschau und Bestätigung, nur bei automatisch gesicherten Konten) wendet die App die Regel je Konto von selbst und ohne weitere Rückfrage an, aber jedes Mal erst nach einer vollständigen, geprüften Sicherung mit Abgleich. Siehe [Automatisch löschen](aufraeumen.md#automatisch-löschen-ab-version-22).
 
@@ -19,7 +22,7 @@ Gmail und iCloud, jeweils per IMAP mit einem App-Passwort. Ab Version 12 auch an
 Ja, ab Version 12 über „Anderer Anbieter (IMAP)“. Bei GMX und WEB.DE schaltest du IMAP vorher in den Einstellungen ein, bei der Telekom brauchst du ein eigenes „Passwort für E-Mail-Programme“. Siehe [Eigener IMAP-Server](eigener-imap-server.md).
 
 ## Wie finde ich meine Rechnungen?
-Ab Version 12 über den Eintrag „Rechnungen“ in der Seitenleiste. Die App sucht lokal nach Stichwörtern wie „Rechnung“ oder „Invoice“ in Betreff und Anhangsnamen. Das ist eine Heuristik, prüfe das Ergebnis selbst. Siehe [Rechnungen](rechnungen.md).
+Ab Version 23 mit dem Filter „Rechnungen und Belege“ über der Mailliste (in Version 12 bis 22 über den Eintrag „Rechnungen“ in der Seitenleiste). Die App sucht lokal nach Stichwörtern wie „Rechnung“ oder „Invoice“ in Betreff und Anhangsnamen. Das ist eine Heuristik, prüfe das Ergebnis selbst. Siehe [Rechnungen](rechnungen.md).
 
 ## Kann ich von Gmail nach iCloud umziehen?
 Ja, am besten mit Version 15 oder neuer (in Version 12 und 14 hatte diese Funktion eine Sicherheitslücke): Richte das iCloud-Konto in der App ein und wähle beim Wiederherstellen aus dem Gmail-Archiv unter „Ziel:“ das iCloud-Konto. Die Mails kommen in Unterordner von „Inbox Vault Wiederhergestellt“; vorhandene Postfächer bleiben unberührt. Siehe [Wiederherstellen](wiederherstellen.md).

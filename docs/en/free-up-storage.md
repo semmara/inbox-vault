@@ -59,6 +59,26 @@ Flagged messages are excluded by default. With the **“Include flagged messages
 - Right before deleting, the app saves the current labels and flags (since version 17). If that fails, the message stays on the server.
 - For backing up, Inbox Vault still connects read-only. Only for deleting does the app open a connection of its own, which can only move the selected messages (or those covered by the rule you turned on) and delete exactly those messages in the Trash.
 
+## If the server reports an error (since version 23)
+
+- If the server rejects a command during deletion or the connection is lost, the app **waits** (10, 30, then 120 seconds) and reconnects. It looks on the server for what has already happened and continues in smaller steps. Until then, the window says “The server rejected a command or the connection was lost. Continuing shortly …”.
+- Without progress, it stops after three attempts, and after ten in total. If the sign-in is rejected, it does not try again.
+- With “Delete permanently right away”, each batch is moved **and right away** deleted permanently. Up to version 22, the app first moved all messages to the Trash. If the run ended before, they stayed there.
+- **Tested and not tested:** No server error occurred in the tests with a Gmail test account. Continuing has therefore only been tested with a simulated server.
+
+## Left in the Trash (since version 23)
+
+If an earlier run with “Delete permanently right away” only got as far as moving messages to the Trash, the **“Free Up Storage”** page shows the section **“Left in the Trash”**. This also applies to runs from older versions (since version 14).
+
+- **“Delete Permanently …”** first shows a preview. Deletion only happens after you confirm, **never automatically**.
+- Only messages that Inbox Vault itself moved to the Trash and whose identifier is in the deletion log are deleted. Each one is verified again and compared with the Trash first. This connection cannot move anything.
+- **Starred messages, messages you brought back and all other messages in the Trash stay.** Anything that doesn't match stays there, too, and continues to be shown.
+- If it is **unclear** for messages whether they were deleted, the app looks on the server without deleting these messages. If that is all there is to do, the button is called **“Find Out …”**. If the app finds a message neither in its old place nor unambiguously in the Trash, it stays unclear.
+- Afterwards, the messages are only in the archive. If you want to keep them instead, bring them back from the Trash in webmail before the provider empties it.
+- **Tested and not tested:** Deleting what was left has been tested with a Gmail test account and a few messages, **not** with iCloud and other providers.
+
+![Preview “Permanently delete what was left in the Trash”](../bilder/leftovers-en-light.png)
+
 ## Stop during deletion
 
 With **“Cancel”**, the batch that is currently running is still finished. The rest stays untouched on the server.
@@ -69,7 +89,7 @@ After the deletion, Inbox Vault shows:
 
 - number and size of the messages deleted or moved to the Trash,
 - skipped messages with the reason,
-- if the connection was interrupted: how many messages are unclear (at most they are still in the Trash; in the archive they are in any case),
+- after a server error or an interruption: how many messages are still in the Trash and for how many it is unclear whether they were deleted (since version 23, you can find out on the “Free Up Storage” page; they are in the archive in any case),
 - in Trash mode, a note and the **“Open Trash in Browser”** button,
 - expandable **“Technical Details”**.
 
@@ -91,7 +111,7 @@ After the deletion, Inbox Vault shows:
 
 ## Deletion Log
 
-Every run is recorded in the archive, in the file `log/cleanup.jsonl` in the account folder. On the **“Free Up Storage”** page, you see the runs as an expandable list. Since version 19, each run shows how many messages were **permanently deleted** (only in the archive), **moved to the Trash**, or have an **unknown outcome** (connection interrupted). Up to version 18, it only said “deleted” and always named the Trash, even after permanent deletion. With **“Show in Finder”**, you open the folder. Since version 22, runs of the automatic deletion are marked **“Automatic”** in the log.
+Every run is recorded in the archive, in the file `log/cleanup.jsonl` in the account folder. On the **“Free Up Storage”** page, you see the runs as an expandable list. Since version 19, each run shows how many messages were **permanently deleted** (only in the archive), **moved to the Trash**, or have an **unknown outcome** (server error or connection interrupted). Up to version 18, it only said “deleted” and always named the Trash, even after permanent deletion. With **“Show in Finder”**, you open the folder. Since version 22, runs of the automatic deletion are marked **“Automatic”** in the log.
 
 ## Delete automatically (since version 22)
 

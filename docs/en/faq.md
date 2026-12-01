@@ -6,6 +6,9 @@ It first backs up and verifies all your messages on your Mac. Afterwards you del
 ## Can a message get lost?
 Inbox Vault only deletes messages that are backed up and verified, and compares each one against the file and the server once more right before. Anything that doesn't match stays on the server. By default, the messages are first moved to the Trash and then exactly those messages are permanently deleted there; afterwards they are only in the archive on your Mac. If you prefer to use the Trash (recoverable for 30 days), change this under Settings → “Backup” → “Deleted messages”. The backed-up `.eml` files are never modified. Also back up your Mac with Time Machine, because deleted messages are then only in the archive. Details: [Free up storage](free-up-storage.md).
 
+## Deleting ended with an error. What now?
+Nothing is lost: The messages are in the archive. Since version 23, the app continues by itself after a server error. What an earlier run with “Delete permanently right away” left in the Trash is on the “Free Up Storage” page under “Left in the Trash”; there you can delete it permanently after a preview. See [Left in the Trash](free-up-storage.md#left-in-the-trash-since-version-23).
+
 ## Are messages deleted automatically when they are older than X?
 Only if you turn it on (since version 22). Otherwise, the rule “Messages older than …” (sidebar → “Free Up Storage”) runs only when you click “Apply Rule …” and confirm the preview. With “Delete automatically” (off by default, only after a preview and confirmation, only for automatically backed-up accounts), the app applies the rule by itself for each account without asking again, but each time only after a complete, verified backup with a comparison. See [Delete automatically](free-up-storage.md#delete-automatically-since-version-22).
 
@@ -19,7 +22,7 @@ Gmail and iCloud, each via IMAP with an app password. Since version 12, also oth
 Yes, since version 12 via “Other Provider (IMAP)”. For GMX and WEB.DE, you turn on IMAP in the settings beforehand; for Telekom you need a separate “password for email programs”. See [Custom IMAP server](custom-imap-server.md).
 
 ## How do I find my invoices?
-Since version 12 via the “Invoices” item in the sidebar. The app searches locally for keywords such as “Rechnung” or “Invoice” in subjects and attachment names. This is a heuristic; check the result yourself. See [Invoices](invoices.md).
+Since version 23 with the filter “Invoices and receipts” above the message list (in versions 12 to 22 via the “Invoices” item in the sidebar). The app searches locally for keywords such as “Rechnung” or “Invoice” in subjects and attachment names. This is a heuristic; check the result yourself. See [Invoices](invoices.md).
 
 ## Can I move from Gmail to iCloud?
 Yes, preferably with version 15 or later (in versions 12 and 14 this feature had a security flaw): Set up the iCloud account in the app and, when restoring from the Gmail archive, choose the iCloud account under “Destination:”. The messages go into subfolders of “Inbox Vault Wiederhergestellt” (German for “Inbox Vault Restored”); existing mailboxes stay untouched. See [Restore](restore.md).

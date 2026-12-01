@@ -1,6 +1,16 @@
 # Find and save invoices
 
-Since version 12, each account has the **“Invoices”** item in the sidebar. It helps you collect invoices and receipts from the archive, for example for taxes.
+With the filter **“Invoices and receipts”**, you collect invoices and receipts from the archive, for example for taxes.
+
+1. Choose a mailbox in the sidebar, for example **“All Mail”**.
+2. In the bar above the list, click **“Filter”** (circle with three lines).
+3. Choose **“Invoices and receipts”**.
+
+The filter can be combined with other filters, for example with “Period”. With **“Reset”**, you see all messages again.
+
+This is how it works since version 23. In versions 12 to 22, each account had the item “Invoices” in the sidebar for this.
+
+![Message list with the filter “Invoices and receipts” and “Save Documents …”](../bilder/invoices-en-light.png)
 
 ## How does the search work?
 
@@ -17,7 +27,7 @@ So check the result yourself. The normal [search](read.md) (⌘F) and multiple s
 
 ## Save documents
 
-At the bottom, there is **“Save Documents …”**. You choose a location, and the app creates a **new folder** there. In it are the **PDFs and attachments with a matching name** from the messages found (no logos or embedded images). Every message is verified first. The archive stays unchanged, and existing files are not overwritten.
+As long as the filter is on and the list has matches, **“Save Documents …”** is below the list. It applies to the visible messages. For a search with 2000 or more matches, it is not shown; narrow the search down then. You choose a location, and the app creates a **new folder** there. In it are the **PDFs and attachments with a matching name** from the messages found (no logos or embedded images). Every message is verified first. The archive stays unchanged, and existing files are not overwritten.
 
 Other ways to get messages and attachments out are described under [Export](export.md).
 

@@ -1,5 +1,36 @@
 # Änderungen
 
+## Version 23 – 01.12.2026
+
+Verbessert: Speicher freigeben trotz Serverfehler
+- Lehnt der Server beim Löschen einen Befehl ab oder bricht die Verbindung ab, hört die App nicht mehr auf. Sie wartet (10, 30, dann 120 Sekunden), verbindet sich neu, sieht am Server nach, was schon geschehen ist, und macht in kleineren Schritten weiter. Ohne Fortschritt hört sie nach drei Versuchen auf, insgesamt nach zehn. Anlass: Gmail brach einen großen Lauf mit „System Error“ ab.
+- Mit „Sofort endgültig löschen“ wird jetzt jeder Block verschoben und gleich endgültig gelöscht. Bisher wurden erst alle Mails in den Papierkorb gelegt. Endete der Lauf vorher, blieben sie dort liegen.
+- Bleibt bei einer Mail offen, ob sie gelöscht wurde, lässt sich das auf der Seite „Speicher freigeben“ klären. Die Meldungen dazu sind berichtigt und genauer.
+
+Neu: „Im Papierkorb verblieben“
+- Hat ein früherer Lauf mit „Sofort endgültig löschen“ Mails nur noch in den Papierkorb gelegt, erscheinen sie auf der Seite „Speicher freigeben“. Mit „Endgültig löschen …“ holst du das nach, nur nach Vorschau und Bestätigung, **nie automatisch**.
+- Gelöscht werden nur Mails, die Inbox Vault selbst in den Papierkorb gelegt hat und deren Kennung im Löschprotokoll steht. Jede wird vorher erneut geprüft und mit dem Papierkorb verglichen. **Mails mit Stern, zurückgeholte und alle anderen Mails im Papierkorb bleiben.**
+- Ist bei Mails offen, wo sie liegen, sieht die App am Server nach, ohne diese Mails zu löschen.
+
+Geändert: Mail-Ansicht
+- Reihenfolge, Filter und Konversationen stehen jetzt in einer Leiste direkt über der Liste. Die Leiste nennt die geltende Reihenfolge, zum Beispiel „Neueste zuerst“.
+- „Rechnungen“ ist kein eigener Eintrag in der Seitenleiste mehr, sondern ein Filter: „Rechnungen und Belege“. Er wirkt in jedem Postfach und zusammen mit der Suche. „Belege sichern …“ erscheint, solange er eingeschaltet ist und die Liste Treffer hat.
+
+Behoben: Schreibweise der Adresse
+- Wurde ein Konto mit Großbuchstaben in der Adresse eingerichtet (zum Beispiel durch die automatische Rechtschreibhilfe), berichtigt die App das beim ersten Start einmalig, auch im Namen des Kontoordners. Die Mails bleiben unverändert. Bei einem verschlüsselten Konto wird der Ordner nur umbenannt, wenn das Archiv dabei nicht geöffnet ist. Time Machine sichert einen umbenannten Ordner möglicherweise einmal vollständig neu.
+
+Geprüft und nicht geprüft
+- Löschen, Wiederherstellen, Serverabgleich, automatisches Löschen und das Nachholen aus dem Papierkorb sind mit einem Gmail-Testkonto geprüft, das Nachholen nur mit wenigen Mails. Ein Serverfehler trat dabei nicht auf: Das Weitermachen danach ist nur mit einem nachgestellten Server geprüft.
+- iCloud und andere Anbieter, macOS 15, VoiceOver und ein echter Intel-Mac sind für diese Version nicht geprüft.
+
+Wichtig beim Update
+- Das Archivformat (10) und der Suchindex (5) ändern sich nicht.
+- Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer, Apple Silicon und Intel. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/23)
+
 ## Version 22 – 30.11.2026
 
 Neu: Automatisch löschen (standardmäßig aus)

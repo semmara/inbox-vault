@@ -59,6 +59,26 @@ Mit Stern markierte Mails werden standardmäßig ausgenommen. Mit dem Schalter *
 - Unmittelbar vor dem Löschen sichert die App die aktuellen Labels und Markierungen (ab Version 17). Klappt das nicht, bleibt die Mail auf dem Server.
 - Für die Sicherung verbindet sich Inbox Vault weiterhin nur lesend. Nur beim Löschen öffnet die App eine eigene Verbindung, die ausschließlich die ausgewählten Mails (bzw. die der eingeschalteten Regel) verschieben und genau diese Mails im Papierkorb löschen kann.
 
+## Wenn der Server einen Fehler meldet (ab Version 23)
+
+- Lehnt der Server beim Löschen einen Befehl ab oder bricht die Verbindung ab, **wartet** die App (10, 30, dann 120 Sekunden) und verbindet sich neu. Sie sieht am Server nach, was schon geschehen ist, und macht in kleineren Schritten weiter. Bis dahin steht im Fenster „Der Server hat einen Befehl abgelehnt oder die Verbindung brach ab. Gleich geht es weiter …“.
+- Ohne Fortschritt hört sie nach drei Versuchen auf, insgesamt nach zehn. Wird die Anmeldung abgelehnt, versucht sie es nicht noch einmal.
+- Mit „Sofort endgültig löschen“ wird jeder Block verschoben **und gleich** endgültig gelöscht. Bis Version 22 legte die App erst alle Mails in den Papierkorb. Endete der Lauf vorher, blieben sie dort liegen.
+- **Geprüft und nicht geprüft:** Bei den Tests mit einem Gmail-Testkonto trat kein Serverfehler auf. Das Weitermachen ist deshalb nur mit einem nachgestellten Server geprüft.
+
+## Im Papierkorb verblieben (ab Version 23)
+
+Hat ein früherer Lauf mit „Sofort endgültig löschen“ Mails nur noch in den Papierkorb gelegt, zeigt die Seite **„Speicher freigeben“** den Abschnitt **„Im Papierkorb verblieben“**. Das gilt auch für Läufe aus älteren Versionen (ab Version 14).
+
+- **„Endgültig löschen …“** zeigt zuerst eine Vorschau. Gelöscht wird nur nach deiner Bestätigung, **nie automatisch**.
+- Gelöscht werden nur Mails, die Inbox Vault selbst in den Papierkorb gelegt hat und deren Kennung im Löschprotokoll steht. Jede wird vorher erneut geprüft und mit dem Papierkorb verglichen. Verschieben kann diese Verbindung nichts.
+- **Mails mit Stern, zurückgeholte und alle anderen Mails im Papierkorb bleiben.** Was nicht passt, bleibt ebenfalls liegen und wird weiter angezeigt.
+- Ist bei Mails **offen**, ob sie gelöscht wurden, sieht die App dabei am Server nach, ohne diese Mails zu löschen. Geht es nur darum, heißt der Knopf **„Klären …“**. Findet die App eine Mail weder am alten Ort noch eindeutig im Papierkorb, bleibt sie offen.
+- Danach liegen die Mails nur noch im Archiv. Willst du sie stattdessen behalten, hole sie im Webmail aus dem Papierkorb zurück, bevor der Anbieter ihn leert.
+- **Geprüft und nicht geprüft:** Das Nachholen ist mit einem Gmail-Testkonto und wenigen Mails geprüft, **nicht** mit iCloud und anderen Anbietern.
+
+![Vorschau „Im Papierkorb Verbliebenes endgültig löschen“](bilder/leftovers-de-light.png)
+
 ## Während des Löschens abbrechen
 
 Mit **„Abbrechen“** wird der Block, der gerade läuft, noch fertig. Der Rest bleibt unberührt auf dem Server.
@@ -69,7 +89,7 @@ Nach dem Löschen zeigt Inbox Vault:
 
 - Anzahl und Größe der gelöschten bzw. in den Papierkorb gelegten Mails,
 - übersprungene Mails mit Grund,
-- bei Unterbrechung der Verbindung: wie viele Mails unklar sind (sie liegen höchstens noch im Papierkorb, im Archiv in jedem Fall),
+- nach einem Serverfehler oder einer Unterbrechung: wie viele Mails noch im Papierkorb liegen und bei wie vielen offen ist, ob sie gelöscht wurden (ab Version 23 lässt sich das auf der Seite „Speicher freigeben“ klären; im Archiv sind sie in jedem Fall),
 - im Papierkorb-Modus einen Hinweis und den Knopf **„Papierkorb im Browser öffnen“**,
 - aufklappbar **„Technische Angaben“**.
 
@@ -91,7 +111,7 @@ Nach dem Löschen zeigt Inbox Vault:
 
 ## Löschprotokoll
 
-Jeder Lauf wird im Archiv protokolliert, in der Datei `log/cleanup.jsonl` im Kontoordner. Auf der Seite **„Speicher freigeben“** siehst du die Läufe als aufklappbare Liste. Ab Version 19 steht bei jedem Lauf, wie viele Mails **endgültig gelöscht** (nur noch im Archiv), **in den Papierkorb gelegt** oder **offen** sind (Verbindung unterbrochen). Bis Version 18 stand dort nur „gelöscht“ und immer der Papierkorb, auch nach endgültigem Löschen. Mit **„Im Finder zeigen“** öffnest du den Ordner. Läufe der Automatik (ab Version 22) kennzeichnet das Protokoll mit **„Automatisch“**.
+Jeder Lauf wird im Archiv protokolliert, in der Datei `log/cleanup.jsonl` im Kontoordner. Auf der Seite **„Speicher freigeben“** siehst du die Läufe als aufklappbare Liste. Ab Version 19 steht bei jedem Lauf, wie viele Mails **endgültig gelöscht** (nur noch im Archiv), **in den Papierkorb gelegt** oder **offen** sind (Serverfehler oder Verbindung unterbrochen). Bis Version 18 stand dort nur „gelöscht“ und immer der Papierkorb, auch nach endgültigem Löschen. Mit **„Im Finder zeigen“** öffnest du den Ordner. Läufe der Automatik (ab Version 22) kennzeichnet das Protokoll mit **„Automatisch“**.
 
 ## Automatisch löschen (ab Version 22)
 
