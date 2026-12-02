@@ -1,5 +1,38 @@
 # Änderungen
 
+## Version 26 – 02.12.2026
+
+Neu: Gmail-Mails ohne gemeldete Kennung gleich im selben Lauf löschen
+- Gmail beantwortet das Verschieben in den Papierkorb manchmal mit „System Error“, führt es aber aus. Dann fehlt die Kennung der Mails im Papierkorb. In Version 25 blieben sie dort, bis du sie unter „Speicher freigeben“ → „Im Papierkorb verblieben“ → „Endgültig löschen …“ nachträglich gelöscht hast.
+- Ab Version 26 weist die App sie **am Ende desselben Laufs** nach und löscht sie gleich, **nur bei Gmail und nur mit „Sofort endgültig“**, auch bei der automatischen Löschregel.
+- Ablauf: frühestens 60 Sekunden nach dem letzten Serverfehler (Gmail räumt eventuell noch um). Dann weist eine eigene Verbindung, die nur lesen kann, jede Mail einzeln nach, mit denselben Prüfungen wie in Version 25: ganzer Inhalt byte-gleich mit dem Archiv, Gmail-Kennung stimmt, die Mail liegt lückenlos direkt hinter Mails, deren Kennung der Server im selben Lauf gemeldet hat, kein Stern, kein Entwurf, nicht wieder in „Alle Nachrichten“. Danach löscht eine Verbindung, die nichts verschieben kann, genau diese Mails nach erneuter Prüfung.
+- Das geschieht nur, wenn der Lauf normal zu Ende kam, nicht nach einem Abbruch und nicht, wenn die App wegen Serverfehlern aufgab.
+- Was sich nicht nachweisen lässt (zum Beispiel ein Fehler im allerersten Block des Laufs: kein Vergleichspunkt), bleibt im Papierkorb und ist wie bisher unter „Im Papierkorb verblieben“ nachholbar; sonst löscht Gmail es nach 30 Tagen. Im Archiv sind die Mails in jedem Fall.
+
+Neu: Hinweise auf Mails im Papierkorb
+- Im Löschprotokoll zeigt ein Lauf statt des grünen Häkchens ein orangefarbenes Papierkorb-Zeichen („Mails noch im Papierkorb“), solange von ihm Mails im Papierkorb liegen, die „Im Papierkorb verblieben“ anbietet, höchstens 30 Tage lang.
+- Kommt ein Lauf mit „Sofort endgültig“ zu Ende und bleiben Mails im Papierkorb, meldet das auch macOS („Mails im Papierkorb geblieben“, nur mit dem Namen des Anbieters), auch wenn „Auch nach jedem automatischen Löschen“ aus ist. Abschaltbar wie die übrigen Mitteilungen.
+
+Verbessert: Schneller nach einem Serverfehler
+- Nach einem Fehler löscht die App in Blöcken von 25 Mails. Nach je 20 fehlerfreien Blöcken wird der Block wieder größer: erst 50, dann 100. Nach dem zweiten Fehler im selben Lauf bleibt es bei 25.
+
+Verbessert: Diagnoseprotokoll
+- Es enthält jetzt zusätzlich die Art des Netzes laut macOS (WLAN, Kabel, Mobilfunk, andere Verbindung, kein Netz), ob es als teuer gilt oder „Geringe Datennutzung“ aktiv ist – zu Beginn, bei jedem Wechsel und bei jedem Fehler (höchstens 50 Einträge je Lauf) – und wie lange die Anmeldung dauerte.
+- **Anonym wie bisher:** Netznamen (WLAN-Name), Adressen und Schnittstellennamen stehen nicht darin. Die App stellt dafür keine Verbindung her. „Andere Verbindung“ kann zum Beispiel ein VPN sein.
+
+Geprüft und nicht geprüft
+- Geprüft mit einem nachgestellten Server und mit Tests, die die App selbst bedienen (auf Deutsch und Englisch, ohne echte Konten).
+- Im Live-Test mit einem Gmail-Testkonto liefen alle acht Tests durch. Der neue Test verschiebt bei Gmail wirklich und meldet der App dann einen Fehler, wie Gmail es tut: Die Mails ohne Kennung wurden im selben Lauf nachgewiesen und gelöscht, fremde Mails im Papierkorb blieben unberührt. Ein echter „System Error“ von Gmail kam dabei nicht vor; dass die App nach einem echten Fehler weitermacht, zeigen Diagnoseprotokolle aus dem Konto des Entwicklers (Version 25).
+- Nicht geprüft sind iCloud und andere Anbieter (dort gibt es die Funktion nicht), macOS 15 und 26, die Sprachausgabe von VoiceOver und ein echter Intel-Mac.
+
+Wichtig beim Update
+- Das Archivformat (10) und der Suchindex (5) ändern sich nicht.
+- Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer, Apple Silicon und Intel. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/26)
+
 ## Version 25 – 02.12.2026
 
 Neu: Gmail-Mails ohne gemeldete Kennung im Papierkorb löschen

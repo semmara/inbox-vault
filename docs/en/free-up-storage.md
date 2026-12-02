@@ -66,19 +66,22 @@ By default, Inbox Vault works in batches of at most 100 messages. Each batch is 
 2. Inbox Vault compares each of these messages with the file in the archive once more.
 3. Exactly the messages that match are deleted permanently. Afterwards, the app checks that they are really gone.
 
-So the Trash is only a stopover. A message stays there only if the server reports no identifier, the comparison doesn't match, the server reports an error, the connection is lost, or the app ends in the middle. The result gives the number. With Gmail, since version 25, messages without a reported identifier can be deleted afterwards, see [Left in the Trash](#left-in-the-trash-since-version-23).
+So the Trash is only a stopover. A message stays there only if the server reports no identifier and it cannot be proven either, the comparison doesn't match, the connection is lost, or the app ends in the middle. The result gives the number. With Gmail, since version 26 the app usually deletes messages without a reported identifier right at the end of the same run (see [below](#messages-without-a-reported-identifier-since-version-25-gmail-only)); what is left can be deleted afterwards since version 25, see [Left in the Trash](#left-in-the-trash-since-version-23).
 
 ## If the server reports an error (since version 23)
 
 - If the server rejects a command during deletion or the connection is lost, the app **waits** (10, 30, then 120 seconds) and reconnects. It looks on the server for what has already happened and continues in smaller steps. Until then, the window says “The server rejected a command or the connection was lost. Continuing shortly …”.
 - Without progress, it stops after three attempts, and after ten in total. If the sign-in is rejected, it does not try again.
-- If the server carries out a command but reports an error anyway, the app lacks the identifiers of the moved messages. It then does **not** delete them permanently right away because it could not identify them safely: at most one batch per error (100 messages, 25 after the first error). With **Gmail**, since version 25 the app offers them under “Left in the Trash” for deletion afterwards (see below). With other providers, and for what cannot be proven with Gmail, the provider deletes them along with its Trash. They are in the archive in any case.
+- If the server carries out a command but reports an error anyway, the app lacks the identifiers of the moved messages. It then does **not** delete them permanently right away because it could not identify them safely: at most one batch per error (100 messages, 25 after the first error). With **Gmail**, since version 26 the app proves them at the end of the same run and deletes them right away (see below); since version 25 they can be deleted afterwards under “Left in the Trash”. With other providers, and for what cannot be proven with Gmail, the provider deletes them along with its Trash. They are in the archive in any case.
+- **Faster after an error (since version 26):** After an error, the app deletes in batches of 25 messages. After every 20 error-free batches, the batch size grows again: first 50, then 100. After the second error in the same run, it stays at 25.
 - Up to version 22, the app first moved all messages to the Trash and deleted them afterwards. If the run ended before, they stayed there.
 - **Tested and not tested:** No server error occurred in the tests with a Gmail test account. Continuing has therefore only been tested with a simulated server.
 
 ## Left in the Trash (since version 23)
 
 If an earlier run with “Delete permanently right away” only got as far as moving messages to the Trash (with Gmail, since version 25 also without a reported identifier, see below), the **“Free Up Storage”** page shows the section **“Left in the Trash”**. This also applies to runs from older versions (since version 14).
+
+Since version 26, the app points this out: If messages are left in the Trash after a run, the deletion log shows an orange trash symbol instead of the green checkmark for that run (tooltip “Messages still in the Trash”), for at most 30 days, and macOS shows a notification (see [Notifications](back-up.md#notifications-since-version-22)).
 
 - **“Delete Permanently …”** first shows a preview. Deletion only happens after you confirm, **never automatically**.
 - Only messages that Inbox Vault itself moved to the Trash and whose identifier is in the deletion log are deleted (for Gmail messages without an identifier, see the following section). Each one is verified again and compared with the Trash first. This connection cannot move anything.
@@ -89,7 +92,14 @@ If an earlier run with “Delete permanently right away” only got as far as mo
 
 ### Messages without a reported identifier (since version 25, Gmail only)
 
-Gmail sometimes answers the move to the Trash with “System Error” but carries it out anyway. The server then does not report under which identifier the messages are in the Trash. Up to version 24, they stayed there until Gmail deleted them itself after 30 days, and “Left in the Trash” did not offer them. Since version 25, this section offers them for Gmail as well: **“Delete Permanently …”** shows a preview as above, deletion only happens after you confirm, **never automatically**.
+Gmail sometimes answers the move to the Trash with “System Error” but carries it out anyway. The server then does not report under which identifier the messages are in the Trash. Up to version 24, they stayed there until Gmail deleted them itself after 30 days, and “Left in the Trash” did not offer them. Since version 25, this section offers them for Gmail as well: **“Delete Permanently …”** shows a preview as above, deletion only happens after you confirm.
+
+**Since version 26, this usually happens by itself, at the end of the same run** (only with “Delete permanently right away”, also with the [automatic deletion rule](#delete-automatically-since-version-22)):
+
+- The app waits at least 60 seconds after the last server error, because Gmail may still be tidying up.
+- Then it proves the messages as described below, and a connection that cannot move anything deletes exactly these messages after checking again.
+- This only happens if the run ended normally, not after a cancellation and not if the app gave up because of server errors.
+- Anything that cannot be proven stays in the Trash and can be caught up as before under “Left in the Trash”; otherwise Gmail deletes it after 30 days. The messages are in the archive in any case.
 
 Because the identifier is missing, the app proves **each message individually** first, over a separate connection that can only read:
 
@@ -98,6 +108,8 @@ Because the identifier is missing, the app proves **each message individually** 
 - It is not starred, not a draft and not back in “All Mail”.
 
 Only then does a second connection delete exactly these messages, after checking again. **Anything that cannot be proven beyond doubt stays in the Trash** and is not offered again. Exceptions are a star, a draft and “All Mail”, because these can change. If the error affects the first batch of a run, there is no point of comparison: these messages stay, and Gmail deletes them after 30 days.
+
+Deleting in the same run has been tested with a simulated server, with tests that operate the app itself, and in a live test with a Gmail test account. There, the test really moves the messages and then reports an error to the app, the way Gmail does.
 
 **Tested and not tested:** Proving and deleting 100 affected messages has been tested with real Gmail in the developer's account (no other messages were there). That other messages in the Trash stay has been tested with a simulated server and in the live test with a Gmail test account. iCloud and other providers do not have this feature.
 
@@ -136,6 +148,8 @@ After the deletion, Inbox Vault shows:
 ## Deletion Log
 
 Every run is recorded in the archive, in the file `log/cleanup.jsonl` in the account folder. On the **“Free Up Storage”** page, you see the runs as an expandable list. Each run shows how many messages were **permanently deleted** (only in the archive), **moved to the Trash**, or have an **unknown outcome** (server error or connection interrupted). With **“Show in Finder”**, you open the folder. Since version 22, runs of the automatic deletion are marked **“Automatic”** in the log.
+
+Since version 26, a run shows an orange trash symbol (“Messages still in the Trash”) instead of the green checkmark as long as messages from it are still in the Trash that “Left in the Trash” offers – for at most 30 days.
 
 Since version 25, the log is more accurate:
 - If you catch up on messages via “Left in the Trash”, they count with the run that moved them (expanded, it says how many were deleted only by a later run), and the catch-up run says “N deleted later”. So the same messages don't look doubled. Up to version 24, the catch-up run wrongly said “nothing deleted”.

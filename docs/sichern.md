@@ -37,7 +37,8 @@ Bei wichtigen Ereignissen zeigt macOS eine Mitteilung, auch wenn Inbox Vault im 
 - viele Mails vom Server verschwunden,
 - Probleme im Archiv,
 - automatisches Löschen angehalten,
-- nach jedem automatischen Löschen, das etwas gelöscht hat (einzeln abschaltbar).
+- nach jedem automatischen Löschen, das etwas gelöscht hat (einzeln abschaltbar),
+- „Mails im Papierkorb geblieben“ (ab Version 26): Ein Lauf mit „Sofort endgültig“ kam zu Ende, aber Mails liegen noch im Papierkorb, siehe [Im Papierkorb verblieben](aufraeumen.md#im-papierkorb-verblieben-ab-version-23). Diese Mitteilung kommt auch, wenn „Auch nach jedem automatischen Löschen“ aus ist.
 
 So funktioniert es:
 

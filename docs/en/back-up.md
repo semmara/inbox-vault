@@ -37,7 +37,8 @@ For important events, macOS shows a notification, even if Inbox Vault is running
 - many messages gone from the server,
 - problems in the archive,
 - automatic deletion paused,
-- after every automatic deletion that deleted something (can be turned off separately).
+- after every automatic deletion that deleted something (can be turned off separately),
+- “Messages Left in the Trash” (since version 26): A run with “Delete permanently right away” finished, but messages are still in the Trash, see [Left in the Trash](free-up-storage.md#left-in-the-trash-since-version-23). This notification also appears if “Also after every automatic deletion” is off.
 
 How it works:
 
