@@ -66,26 +66,40 @@ Im Standard arbeitet Inbox Vault in Blöcken von höchstens 100 Mails. Jeder Blo
 2. Inbox Vault vergleicht jede dieser Mails noch einmal mit der Datei im Archiv.
 3. Genau die Mails, die passen, werden endgültig gelöscht. Danach sieht die App nach, ob sie wirklich weg sind.
 
-Der Papierkorb ist also nur eine Zwischenstation. Liegen bleibt eine Mail dort nur, wenn der Server keine Kennung meldet, der Vergleich nicht passt, der Server einen Fehler meldet, die Verbindung abbricht oder die App mittendrin endet. Das Ergebnis nennt die Zahl.
+Der Papierkorb ist also nur eine Zwischenstation. Liegen bleibt eine Mail dort nur, wenn der Server keine Kennung meldet, der Vergleich nicht passt, der Server einen Fehler meldet, die Verbindung abbricht oder die App mittendrin endet. Das Ergebnis nennt die Zahl. Bei Gmail lassen sich Mails ohne gemeldete Kennung ab Version 25 nachträglich löschen, siehe [Im Papierkorb verblieben](#im-papierkorb-verblieben-ab-version-23).
 
 ## Wenn der Server einen Fehler meldet (ab Version 23)
 
 - Lehnt der Server beim Löschen einen Befehl ab oder bricht die Verbindung ab, **wartet** die App (10, 30, dann 120 Sekunden) und verbindet sich neu. Sie sieht am Server nach, was schon geschehen ist, und macht in kleineren Schritten weiter. Bis dahin steht im Fenster „Der Server hat einen Befehl abgelehnt oder die Verbindung brach ab. Gleich geht es weiter …“.
 - Ohne Fortschritt hört sie nach drei Versuchen auf, insgesamt nach zehn. Wird die Anmeldung abgelehnt, versucht sie es nicht noch einmal.
-- Führt der Server einen Befehl aus, meldet aber trotzdem einen Fehler, fehlt der App die Kennung der verschobenen Mails. Sie löscht diese dann **nicht** endgültig, denn sie könnte sie nicht sicher bestimmen: je Fehler höchstens einen Block (100 Mails, nach dem ersten Fehler 25). Diese Mails löscht der Anbieter mit seinem Papierkorb. Im Archiv sind sie in jedem Fall.
+- Führt der Server einen Befehl aus, meldet aber trotzdem einen Fehler, fehlt der App die Kennung der verschobenen Mails. Sie löscht diese dann **nicht** sofort endgültig, denn sie könnte sie nicht sicher bestimmen: je Fehler höchstens einen Block (100 Mails, nach dem ersten Fehler 25). Bei **Gmail** bietet die App sie ab Version 25 unter „Im Papierkorb verblieben“ zum nachträglichen Löschen an (siehe unten). Bei anderen Anbietern, und was bei Gmail nicht nachweisbar ist, löscht der Anbieter mit seinem Papierkorb. Im Archiv sind sie in jedem Fall.
 - Bis Version 22 legte die App erst alle Mails in den Papierkorb und löschte sie danach. Endete der Lauf vorher, blieben sie dort liegen.
 - **Geprüft und nicht geprüft:** Bei den Tests mit einem Gmail-Testkonto trat kein Serverfehler auf. Das Weitermachen ist deshalb nur mit einem nachgestellten Server geprüft.
 
 ## Im Papierkorb verblieben (ab Version 23)
 
-Hat ein früherer Lauf mit „Sofort endgültig löschen“ Mails nur noch in den Papierkorb gelegt und ihre Kennung erhalten, zeigt die Seite **„Speicher freigeben“** den Abschnitt **„Im Papierkorb verblieben“**. Das gilt auch für Läufe aus älteren Versionen (ab Version 14).
+Hat ein früherer Lauf mit „Sofort endgültig löschen“ Mails nur noch in den Papierkorb gelegt (bei Gmail ab Version 25 auch ohne gemeldete Kennung, siehe unten), zeigt die Seite **„Speicher freigeben“** den Abschnitt **„Im Papierkorb verblieben“**. Das gilt auch für Läufe aus älteren Versionen (ab Version 14).
 
 - **„Endgültig löschen …“** zeigt zuerst eine Vorschau. Gelöscht wird nur nach deiner Bestätigung, **nie automatisch**.
-- Gelöscht werden nur Mails, die Inbox Vault selbst in den Papierkorb gelegt hat und deren Kennung im Löschprotokoll steht. Jede wird vorher erneut geprüft und mit dem Papierkorb verglichen. Verschieben kann diese Verbindung nichts.
+- Gelöscht werden nur Mails, die Inbox Vault selbst in den Papierkorb gelegt hat und deren Kennung im Löschprotokoll steht (zu Gmail-Mails ohne Kennung siehe den folgenden Abschnitt). Jede wird vorher erneut geprüft und mit dem Papierkorb verglichen. Verschieben kann diese Verbindung nichts.
 - **Mails mit Stern, zurückgeholte und alle anderen Mails im Papierkorb bleiben.** Was nicht passt, bleibt ebenfalls liegen und wird weiter angezeigt.
 - Ist bei Mails **offen**, ob sie gelöscht wurden, sieht die App dabei am Server nach, ohne diese Mails zu löschen. Geht es nur darum, heißt der Knopf **„Klären …“**. Findet die App eine Mail weder am alten Ort noch eindeutig im Papierkorb, bleibt sie offen.
 - Danach liegen die Mails nur noch im Archiv. Willst du sie stattdessen behalten, hole sie im Webmail aus dem Papierkorb zurück, bevor der Anbieter ihn leert.
 - **Geprüft und nicht geprüft:** Das Nachholen ist mit einem Gmail-Testkonto und wenigen Mails geprüft, **nicht** mit iCloud und anderen Anbietern.
+
+### Mails ohne gemeldete Kennung (ab Version 25, nur Gmail)
+
+Gmail beantwortet das Verschieben in den Papierkorb manchmal mit „System Error“, führt es aber trotzdem aus. Dann meldet der Server nicht, unter welcher Kennung die Mails im Papierkorb liegen. Bis Version 24 blieben sie dort, bis Gmail sie nach 30 Tagen selbst löschte, und „Im Papierkorb verblieben“ bot sie nicht an. Ab Version 25 bietet dieser Abschnitt sie bei Gmail ebenfalls an: **„Endgültig löschen …“** zeigt wie oben eine Vorschau, gelöscht wird nur nach deiner Bestätigung, **nie automatisch**.
+
+Weil die Kennung fehlt, weist die App **jede einzelne Mail** vorher nach, über eine eigene Verbindung, die nur lesen kann:
+
+- Der ganze Inhalt ist byte-gleich mit der Datei im Archiv und die Gmail-Kennung stimmt.
+- Die Mail liegt lückenlos direkt hinter Mails, deren Kennung der Server im selben Lauf gemeldet hat.
+- Sie hat keinen Stern, ist kein Entwurf und liegt nicht wieder in „Alle Nachrichten“.
+
+Erst dann löscht eine zweite Verbindung genau diese Mails, nach erneuter Prüfung. **Was nicht zweifelsfrei nachweisbar ist, bleibt im Papierkorb** und wird nicht erneut angeboten. Ausnahme sind Stern, Entwurf und „Alle Nachrichten“, denn das kann sich ändern. Betrifft der Fehler den ersten Block eines Laufs, fehlt der Vergleichspunkt: Diese Mails bleiben liegen und löscht Gmail nach 30 Tagen.
+
+**Geprüft und nicht geprüft:** Mit echtem Gmail geprüft sind Nachweis und Löschen von 100 betroffenen Mails im Konto des Entwicklers (andere Mails lagen dort nicht). Dass fremde Mails im Papierkorb bleiben, ist mit einem nachgestellten Server und im Live-Test mit einem Gmail-Testkonto geprüft. iCloud und andere Anbieter haben diese Funktion nicht.
 
 ![Vorschau „Im Papierkorb Verbliebenes endgültig löschen“](bilder/leftovers-de-light.png)
 
@@ -122,6 +136,11 @@ Nach dem Löschen zeigt Inbox Vault:
 ## Löschprotokoll
 
 Jeder Lauf wird im Archiv protokolliert, in der Datei `log/cleanup.jsonl` im Kontoordner. Auf der Seite **„Speicher freigeben“** siehst du die Läufe als aufklappbare Liste. Bei jedem Lauf steht, wie viele Mails **endgültig gelöscht** (nur noch im Archiv), **in den Papierkorb gelegt** oder **offen** sind (Serverfehler oder Verbindung unterbrochen). Mit **„Im Finder zeigen“** öffnest du den Ordner. Läufe der Automatik (ab Version 22) kennzeichnet das Protokoll mit **„Automatisch“**.
+
+Ab Version 25 stimmt das Protokoll genauer:
+- Holst du Mails über „Im Papierkorb verblieben“ nach, zählen sie beim Lauf, der sie verschoben hat (aufgeklappt steht dort, wie viele erst ein späterer Lauf gelöscht hat), und der Nachhol-Lauf zeigt „N nachträglich gelöscht“. So wirken dieselben Mails nicht doppelt. Bis Version 24 zeigte der Nachhol-Lauf fälschlich „nichts gelöscht“.
+- Fehler stehen als verständlicher Satz da; die technische Angabe erscheint als Hinweistext (Tooltip).
+- Mails, die später nicht mehr im Papierkorb lagen, stehen als „nicht mehr im Papierkorb“, sobald „Im Papierkorb verblieben“ nachgesehen hat. Vorher standen sie weiter als „im Papierkorb“.
 
 ## Automatisch löschen (ab Version 22)
 

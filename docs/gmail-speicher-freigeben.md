@@ -72,7 +72,7 @@ Gelöschte Mails bleiben in Inbox Vault vollständig erhalten:
 - Gelöscht wird **nur, was gesichert und geprüft ist.**
 - **Unmittelbar vorher** prüft Inbox Vault jede Mail-Datei noch einmal und vergleicht die Mail mit dem Server: Größe, Eingangsdatum, Anfang der Mail und Gmail-Kennung. **Was nicht passt, bleibt unangetastet.**
 - **Endgültig gelöscht** wird eine Mail nur, wenn Gmail sie eindeutig bestätigt. Wie das geht, steht unter [So läuft das endgültige Löschen ab](aufraeumen.md#so-läuft-das-endgültige-löschen-ab). Passt etwas nicht, löscht die App sie nicht endgültig und sagt, wie viele es sind.
-- Meldet Gmail unterwegs einen Fehler, wartet die App ab Version 23, sieht nach und macht weiter. Was dabei übrig bleiben kann, steht unter [Wenn der Server einen Fehler meldet](aufraeumen.md#wenn-der-server-einen-fehler-meldet-ab-version-23).
+- Meldet Gmail unterwegs einen Fehler, wartet die App ab Version 23, sieht nach und macht weiter. Was dabei übrig bleiben kann, steht unter [Wenn der Server einen Fehler meldet](aufraeumen.md#wenn-der-server-einen-fehler-meldet-ab-version-23). Ab Version 25 lassen sich auch Mails nachträglich löschen, bei denen Gmail die Kennung im Papierkorb nicht gemeldet hat: nur auf Knopfdruck nach Vorschau und nur nach einem Einzelnachweis, siehe [Mails ohne gemeldete Kennung](aufraeumen.md#mails-ohne-gemeldete-kennung-ab-version-25-nur-gmail).
 - Inbox Vault löscht **nur genau die gewählten Mails**, nie andere, auch nicht im Papierkorb. Das wurde live gegen ein Gmail-Testkonto geprüft.
 - Die `.eml`-Dateien auf deinem Mac werden **nie verändert**. Sie sind Standarddateien, die auch ohne Inbox Vault jedes Mailprogramm öffnet.
 - Jeder Lauf steht im **Löschprotokoll** (Seite „Speicher freigeben“).

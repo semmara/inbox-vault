@@ -19,6 +19,8 @@ In the last step of [Set up an account](set-up-an-account.md) (overview):
 4. Read the warning and check **“I’ve written down the password safely”**. Only then can the account be added.
 5. Click **“Add Account”**. Creating it takes a moment (“Creating encrypted archive …”).
 
+Up to version 24, creating it failed on macOS 27 (probably also on macOS 26) with a message about missing permissions. This is fixed in version 25; existing encrypted accounts were not affected.
+
 ## How it works
 
 The messages are stored in an encrypted macOS disk image (AES-256) in the account’s folder:

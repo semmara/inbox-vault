@@ -1,5 +1,48 @@
 # Änderungen
 
+## Version 25 – 02.12.2026
+
+Neu: Gmail-Mails ohne gemeldete Kennung im Papierkorb löschen
+- Gmail beantwortet das Verschieben in den Papierkorb manchmal mit „System Error“, führt es aber trotzdem aus. Dann meldet der Server nicht, unter welcher Kennung die Mails im Papierkorb liegen. Bisher blieben solche Mails dort liegen, bis Gmail sie nach 30 Tagen selbst löschte; „Im Papierkorb verblieben“ bot sie nicht an.
+- Jetzt bietet „Speicher freigeben“ → „Im Papierkorb verblieben“ → „Endgültig löschen …“ sie an, **nur bei Gmail, nur auf Knopfdruck nach Vorschau, nie automatisch**.
+- Vorher weist die App jede einzelne Mail über eine eigene Verbindung nach, die nur lesen kann: Der ganze Inhalt ist byte-gleich mit dem Archiv, die Gmail-Kennung stimmt, die Mail liegt lückenlos direkt hinter Mails, deren Kennung der Server im selben Lauf gemeldet hat, sie hat keinen Stern, ist kein Entwurf und liegt nicht wieder in „Alle Nachrichten“. Erst dann löscht eine zweite Verbindung genau diese Mails, nach erneuter Prüfung.
+- **Was nicht zweifelsfrei nachweisbar ist, bleibt im Papierkorb** und wird nicht erneut angeboten, außer bei Stern, Entwurf und „Alle Nachrichten“, weil sich das ändern kann. Betrifft der Fehler den ersten Block eines Laufs, fehlt der Vergleichspunkt: Diese Mails bleiben liegen.
+
+Berichtigt: Verschlüsselte Konten unter macOS 27
+- Unter macOS 27 scheiterte „Archiv verschlüsseln“ beim Hinzufügen eines Kontos mit einer Meldung zu fehlenden Zugriffsrechten; das Konto wurde nicht angelegt. Ursache: Das Archiv-Image wurde so angelegt, dass nur der Systemverwalter hineinschreiben durfte. Bestehende verschlüsselte Konten sind nicht betroffen.
+- Jetzt legt die App das Image wieder wie unter macOS 15 an. Geprüft mit Tests, die echte verschlüsselte Archive anlegen, sichern, auswerfen und mit richtigem und falschem Passwort wieder öffnen.
+- macOS 26 nutzte denselben Weg und war vermutlich ebenso betroffen; das ist nicht geprüft.
+
+Berichtigt: Auswerfen und VoiceOver
+- Ein verschlüsseltes Archiv ließ sich direkt nach einer Sicherung manchmal nicht auswerfen, weil die Mailansicht im Hintergrund noch las. Sie gibt das Archiv jetzt selbst frei, und die App versucht es kurz darauf noch einmal.
+- Das Titelfeld unter Hilfe → „Feedback …“ und das Sortiermenü der Mailliste hatten für VoiceOver keinen Namen.
+
+Berichtigt: Löschprotokoll
+- Der Lauf „Im Papierkorb verblieben“ zeigte „nichts gelöscht“, obwohl er gelöscht hatte.
+- Dieselben Mails standen in zwei Läufen und wirkten doppelt. Jetzt zählen sie beim Lauf, der sie verschoben hat; aufgeklappt steht dort, wie viele erst ein späterer Lauf gelöscht hat. Der Nachhol-Lauf zeigt „N nachträglich gelöscht“.
+- Fehler standen als technischer Text („commandFailed(…)“) da. Jetzt steht ein verständlicher Satz, die technische Angabe erscheint als Hinweistext (Tooltip).
+- Mails, die später nicht mehr im Papierkorb lagen, standen weiter als „im Papierkorb“. Jetzt steht dort „nicht mehr im Papierkorb“, sobald „Im Papierkorb verblieben“ nachgesehen hat.
+
+Sicherheit: Berechtigung `get-task-allow` entfernt
+- Bis Version 24 trugen die veröffentlichten Apps die Berechtigung `get-task-allow`, die nur in Entwicklungsversionen gehört. Geprüft wurden die Versionen 11, 20, 22, 23 und 24; die übrigen älteren Versionen wurden nicht einzeln geprüft.
+- Damit können sich andere Programme, die unter demselben Benutzer laufen, leichter an Inbox Vault anhängen und den Arbeitsspeicher lesen, also auch das Mail-Passwort während der Nutzung.
+- Aus der Ferne ist das nicht ausnutzbar: Es braucht bereits ein Programm, das unter deinem Benutzer läuft.
+- Der Build prüft jetzt, dass die Berechtigung nicht wieder auftaucht.
+- Empfehlung: auf Version 25 aktualisieren.
+
+Geprüft und nicht geprüft
+- Mit echtem Gmail geprüft: Nachweis und Löschen von 100 betroffenen Mails im Konto des Entwicklers (interne Vorversion). Alle 100 wurden nachgewiesen und gelöscht; andere Mails lagen dort nicht. Dass fremde Mails im Papierkorb bleiben, ist mit einem nachgestellten Server, mit Tests, die die App selbst bedienen, und im Live-Test mit einem Gmail-Testkonto geprüft. Im Live-Test liefen alle sieben Tests durch, auch der neue für Mails ohne gemeldete Kennung; in einem ersten Durchgang brach ein Test ab, weil Gmail eine Minute lang nicht antwortete.
+- Neu sind Tests, die die App selbst bedienen (auf Deutsch und Englisch, ohne echte Konten). Sie prüfen auch, dass jedes Bedienelement einen Namen für VoiceOver hat; mit der Sprachausgabe selbst ist nichts geprüft.
+- Nicht geprüft sind iCloud und andere Anbieter (dort gibt es das Löschen ohne gemeldete Kennung nicht), macOS 15 und 26 und ein echter Intel-Mac.
+
+Wichtig beim Update
+- Das Archivformat (10) und der Suchindex (5) ändern sich nicht.
+- Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer, Apple Silicon und Intel. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/25)
+
 ## Version 24 – 01.12.2026
 
 Neu: Diagnoseprotokoll

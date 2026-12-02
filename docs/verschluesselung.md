@@ -19,6 +19,8 @@ Im letzten Schritt von [Konto einrichten](konto-einrichten.md) (Übersicht):
 4. Lies den Warnhinweis und setze den Haken **„Ich habe das Passwort sicher notiert“**. Erst dann lässt sich das Konto hinzufügen.
 5. Klicke auf **„Konto hinzufügen“**. Das Anlegen dauert einen Moment („Verschlüsseltes Archiv wird angelegt …“).
 
+Bis Version 24 scheiterte das Anlegen unter macOS 27 (vermutlich auch unter macOS 26) mit einer Meldung zu fehlenden Zugriffsrechten. Ab Version 25 ist das behoben; bestehende verschlüsselte Konten waren nicht betroffen.
+
 ## Wie es funktioniert
 
 Die Mails liegen in einem verschlüsselten macOS-Disk-Image (AES-256) im Ordner des Kontos:
