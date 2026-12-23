@@ -110,9 +110,9 @@ Das Suchfeld oben erreichst du mit **⌘F** (Menü **„Bearbeiten“ → „Suc
 
 ## Anhänge
 
-Ein Klick auf einen Anhang zeigt eine Vorschau (Quick Look). Das geht für PDF, Bilder, Text, Audio und Video. Andere Dateitypen, z. B. HTML-Dateien oder Programme, lassen sich nur über **„Sichern unter …“** speichern (Kontextmenü oder Klick).
+Ein Klick auf einen Anhang zeigt eine Vorschau (Quick Look). Das geht für PDF, Bilder, Text, Audio und Video, ab Version 27 nur, wenn auch die Dateiendung zu diesen Arten gehört. Andere Dateitypen, z. B. HTML-Dateien oder Programme, lassen sich nur über **„Sichern unter …“** speichern (Kontextmenü oder Klick).
 
-Anhänge werden nie direkt geöffnet oder ausgeführt. Vorschaudateien liegen nur vorübergehend im temporären Ordner deines Macs und werden beim Beenden der App entfernt.
+Anhänge werden nie direkt geöffnet oder ausgeführt. Vorschaudateien liegen nur vorübergehend im temporären Ordner deines Macs und werden beim Beenden der App entfernt, ab Version 27 auch beim Auswerfen eines verschlüsselten Archivs.
 
 ## Suchindex
 

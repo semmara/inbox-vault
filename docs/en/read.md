@@ -110,9 +110,9 @@ You reach the search field at the top with **⌘F** (menu **“Edit” → “Se
 
 ## Attachments
 
-A click on an attachment shows a preview (Quick Look). This works for PDF, images, text, audio and video. Other file types, e.g. HTML files or apps, can only be saved with **“Save As …”** (context menu or click).
+A click on an attachment shows a preview (Quick Look). This works for PDF, images, text, audio and video, since version 27 only if the file extension also belongs to one of these types. Other file types, e.g. HTML files or apps, can only be saved with **“Save As …”** (context menu or click).
 
-Attachments are never opened or run directly. Preview files are only temporarily in your Mac’s temporary folder and are removed when you quit the app.
+Attachments are never opened or run directly. Preview files are only temporarily in your Mac’s temporary folder and are removed when you quit the app, since version 27 also when you eject an encrypted archive.
 
 ## Search index
 

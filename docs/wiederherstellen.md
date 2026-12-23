@@ -26,7 +26,7 @@ Bevor etwas passiert, zeigt Inbox Vault eine Vorschau:
 
 Mit dem Schalter **„Nur Mails, die nur noch im Archiv liegen“** beschränkst du die Auswahl auf Mails, die nicht mehr auf dem Server liegen.
 
-Mit **„… wiederherstellen“** (Return) startest du, mit **„Abbrechen“** (Esc) schließt du die Vorschau, ohne dass etwas passiert. Auch während des Laufs kannst du abbrechen.
+Mit **„… wiederherstellen“** (Return) startest du, mit **„Abbrechen“** (Esc) schließt du die Vorschau, ohne dass etwas passiert. Auch während des Laufs kannst du abbrechen; ab Version 27 wird dabei nur die laufende Mail noch fertig.
 
 ### Wohin kommen die Mails?
 

@@ -26,7 +26,7 @@ Before anything happens, Inbox Vault shows a preview:
 
 With the **“Only messages that are only in the archive”** switch, you limit the selection to messages that are no longer on the server.
 
-With **“Restore N”** (Return), you start; with **“Cancel”** (Esc), you close the preview without anything happening. You can also cancel during the run.
+With **“Restore N”** (Return), you start; with **“Cancel”** (Esc), you close the preview without anything happening. You can also cancel during the run; since version 27, only the current message is still finished.
 
 ### Where do the messages go?
 

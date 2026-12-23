@@ -1,5 +1,51 @@
 # Änderungen
 
+## Version 27 – 23.12.2026
+
+Berichtigt: Menü in der Menüleiste
+- Die Zeitangabe zur letzten Sicherung blieb stehen („vor 8 Sekunden“). Jetzt stimmt sie bei jedem Öffnen des Menüs; in der ersten Minute steht dort „Gerade gesichert“.
+
+Berichtigt: Löschen auf dem Server
+- **„Abbrechen“ mitten im Löschen:** Bisher konnte dabei die Verbindung enden, bevor ein Block fertig war. Mails blieben dann im Papierkorb, oder ihr Stand war offen. Jetzt wird ein Block, dessen Verschieben begonnen hat, samt Kontrolle und endgültigem Löschen fertig. Wird er noch geprüft, verschiebt die App nichts mehr.
+- **Mails ohne gemeldete Kennung (Gmail):** Meldet der Server beim endgültigen Löschen einen Fehler, wartet die App jetzt mindestens 60 Sekunden und weist jede dieser Mails neu nach, auch bei „Im Papierkorb verblieben“. Was du inzwischen zurückgeholt hast, bleibt und steht nicht als gelöscht im Protokoll.
+
+Berichtigt: Wiederherstellen
+- Das Ergebnis und „Fertig“ erscheinen sofort, auch wenn danach noch gesichert wird.
+- „Abbrechen“ wirkt vor der nächsten Mail; die laufende wird fertig und vermerkt.
+- Mails, deren Message-ID ohne spitze Klammern geschrieben ist, kamen bei iCloud und eigenen Servern bei jedem Wiederherstellen noch einmal dazu.
+- Kennzeichnet ein Server Papierkorb und Spam nicht, erkennt die App sie am Namen und legt dort nichts ab.
+
+Sicherheit: Mails und Anhänge
+- Besonders gebaute HTML-Mails konnten Verweise an der Abschirmung vorbeischmuggeln. Skripte und das Laden von Inhalten waren weiter gesperrt; ob dadurch eine Verbindung zu einem fremden Server entstehen konnte, ist nicht nachgewiesen, aber auch nicht ausgeschlossen. Solche Verweise werden jetzt unwirksam gemacht.
+- Die Vorschau eines Anhangs öffnet sich nur noch, wenn Dateityp **und** Dateiendung harmlos sind. Bisher zählte nur der Typ, den die Mail angibt, zum Beispiel „Text“ bei einer Skriptdatei. Vorschaudateien tragen jetzt außerdem die macOS-Kennzeichnung für Dateien aus dem Internet.
+- Vorschaudateien und in den Finder gezogene Kopien werden auch beim Auswerfen eines verschlüsselten Archivs entfernt.
+- Exportieren und Sichern in die Ablage der App ist gesperrt, damit kein Archiv versehentlich verändert wird.
+
+Berichtigt: Sichern, Prüfen, Archiv
+- Eine Mail mit unbrauchbarem Datum hielt die ganze Sicherung an. Jetzt bleibt nur diese Mail offen und wird gemeldet.
+- War eine Datei dauerhaft nicht lesbar, prüfte die vollständige Prüfung immer nur diese. Jetzt beginnt eine unfertige Prüfung nach 14 Tagen von vorn.
+- Scheitert die Umstellung auf ein neues Archivformat, stellt die App den vorherigen Stand sicherer wieder her.
+- Listen mit mehr als 200.000 Mails sind jetzt vollständig, und die Analyse zählt eine Mail je Postfach nur einmal.
+
+Berichtigt: Bedienung
+- Esc schließt die Löschvorschau.
+- Nach einer Suche ging Löschen (⌘⌫) nicht mehr.
+- Eine geöffnete Mail zeigt nach dem Löschen gleich, dass sie nur noch im Archiv liegt.
+- Lässt sich ein verschlüsseltes Archiv nicht auswerfen, bleibt das Konto benutzbar.
+- VoiceOver liest in Konversationen vor, ob eine Mail ungelesen ist.
+
+Geprüft und nicht geprüft
+- Geprüft mit einem nachgestellten Server und mit Tests, die die App selbst bedienen (auf Deutsch und Englisch, ohne echte Konten).
+- **Nicht geprüft mit echten Konten:** Der Live-Test mit Gmail wurde für diese Version nicht ausgeführt. Ebenfalls nicht geprüft sind iCloud und andere Anbieter, macOS 15 und 26, die Sprachausgabe von VoiceOver und ein echter Intel-Mac.
+
+Wichtig beim Update
+- Das Archivformat (10) und der Suchindex (5) ändern sich nicht.
+- Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer, Apple Silicon und Intel. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/27)
+
 ## Version 26 – 02.12.2026
 
 Neu: Gmail-Mails ohne gemeldete Kennung gleich im selben Lauf löschen
