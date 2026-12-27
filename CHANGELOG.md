@@ -1,5 +1,30 @@
 # Änderungen
 
+## Version 28 – 27.12.2026
+
+Sicherheit: Abschirmung von HTML-Mails
+- Eine gezielt gebaute HTML-Mail konnte eine der Schutzschichten der Mailansicht aushebeln: die Sicherheitsrichtlinie (Content-Security-Policy), die die App in jedes angezeigte Dokument schreibt. Das galt auch beim Drucken und bei „Als PDF sichern …“.
+- Die übrigen Schutzschichten blieben aktiv: kein JavaScript, eine Sperrliste für alle Ladeanfragen und gesperrte Navigation. Dass dadurch Inhalte aus dem Netz geladen wurden, ist nicht nachgewiesen.
+- Gefunden bei einer Durchsicht des Codes. Betroffen sind die Versionen 5 bis 27. Jetzt steht die Richtlinie immer vor dem Inhalt der Mail.
+
+Berichtigt: Löschprotokoll
+- Meldete Gmail beim nachträglichen Löschen („Im Papierkorb verblieben“) einen Fehler und ließ sich eine Mail danach nicht erneut nachweisen, zum Beispiel weil du sie zurückgeholt hattest, stand in der Protokolldatei des Archivs (`log/cleanup.jsonl`) ein falscher Grund. Die Anzeige in der App ändert sich nicht, und gelöscht wurde dabei nichts Falsches.
+
+Berichtigt: Exportieren und Sichern
+- Die Ablage der App ist als Ziel jetzt auch dann gesperrt, wenn der Pfad in anderer Groß- und Kleinschreibung angegeben ist.
+
+Geprüft und nicht geprüft
+- Geprüft mit einem nachgestellten Server und mit Tests, die die App selbst bedienen (auf Deutsch und Englisch, ohne echte Konten).
+- **Nicht geprüft mit echten Konten:** Der Live-Test mit Gmail wurde für Version 27 und 28 nicht ausgeführt. Ebenfalls nicht geprüft sind iCloud und andere Anbieter, macOS 15 und 26, die Sprachausgabe von VoiceOver und ein echter Intel-Mac.
+
+Wichtig beim Update
+- Das Archivformat (10) und der Suchindex (5) ändern sich nicht.
+- Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer, Apple Silicon und Intel. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/28)
+
 ## Version 27 – 23.12.2026
 
 Berichtigt: Menü in der Menüleiste
