@@ -58,7 +58,7 @@ Die App ist nicht von Apple notarisiert. Siehe [App öffnen](app-oeffnen.md).
 Die App ist nicht mit einem Apple-Entwicklerzertifikat signiert. macOS fragt deshalb nach jedem Update einmal je Konto. Wähle **„Immer erlauben“**.
 
 ## Wie bekomme ich Updates?
-Ist eine neue Version da, erscheint unten in der Seitenleiste ein Download-Symbol. Du kannst auch im Menü „Inbox Vault“ **„Nach Updates suchen …“** wählen. Lade die neue Version unter [Releases](https://github.com/semmara/inbox-vault/releases) herunter und ersetze die App im Ordner Programme. Es wird nichts automatisch installiert.
+Ist eine neue Version da, erscheint unten in der Seitenleiste ein Download-Symbol. Ab Version 29 zeigt auch das [Symbol in der Menüleiste](sichern.md#symbol-in-der-menüleiste-ab-version-16) einen Punkt, falls du es eingeschaltet hast. Du kannst auch im Menü „Inbox Vault“ **„Nach Updates suchen …“** wählen. Lade die neue Version unter [Releases](https://github.com/semmara/inbox-vault/releases) herunter und ersetze die App im Ordner Programme. Es wird nichts automatisch installiert.
 
 ## Was passiert bei einem Update mit meinem Archiv?
 Wenn sich das Archivformat ändert, fragt die App beim ersten Start nach. Vorher legt sie eine Kopie der Verwaltungsdaten an; die Mails bleiben unverändert. Ältere Versionen lehnen ein neueres Archiv mit Begründung ab. Eine Time-Machine-Sicherung vorher ist sinnvoll. Siehe [Änderungen](https://github.com/semmara/inbox-vault/blob/main/CHANGELOG.md).

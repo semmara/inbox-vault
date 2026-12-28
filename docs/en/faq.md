@@ -58,7 +58,7 @@ The app is not notarized by Apple. See [Open the app](open-the-app.md).
 The app is not signed with an Apple developer certificate. macOS therefore asks once per account after every update. Choose **“Always Allow”**.
 
 ## How do I get updates?
-When a new version is available, a download symbol appears at the bottom of the sidebar. You can also choose **“Check for Updates …”** in the “Inbox Vault” menu. Download the new version under [Releases](https://github.com/semmara/inbox-vault/releases) and replace the app in the Applications folder. Nothing is installed automatically.
+When a new version is available, a download symbol appears at the bottom of the sidebar. Since version 29, the [menu bar icon](back-up.md#menu-bar-icon-since-version-16) also shows a dot, if you have turned it on. You can also choose **“Check for Updates …”** in the “Inbox Vault” menu. Download the new version under [Releases](https://github.com/semmara/inbox-vault/releases) and replace the app in the Applications folder. Nothing is installed automatically.
 
 ## What happens to my archive when I update?
 If the archive format changes, the app asks on first launch. Before that, it makes a copy of the management data; the messages stay unchanged. Older versions reject a newer archive with an explanation. A Time Machine backup beforehand is a good idea. See [Changes](https://github.com/semmara/inbox-vault/blob/main/CHANGELOG.md) (German).

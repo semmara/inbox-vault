@@ -1,5 +1,26 @@
 # Änderungen
 
+## Version 29 – 28.12.2026
+
+Neu: Hinweis auf neue Versionen
+- Ist eine neue Version da, zeigt das Symbol in der Menüleiste oben rechts einen Punkt, auch während einer Sicherung oder bei einer Warnung. Das Symbol in der Menüleiste schaltest du in den Einstellungen ein. Im Menü dahinter öffnet „Version … verfügbar“ die Download-Seite.
+- Das Download-Symbol neben der Versionsnummer unten in der Seitenleiste ist jetzt farbig und fällt mehr auf.
+
+Berichtigt: Hinweis fehlte nach einem Neustart
+- Die App vergaß eine gefundene neue Version beim Beenden. Nach dem nächsten Start fehlte der Hinweis bis zu einem Tag lang. Jetzt bleibt er, bis du aktualisiert hast.
+
+Geprüft und nicht geprüft
+- Geprüft mit einem nachgestellten Server und mit Tests, die die App selbst bedienen (auf Deutsch und Englisch, ohne echte Konten).
+- **Nicht geprüft mit echten Konten:** Der Live-Test mit Gmail wurde seit Version 27 nicht ausgeführt. Am Sichern, Löschen und Wiederherstellen ändert diese Version nichts. Ebenfalls nicht geprüft sind iCloud und andere Anbieter, macOS 15 und 26, die Sprachausgabe von VoiceOver und ein echter Intel-Mac.
+
+Wichtig beim Update
+- Das Archivformat (10) und der Suchindex (5) ändern sich nicht.
+- Wie bei jedem Update fragt macOS einmal je Konto nach dem Schlüsselbund-Zugriff: „Immer erlauben“ wählen.
+
+Weiterhin gilt: macOS 15 (Sequoia) oder neuer, Apple Silicon und Intel. Die App ist nicht notarisiert: Beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ klicken.
+
+[Download](https://github.com/semmara/inbox-vault/releases/tag/29)
+
 ## Version 28 – 27.12.2026
 
 Sicherheit: Abschirmung von HTML-Mails
